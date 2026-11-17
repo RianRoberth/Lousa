@@ -47,6 +47,63 @@
           "canal": "Curso em Vídeo"
         }
       ]
+    },
+    {
+      "id": "2026-09-22",
+      "data": "2026-09-22",
+      "titulo": "Revisão: Python, condicionais e fundamentos",
+      "topicos": [
+        "tipos e type()",
+        "nomes de variáveis",
+        "input e conversão",
+        "operadores aritméticos",
+        "operadores lógicos",
+        "if, elif e else"
+      ],
+      "fotos": [],
+      "resumo": "- **Tipagem dinâmica:** a variável assume o tipo do **último valor** que recebeu.\n- **`/` sempre dá `float`** (`10 / 2` é `5.0`). `//` é divisão inteira e `%` é o resto.\n- **Nomes de variáveis:** letras, números e `_`; não começam com número; sem espaço, `-`, `$` ou `!`; não podem ser palavra reservada (`class`, `lambda`, `if`…).\n- **`input()` sempre devolve texto.** `int(\"3.0\")` dá **ValueError**.\n- **Precedência aritmética:** `**` → `*` `/` `//` `%` → `+` `-`.\n- **Precedência lógica:** `not` → `and` → `or`.\n- **Strings comparam letra por letra**, pela ordem do alfabeto.\n- **`if/elif/else`:** só o **primeiro** bloco verdadeiro roda.\n- **`0.1 + 0.2 == 0.3` é `False`**: `float` não é exato.",
+      "transcricao": "*Banco de questões objetivas: comandos condicionais e fundamentos (folha de 22/09/2026). Gabarito conferido rodando cada código em Python.*\n\n**Questão 1 – Tipagem dinâmica e `type()`**\n```python\na = True\na = 10\na = a / 2\nprint(type(a))\n```\n(a) `<class 'bool'>` (b) `<class 'int'>` (c) `<class 'float'>` (d) `<class 'str'>` (e) Ocorre erro, pois o tipo de a não pode mudar.\n\n**Questão 2 – Regras para nomes de variáveis e palavras reservadas**\nUm estudante precisa declarar três variáveis em um mesmo programa. Qual alternativa apresenta um conjunto em que TODOS os identificadores são válidos em Python?\n(a) `media-final`, `2total`, `soma$` (b) `valor total`, `lambda`, `_ok` (c) `_media`, `somaTotal`, `a2` (d) `x!`, `print`, `nota_1` (e) `class`, `Media`, `p__a`\n\n**Questão 3 – Entrada de dados e conversão de tipos**\nO usuário digita exatamente `3.0`:\n```python\nidade = int(input(\"Digite a idade: \"))\n```\n(a) idade armazena o inteiro 3 (b) idade armazena o texto \"3.0\" (c) idade armazena o float 3.0 (d) Ocorre um ValueError, pois \"3.0\" não pode ser convertido para int (e) Erro de sintaxe na linha do input()\n\n**Questão 4 – Precedência de operadores aritméticos**\n```python\nprint(2 + 3 * 4 ** 2 % 5)\n```\n(a) 5 (b) 10 (c) 26 (d) 6.0 (e) Erro de sintaxe\n\n**Questão 5 – Expressões relacionais com strings**\n```python\nprint(\"amora\" < \"abacaxi\")\n```\n(a) True (b) False (c) Erro de sintaxe (d) Depende da versão do Python (e) Nada é impresso\n\n**Questão 6 – Precedência entre operadores lógicos**\n```python\nprint(not False or False and True)\n```\n(a) False (b) Erro de sintaxe (c) 'True' (d) True (e) Nada é impresso\n\n**Questão 7 – Condicionais aninhados**\n```python\nx = 9\nif x > 5:\n    if x % 2 == 0:\n        print(\"A\")\n    else:\n        print(\"B\")\nelse:\n    if x % 2 == 0:\n        print(\"C\")\n    else:\n        print(\"D\")\n```\n(a) A (b) B (c) C (d) D (e) Nada é impresso\n\n**Questão 8 – Ordem de avaliação em if-elif-else e condição inalcançável**\n```python\nvalor = 0\nif valor >= 0:\n    print(\"Positivo\")\nelif valor == 0:\n    print(\"Zero\")\nelse:\n    print(\"Negativo\")\n```\n(a) Imprime \"Zero\" (b) Imprime \"Positivo\" e o teste do elif jamais é alcançado por qualquer valor (c) Imprime \"Negativo\" (d) Erro de sintaxe, pois o elif testa igualdade (e) Nada é impresso, pois 0 é falso em Python\n\n**Questão 9 – Precisão de ponto flutuante**\n```python\nprint(0.1 + 0.2 == 0.3)\n```\n(a) True (b) 0.3 (c) False (d) Ocorre TypeError (e) Depende do sistema operacional\n\n**Questão 10 – Integração: condicionais, operadores e atualização de variáveis**\n```python\na = 5\nb = 2\nif a % b == 1:\n    a = a + b\nelif a // b > 2:\n    a = a * b\nelse:\n    a = a - b\nprint(a, b)\n```\n(a) 10 2 (b) 3 2 (c) 7.0 2.0 (d) Nada é impresso (e) 7 2\n\n**Gabarito:** 1-c · 2-c · 3-d · 4-a · 5-b · 6-d · 7-b · 8-b · 9-c · 10-e",
+      "aprofundamento": "### Questão por questão\n| Q | Resposta | Por quê |\n|---|---|---|\n| 1 | `float` | `a` vira `10` e depois `10 / 2`. A barra simples **sempre** dá float: `5.0`. |\n| 2 | c | `-`, espaço, `$` e `!` são proibidos; não pode começar com número; `lambda` e `class` são palavras reservadas. |\n| 3 | ValueError | `input()` devolve o texto `\"3.0\"`. `int()` só aceita texto de número inteiro. Para funcionar: `int(float(\"3.0\"))`. |\n| 4 | 5 | `4 ** 2 = 16` → `3 * 16 = 48` → `48 % 5 = 3` → `2 + 3 = 5`. |\n| 5 | False | Compara letra por letra: `a = a`, depois `m` × `b`. Como `m` vem depois de `b` no alfabeto, `\"amora\"` é **maior**. |\n| 6 | True | `not` primeiro: `not False = True`. Depois `and`: `False and True = False`. Por último `or`: `True or False = True`. |\n| 7 | B | `9 > 5` entra no primeiro bloco; `9 % 2 = 1`, não é 0, cai no `else` de dentro. |\n| 8 | b | `0 >= 0` já é verdadeiro, então imprime \"Positivo\" e pula o resto. O `elif valor == 0` nunca é testado com chance de ser o primeiro verdadeiro. |\n| 9 | False | `0.1 + 0.2` vale `0.30000000000000004` no computador. |\n| 10 | 7 2 | `5 % 2 = 1`, então entra no `if`: `a = 5 + 2 = 7`. `b` não muda. |\n\n### Os três operadores de divisão\n| Operador | Nome | `7 ? 2` | `-7 ? 2` |\n|---|---|---|---|\n| `/` | divisão | `3.5` | `-3.5` |\n| `//` | divisão inteira (arredonda **para baixo**) | `3` | `-4` |\n| `%` | resto | `1` | `1` |\n\nCuidado com negativos: `-7 // 2` dá `-4`, não `-3`, porque arredonda para baixo.\n\n### Tabela de precedência (do primeiro ao último)\n1. `( )`\n2. `**` (resolve da **direita para a esquerda**: `2 ** 3 ** 2 = 2 ** 9 = 512`)\n3. `*` `/` `//` `%` (da esquerda para a direita)\n4. `+` `-`\n5. comparações: `<` `>` `<=` `>=` `==` `!=`\n6. `not`\n7. `and`\n8. `or`\n\n### `input()` e conversões\n```python\nx = input(\"Número: \")   # usuário digita 5\nprint(x * 2)            # 55 (repete o texto)\nprint(int(x) * 2)       # 10\nprint(\"10\" + \"5\")       # 105 (junta textos)\nprint(int(\"10\") + 5)    # 15\n```\n\n### Verdadeiro e falso \"disfarçados\"\nEm um `if`, valores vazios ou zero contam como **falso**: `0`, `0.0`, `\"\"`, `None`. Todo o resto conta como verdadeiro, inclusive o texto `\"0\"` (ele não está vazio).\n\n### Como comparar números com vírgula\nEm vez de `==`, compare com uma margem pequena:\n```python\nimport math\nprint(math.isclose(0.1 + 0.2, 0.3))   # True\n```\n\n### A pegadinha do `elif`\nColoque as condições **mais específicas primeiro**. Na questão 8, trocar a ordem resolve:\n```python\nif valor > 0:\n    print(\"Positivo\")\nelif valor == 0:\n    print(\"Zero\")\nelse:\n    print(\"Negativo\")\n```",
+      "referencias": [
+        {
+          "titulo": "Curso de Algoritmos completo (Curso em Vídeo)",
+          "url": "https://www.youtube.com/playlist?list=PLHz_AreHm4dmSj0MHol_aoNYCSGFqvfXV",
+          "tipo": "video",
+          "descricao": "Prof. Gustavo Guanabara"
+        }
+      ],
+      "videos": [
+        {
+          "id": "hdDHg1p3YVc",
+          "titulo": "Tipos primitivos e saída de dados",
+          "canal": "Curso em Vídeo"
+        },
+        {
+          "id": "Vw6gLypRKmY",
+          "titulo": "Operadores aritméticos",
+          "canal": "Curso em Vídeo"
+        },
+        {
+          "id": "K10u3XIf1-Q",
+          "titulo": "Condições (parte 1): if e else",
+          "canal": "Curso em Vídeo"
+        },
+        {
+          "id": "j9bYDjaAYzw",
+          "titulo": "Condições aninhadas: if, elif e else",
+          "canal": "Curso em Vídeo"
+        },
+        {
+          "id": "H4xY6ACOF7A",
+          "titulo": "Operadores lógicos em Python",
+          "canal": "Procópio na Rede"
+        },
+        {
+          "id": "GdoQKHdiCFc",
+          "titulo": "Operadores lógicos: not, and e or",
+          "canal": "PrOgRaMaNdO"
+        }
+      ]
     }
   ],
   "flashcards": [
@@ -112,6 +169,111 @@
       "topico": "proposição",
       "frente": "Quantas linhas tem a tabela-verdade de $n$ proposições?",
       "verso": "$2^n$ linhas."
+    },
+    {
+      "id": "2026-09-22-f1",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "frente": "O que é tipagem dinâmica?",
+      "verso": "A variável assume o tipo do **último valor** que recebeu."
+    },
+    {
+      "id": "2026-09-22-f2",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "frente": "Qual o tipo de `10 / 2`?",
+      "verso": "`float`: dá `5.0`. A barra simples sempre dá float."
+    },
+    {
+      "id": "2026-09-22-f3",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "frente": "O que fazem `//` e `%`?",
+      "verso": "`//` é a divisão inteira; `%` é o resto. `7 // 2 = 3` e `7 % 2 = 1`."
+    },
+    {
+      "id": "2026-09-22-f4",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "frente": "Quanto é `-7 // 2`?",
+      "verso": "`-4`. O `//` arredonda **para baixo**."
+    },
+    {
+      "id": "2026-09-22-f5",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "frente": "Ordem dos operadores aritméticos",
+      "verso": "`**` → `*` `/` `//` `%` → `+` `-`"
+    },
+    {
+      "id": "2026-09-22-f6",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "frente": "Quanto é `2 ** 3 ** 2`?",
+      "verso": "`512`. O `**` resolve da direita: `3 ** 2 = 9`, depois `2 ** 9`."
+    },
+    {
+      "id": "2026-09-22-f7",
+      "aula": "2026-09-22",
+      "topico": "operadores lógicos",
+      "frente": "Ordem dos operadores lógicos",
+      "verso": "`not` → `and` → `or`"
+    },
+    {
+      "id": "2026-09-22-f8",
+      "aula": "2026-09-22",
+      "topico": "nomes de variáveis",
+      "frente": "O que não pode em nome de variável?",
+      "verso": "Começar com número; espaço, `-`, `$`, `!`; palavras reservadas como `class`, `lambda`, `if`."
+    },
+    {
+      "id": "2026-09-22-f9",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "frente": "Que tipo `input()` devolve?",
+      "verso": "Sempre **texto** (`str`)."
+    },
+    {
+      "id": "2026-09-22-f10",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "frente": "O que acontece em `int(\"3.0\")`?",
+      "verso": "**ValueError**. Use `int(float(\"3.0\"))`."
+    },
+    {
+      "id": "2026-09-22-f11",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "frente": "Quanto é `\"5\" * 2`?",
+      "verso": "`\"55\"`: repete o texto."
+    },
+    {
+      "id": "2026-09-22-f12",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "frente": "Como comparar strings?",
+      "verso": "Letra por letra, pela ordem do alfabeto. `\"amora\" < \"abacaxi\"` é `False`."
+    },
+    {
+      "id": "2026-09-22-f13",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "frente": "Em `if/elif/else`, quantos blocos rodam?",
+      "verso": "Só **um**: o primeiro cuja condição for verdadeira."
+    },
+    {
+      "id": "2026-09-22-f14",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "frente": "`0.1 + 0.2 == 0.3`?",
+      "verso": "`False`. Use `math.isclose()` para comparar floats."
+    },
+    {
+      "id": "2026-09-22-f15",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "frente": "Quais valores contam como falso em um `if`?",
+      "verso": "`0`, `0.0`, `\"\"` (texto vazio) e `None`. O texto `\"0\"` conta como verdadeiro."
     }
   ],
   "questoes": [
@@ -224,6 +386,274 @@
       "enunciado": "Explique com suas palavras a diferença entre sentença aberta e sentença fechada e dê um exemplo de cada.",
       "resposta": "Sentença aberta não tem valor lógico definido porque depende de algo indefinido, como uma variável (ex.: \"$x > 4$\"). Sentença fechada sempre pode ser julgada como V ou F (ex.: \"$9 > 4$\", que é V).",
       "explicacao": "O ponto-chave é a presença de algo indefinido que impede julgar o valor."
+    },
+    {
+      "id": "2026-09-22-q1",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Saída de:\n\n```python\na = True\na = 10\na = a / 2\nprint(type(a))\n```",
+      "explicacao": "A barra simples sempre gera `float`; a variável fica com o tipo do último valor.",
+      "alternativas": [
+        "`<class 'bool'>`",
+        "`<class 'int'>`",
+        "`<class 'float'>`",
+        "Erro, o tipo de `a` não pode mudar"
+      ],
+      "correta": 2
+    },
+    {
+      "id": "2026-09-22-q2",
+      "aula": "2026-09-22",
+      "topico": "nomes de variáveis",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Em qual alternativa **todos** os nomes são válidos em Python?",
+      "explicacao": "Proibidos: `-`, espaço, `$`, `!`, começar com número e palavras reservadas como `lambda`.",
+      "alternativas": [
+        "`media-final`, `2total`, `soma$`",
+        "`valor total`, `lambda`, `_ok`",
+        "`_media`, `somaTotal`, `a2`",
+        "`x!`, `print`, `nota_1`"
+      ],
+      "correta": 2
+    },
+    {
+      "id": "2026-09-22-q3",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "O usuário digita `3.0` em `idade = int(input(\"Idade: \"))`. O que acontece?",
+      "explicacao": "`int()` não converte texto com ponto decimal.",
+      "alternativas": [
+        "`idade` recebe 3",
+        "`idade` recebe o texto \"3.0\"",
+        "`idade` recebe 3.0",
+        "Ocorre ValueError"
+      ],
+      "correta": 3
+    },
+    {
+      "id": "2026-09-22-q4",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Saída de `print(2 + 3 * 4 ** 2 % 5)`:",
+      "explicacao": "`4 ** 2 = 16`; `3 * 16 = 48`; `48 % 5 = 3`; `2 + 3 = 5`.",
+      "alternativas": [
+        "5",
+        "10",
+        "26",
+        "6.0"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-09-22-q5",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "`print(\"amora\" < \"abacaxi\")` imprime `True`.",
+      "explicacao": "Depois do `a`, compara `m` com `b`; `m` vem depois, então `amora` é maior.",
+      "correta": false
+    },
+    {
+      "id": "2026-09-22-q6",
+      "aula": "2026-09-22",
+      "topico": "operadores lógicos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Saída de `print(not False or False and True)`:",
+      "explicacao": "`not False = True`; `False and True = False`; `True or False = True`.",
+      "alternativas": [
+        "False",
+        "True",
+        "'True'",
+        "Erro de sintaxe"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q7",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Com `x = 9`, o programa da questão 7 da lista (if aninhado com `x > 5` e `x % 2 == 0`) imprime:",
+      "explicacao": "`9 > 5` é verdadeiro; `9 % 2 = 1`, então vai para o `else` de dentro.",
+      "alternativas": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q8",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "No código abaixo, existe algum valor que faz imprimir \"Zero\".\n\n```python\nif valor >= 0:\n    print(\"Positivo\")\nelif valor == 0:\n    print(\"Zero\")\n```",
+      "explicacao": "Todo valor igual a 0 já entra no primeiro `if` (`>= 0`). O `elif` é inalcançável.",
+      "correta": false
+    },
+    {
+      "id": "2026-09-22-q9",
+      "aula": "2026-09-22",
+      "topico": "tipos e type()",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Saída de `print(0.1 + 0.2 == 0.3)`:",
+      "explicacao": "Em float, `0.1 + 0.2` vale `0.30000000000000004`.",
+      "alternativas": [
+        "True",
+        "False",
+        "0.3",
+        "TypeError"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q10",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Saída:\n\n```python\na = 5\nb = 2\nif a % b == 1:\n    a = a + b\nelif a // b > 2:\n    a = a * b\nelse:\n    a = a - b\nprint(a, b)\n```",
+      "explicacao": "`5 % 2 = 1`, entra no `if`: `a = 7`.",
+      "alternativas": [
+        "10 2",
+        "3 2",
+        "7.0 2.0",
+        "7 2"
+      ],
+      "correta": 3
+    },
+    {
+      "id": "2026-09-22-q11",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Saída de `print(7 // 2, 7 % 2)`:",
+      "explicacao": "`7 // 2 = 3` (inteira) e `7 % 2 = 1` (resto).",
+      "alternativas": [
+        "3.5 1",
+        "3 1",
+        "3 0.5",
+        "4 1"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q12",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Saída de `print(-7 // 2)`:",
+      "explicacao": "`//` arredonda para baixo: `-3.5` vira `-4`.",
+      "alternativas": [
+        "-3",
+        "-4",
+        "-3.5",
+        "3"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q13",
+      "aula": "2026-09-22",
+      "topico": "operadores aritméticos",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Saída de `print(2 ** 3 ** 2)`:",
+      "explicacao": "`**` resolve da direita para a esquerda: `3 ** 2 = 9`, `2 ** 9 = 512`.",
+      "alternativas": [
+        "64",
+        "512",
+        "36",
+        "12"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q14",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "O usuário digita `5` em `x = input()`. Saída de `print(x * 2)`:",
+      "explicacao": "`x` é texto; texto vezes 2 repete.",
+      "alternativas": [
+        "10",
+        "55",
+        "Erro",
+        "5 5"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-09-22-q15",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "`print(\"10\" + \"5\")` imprime `15`.",
+      "explicacao": "Somar textos junta: `\"105\"`.",
+      "correta": false
+    },
+    {
+      "id": "2026-09-22-q16",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "`if \"0\":` executa o bloco do `if`.",
+      "explicacao": "`\"0\"` é um texto não vazio, então conta como verdadeiro.",
+      "correta": true
+    },
+    {
+      "id": "2026-09-22-q17",
+      "aula": "2026-09-22",
+      "topico": "operadores lógicos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Saída de `print(True and not False or False)`:",
+      "explicacao": "`not False = True`; `True and True = True`; `True or False = True`.",
+      "alternativas": [
+        "True",
+        "False",
+        "None",
+        "Erro"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-09-22-q18",
+      "aula": "2026-09-22",
+      "topico": "if, elif e else",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Escreva um programa que lê a nota de um aluno e imprime \"Aprovado\" (nota ≥ 7), \"Recuperação\" (nota ≥ 5) ou \"Reprovado\".",
+      "explicacao": "A condição mais exigente vem primeiro.",
+      "resposta": "```python\nnota = float(input(\"Nota: \"))\nif nota >= 7:\n    print(\"Aprovado\")\nelif nota >= 5:\n    print(\"Recuperação\")\nelse:\n    print(\"Reprovado\")\n```"
+    },
+    {
+      "id": "2026-09-22-q19",
+      "aula": "2026-09-22",
+      "topico": "input e conversão",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Escreva um programa que lê um número inteiro e diz se ele é par ou ímpar.",
+      "explicacao": "Use o resto da divisão por 2.",
+      "resposta": "```python\nn = int(input(\"Número: \"))\nif n % 2 == 0:\n    print(\"Par\")\nelse:\n    print(\"Ímpar\")\n```"
     }
   ],
   "mapa": {
@@ -255,6 +685,32 @@
           },
           {
             "titulo": "Tabela-verdade"
+          }
+        ]
+      },
+      {
+        "titulo": "Python: fundamentos e condicionais",
+        "aula": "2026-09-22",
+        "filhos": [
+          {
+            "titulo": "Tipos: int, float, str, bool"
+          },
+          {
+            "titulo": "input() e conversões"
+          },
+          {
+            "titulo": "Operadores",
+            "filhos": [
+              {
+                "titulo": "Aritméticos: ** * / // % + -"
+              },
+              {
+                "titulo": "Lógicos: not, and, or"
+              }
+            ]
+          },
+          {
+            "titulo": "if, elif, else e aninhados"
           }
         ]
       }

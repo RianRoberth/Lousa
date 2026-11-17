@@ -1,6 +1,6 @@
 {
   "turma": "Engenharia de Software · 2º semestre",
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-11-17",
   "materias": [
     {
       "id": "logica",
@@ -68,6 +68,13 @@
   ],
   "recomendacoes": [
     {
+      "materia": "logica",
+      "prioridade": "alta",
+      "titulo": "Revisão de Python: condicionais",
+      "texto": "19 questões, incluindo as 10 da lista. Atenção a / × // e not → and → or.",
+      "link": "#/materia/logica/aula/2026-09-22"
+    },
+    {
       "materia": "calculo1",
       "prioridade": "alta",
       "titulo": "Revisão I: derivadas",
@@ -94,13 +101,6 @@
       "titulo": "Scrum × Kanban",
       "texto": "Review × Retrospective e limite de WIP caem muito.",
       "link": "#/materia/engsoft/aula/guia-ageis"
-    },
-    {
-      "materia": "logica",
-      "prioridade": "baixa",
-      "titulo": "Sentença aberta × fechada",
-      "texto": "Base para tabela-verdade. Leva 10 minutos.",
-      "link": "#/materia/logica/aula/2026-08-11"
     }
   ]
 }
