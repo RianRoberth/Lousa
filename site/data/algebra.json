@@ -1,7 +1,623 @@
 {
   "materia": "algebra",
-  "aulas": [],
-  "flashcards": [],
-  "questoes": [],
-  "mapa": { "titulo": "Álgebra Analítica", "filhos": [] }
+  "aulas": [
+    {
+      "id": "2026-11-18",
+      "data": "2026-11-18",
+      "data_aproximada": true,
+      "titulo": "Base e dimensão de um subespaço",
+      "topicos": [
+        "subespaço",
+        "base",
+        "dimensão"
+      ],
+      "fotos": [
+        "fotos/algebra/2026-11-18/lousa-0.jpg"
+      ],
+      "resumo": "- **Receita:** isole uma variável → monte o vetor genérico só com as variáveis livres → separe um vetor para cada variável livre.\n- Cada variável livre vira **um vetor da base**.\n- **Dimensão** = quantos vetores tem a base = (nº de variáveis) − (nº de equações).\n- A base **não é única**: isolando outra variável você acha outra base, também certa.\n- **Confira:** jogue cada vetor da base na equação. Tem que dar $0$.",
+      "transcricao": "**Base de um subespaço**\n\n**Ex.** Dada a equação do subespaço, encontre os vetores da base e sua dimensão.\n\n**a)** $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 2x + y - z = 0\\}$\n\n$$y = -2x + z$$\n\n$$(x,y,z) = (x,\\ -2x+z,\\ z)$$\n\n$$(x,y,z) = (1x,\\ -2x,\\ 0x) + (0z,\\ 1z,\\ 1z)$$\n\nBase $= (1,-2,0)$ e $(0,1,1)$. Dimensão $= 2$.\n\n**b)** $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 3x - 2y + z = 0\\}$\n\n**c)** $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid x + 4y - 2z = 0\\}$\n\n**d)** $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 5x + y = 0\\}$\n\n**e)** $W = \\{(x,y,z,t) \\in \\mathbb{R}^4 \\mid x - y + 2z - t = 0\\}$\n\n**f)** $W = \\{(x,y,z,s,t) \\in \\mathbb{R}^5 \\mid x - 2y + z - s + 3t = 0\\}$ *(a 4ª letra na lousa está pouco legível; aqui chamamos de $s$)*\n\n**g)** $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid x + y + z = 0\\}$",
+      "aprofundamento": "### O passo a passo (item a)\n1. **Isole uma variável.** Em $2x + y - z = 0$, o mais fácil é o $y$ (coeficiente 1): $y = -2x + z$.\n2. **Troque no vetor genérico.** $(x,\\ y,\\ z) = (x,\\ -2x+z,\\ z)$. Agora só sobraram $x$ e $z$: são as **variáveis livres**.\n3. **Separe por variável.** Tudo que tem $x$ num vetor, tudo que tem $z$ em outro:\n$$(x,\\ -2x+z,\\ z) = x\\,(1,-2,0) + z\\,(0,1,1)$$\n4. **Os vetores que sobraram são a base:** $\\{(1,-2,0),\\ (0,1,1)\\}$. São 2 vetores, então **dim = 2**.\n\n> Onde não aparece a variável, entra **0**. Por isso o $x$ dá $(1,-2,\\mathbf{0})$: não tem $x$ na 3ª coordenada.\n\n### Por que funciona\nUma **base** é um conjunto de vetores que (1) **gera** o subespaço (todo vetor de $W$ é combinação deles) e (2) é **LI** (nenhum é \"sobra\"). O passo 3 mostra que eles geram; e eles são LI porque cada um tem um $1$ numa posição onde o outro tem $0$.\n\n### Atalho da dimensão\n$$\\dim W = \\text{nº de variáveis} - \\text{nº de equações}$$\nEm $\\mathbb{R}^3$ com **uma** equação: $3 - 1 = 2$ (é um plano que passa pela origem). Em $\\mathbb{R}^4$: $4 - 1 = 3$. Em $\\mathbb{R}^5$: $5 - 1 = 4$.\n\n### Respostas dos itens b a g\n| Item | Isolei | Base | dim |\n|---|---|---|---|\n| b | $z = -3x + 2y$ | $(1,0,-3)$, $(0,1,2)$ | 2 |\n| c | $x = -4y + 2z$ | $(-4,1,0)$, $(2,0,1)$ | 2 |\n| d | $y = -5x$ | $(1,-5,0)$, $(0,0,1)$ | 2 |\n| e | $t = x - y + 2z$ | $(1,0,0,1)$, $(0,1,0,-1)$, $(0,0,1,2)$ | 3 |\n| f | $s = x - 2y + z + 3t$ | $(1,0,0,1,0)$, $(0,1,0,-2,0)$, $(0,0,1,1,0)$, $(0,0,0,3,1)$ | 4 |\n| g | $z = -x - y$ | $(1,0,-1)$, $(0,1,-1)$ | 2 |\n\nSe você isolou outra variável, sua base sai diferente e **também está certa**. Para conferir, troque cada vetor na equação: tem que dar zero. Ex. (b): $(1,0,-3) \\Rightarrow 3\\cdot1 - 2\\cdot0 + (-3) = 0$ ✓.\n\n### Pegadinha do item d\nEm $5x + y = 0$ **não aparece o $z$**. Isso não quer dizer $z = 0$: quer dizer que o $z$ é **livre** (pode ser qualquer valor). Por isso entra o vetor $(0,0,1)$ e a dimensão continua 2.",
+      "referencias": [
+        {
+          "titulo": "Álgebra linear (Khan Academy em português)",
+          "url": "https://pt.khanacademy.org/math/linear-algebra",
+          "tipo": "site",
+          "descricao": "Vetores, espaços, base e dimensão, com exercícios"
+        }
+      ],
+      "videos": [
+        {
+          "id": "KzJ6gqH-k0o",
+          "titulo": "Base e dimensão de subespaços vetoriais",
+          "canal": "Flávia Konowalenko"
+        },
+        {
+          "id": "S09bGrYEuHc",
+          "titulo": "Base e dimensão de um espaço vetorial",
+          "canal": "Matemática em Exercícios (Prof. Gui)"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25",
+      "data": "2026-11-25",
+      "titulo": "Vetores: módulo, produtos e LI/LD",
+      "topicos": [
+        "vetor entre pontos",
+        "operações com vetores",
+        "módulo",
+        "produto escalar",
+        "produto vetorial",
+        "produto misto",
+        "LI e LD"
+      ],
+      "fotos": [
+        "fotos/algebra/2026-11-25/lousa-0.jpg",
+        "fotos/algebra/2026-11-25/lousa-1.jpg",
+        "fotos/algebra/2026-11-25/lousa-2.jpg",
+        "fotos/algebra/2026-11-25/lousa-3.jpg"
+      ],
+      "resumo": "- **Vetor entre pontos:** $\\vec{AB} = B - A$ (chegada menos saída).\n- **Módulo:** $|\\vec u| = \\sqrt{x^2 + y^2 + z^2}$.\n- **Produto escalar** dá um **número**: multiplica coordenada com coordenada e soma. Se der $0$, os vetores são perpendiculares.\n- **Produto vetorial** dá um **vetor**: determinante com $\\vec i,\\ \\vec j,\\ \\vec k$ na 1ª linha (Sarrus).\n- **Produto misto** dá um **número**: determinante com os 3 vetores nas linhas.\n- **LI ou LD:** 2 vetores → são proporcionais? (sim = LD). 3 vetores → produto misto $= 0$? (sim = LD).",
+      "transcricao": "Dados os pontos $A = (2,1,3)$, $B = (1,1,0)$ e os vetores $\\vec u = (1,1,-1)$ e $\\vec v = (2,2,1)$:\n\n**1)** $\\vec{AB} = B - A = (1-2,\\ 1-1,\\ 0-3)$ → $\\boxed{\\vec{AB} = (-1,0,-3)}$\n\n**2)** $2\\vec u + \\vec v = (2+2,\\ 2+2,\\ -2+1)$ → $\\boxed{2\\vec u + \\vec v = (4,4,-1)}$\n\n**3)** $|\\vec u| = \\sqrt{1^2 + 1^2 + (-1)^2}$ → $\\boxed{|\\vec u| = \\sqrt3}$\n\n**4)** $|\\vec v| = \\sqrt{2^2 + 2^2 + 1^2} = \\sqrt9 = \\boxed{3}$\n\n**5)** $\\vec u + \\vec v = (3,3,0)$ → $|\\vec u + \\vec v| = \\sqrt{3^2 + 3^2 + 0^2}$ → $\\boxed{|\\vec u + \\vec v| = \\sqrt{18}}$\n\n**6) Produto escalar**\n$$\\vec u \\cdot \\vec v = 1\\cdot2 + 1\\cdot2 + (-1)\\cdot1 = \\boxed{3}$$\n\n**7) Produto vetorial**\n$$\\vec u \\times \\vec v = \\begin{vmatrix} \\vec i & \\vec j & \\vec k \\\\ 1 & 1 & -1 \\\\ 2 & 2 & 1 \\end{vmatrix}\\begin{matrix} \\vec i & \\vec j \\\\ 1 & 1 \\\\ 2 & 2 \\end{matrix}$$\n$$= (1\\vec i - 2\\vec j + 2\\vec k) - (2\\vec k - 2\\vec i + 1\\vec j)$$\n$$\\vec u \\times \\vec v = 3\\vec i - 3\\vec j + 0\\vec k = (3,-3,0)$$\n\n**8) Produto misto** (com $\\vec{AB} = (-1,0,-3)$)\n$$(\\vec u, \\vec v, \\vec{AB}) = \\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & 2 & 1 \\\\ -1 & 0 & -3 \\end{vmatrix}\\begin{matrix} 1 & 1 \\\\ 2 & 2 \\\\ -1 & 0 \\end{matrix}$$\n$$= (-6 - 1 + 0) - (2 + 0 - 6) = -7 - (-4) = \\boxed{-3}$$\n\n**9) Verifique se os vetores são LI ou LD**\n\n**a)** $\\vec u = (1,1,-1)$ e $\\vec v = (2,2,1)$: $\\dfrac12 = \\dfrac12 \\ne \\dfrac{-1}{1}$ ∴ são **LI**\n\n**b)** $\\vec u = (1,1,-1)$, $\\vec v = (2,2,1)$, $\\vec w = (10,10,5)$\n$$(\\vec u, \\vec v, \\vec w) = \\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & 2 & 1 \\\\ 10 & 10 & 5 \\end{vmatrix}\\begin{matrix} 1 & 1 \\\\ 2 & 2 \\\\ 10 & 10 \\end{matrix}$$\n$$= (10 + 10 - 20) - (-20 + 10 + 10) = 0 - 0 = \\boxed{0}$$\n∴ **LD**",
+      "aprofundamento": "### Sarrus em 3 passos (vale para o vetorial e para o misto)\n1. Escreva o determinante e **repita as 2 primeiras colunas** do lado.\n2. **Diagonais para a direita** ↘: multiplique e some. Esse grupo fica **com o sinal que tem**.\n3. **Diagonais para a esquerda** ↙: multiplique e some. Esse grupo inteiro entra **com sinal trocado** (por isso o \"$-(\\dots)$\").\n\nNo item 8: ↘ $1\\cdot2\\cdot(-3) + 1\\cdot1\\cdot(-1) + (-1)\\cdot2\\cdot0 = -6 - 1 + 0 = -7$. ↙ $(-1)\\cdot2\\cdot(-1) + 1\\cdot1\\cdot0 + 1\\cdot2\\cdot(-3) = 2 + 0 - 6 = -4$. Resultado: $-7 - (-4) = -3$.\n\n> **Erro mais comum:** esquecer que o segundo grupo entra com o **sinal trocado**. $-7 - (-4)$ é $-7 + 4$, e não $-11$.\n\n### Atalho do produto vetorial (sem Sarrus)\nPara $\\vec u = (u_1,u_2,u_3)$ e $\\vec v = (v_1,v_2,v_3)$:\n$$\\vec u \\times \\vec v = (u_2v_3 - u_3v_2,\\ \\ u_3v_1 - u_1v_3,\\ \\ u_1v_2 - u_2v_1)$$\nNo item 7: $(1\\cdot1 - (-1)\\cdot2,\\ (-1)\\cdot2 - 1\\cdot1,\\ 1\\cdot2 - 1\\cdot2) = (3,-3,0)$ ✓.\n\n**Prova real:** o resultado é perpendicular aos dois. $(3,-3,0)\\cdot(1,1,-1) = 3 - 3 + 0 = 0$ ✓.\n\n### O que cada resultado significa\n| Conta | Dá | Serve para |\n|---|---|---|\n| $\\vec u \\cdot \\vec v$ | número | Se $= 0$, vetores **perpendiculares**. Ângulo: $\\cos\\theta = \\dfrac{\\vec u\\cdot\\vec v}{|\\vec u|\\,|\\vec v|}$ |\n| $\\vec u \\times \\vec v$ | vetor | $|\\vec u \\times \\vec v|$ = **área do paralelogramo** formado por eles |\n| $(\\vec u, \\vec v, \\vec w)$ | número | $|(\\vec u,\\vec v,\\vec w)|$ = **volume do paralelepípedo**. Se $= 0$, os 3 são **coplanares** (LD) |\n\nCom os vetores da aula: $\\cos\\theta = \\dfrac{3}{\\sqrt3\\cdot3} = \\dfrac{1}{\\sqrt3}$ (cerca de $55°$); área $= |(3,-3,0)| = \\sqrt{18} = 3\\sqrt2$; volume $= |-3| = 3$.\n\n### Simplificando raiz\n$\\sqrt{18} = \\sqrt{9\\cdot2} = 3\\sqrt2$. As duas formas estão certas; o professor deixou $\\sqrt{18}$.\n\n### LI ou LD: como decidir\n- **2 vetores:** divida coordenada por coordenada. Se **todas** as razões forem iguais, são proporcionais → **LD**. Se alguma for diferente → **LI**. No 9a: $\\frac12 = \\frac12$, mas $\\frac{-1}{1} = -1 \\ne \\frac12$ → LI.\n- **3 vetores em $\\mathbb{R}^3$:** calcule o produto misto (determinante). $= 0$ → **LD**; $\\ne 0$ → **LI**. No 9b deu $0$: de fato $\\vec w = 5\\vec v$.\n- **4 ou mais vetores em $\\mathbb{R}^3$:** sempre **LD**, nem precisa fazer conta.\n- Se um dos vetores for o **vetor nulo** $(0,0,0)$, o conjunto é **LD**.",
+      "referencias": [
+        {
+          "titulo": "Vetores (Toda Matéria)",
+          "url": "https://www.todamateria.com.br/vetores/",
+          "tipo": "artigo",
+          "descricao": "Revisão rápida do que é vetor e das operações"
+        },
+        {
+          "titulo": "Álgebra linear (Khan Academy em português)",
+          "url": "https://pt.khanacademy.org/math/linear-algebra",
+          "tipo": "site",
+          "descricao": "Produto escalar, vetorial e independência linear"
+        }
+      ],
+      "videos": [
+        {
+          "id": "ELrF8Bs9hlY",
+          "titulo": "Módulo, produto escalar, vetorial e misto",
+          "canal": "A. Esperança"
+        },
+        {
+          "id": "EYZrO6mKxyo",
+          "titulo": "Produto escalar e módulo de vetores",
+          "canal": "Khan Academy Brasil"
+        },
+        {
+          "id": "F0iABsD7jYc",
+          "titulo": "Determinante e produto vetorial (Laplace e Sarrus)",
+          "canal": "Alexandre Suguimoto"
+        },
+        {
+          "id": "cUimpH2-Ano",
+          "titulo": "Produto misto entre três vetores",
+          "canal": "Grings"
+        },
+        {
+          "id": "HhhBL1p8LFU",
+          "titulo": "Dependência e independência linear: LD e LI",
+          "canal": "O Estudante"
+        },
+        {
+          "id": "KuvtecXr5yI",
+          "titulo": "Como saber se um conjunto é LI ou LD",
+          "canal": "Grings"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "2026-11-18-f1",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "Receita para achar a **base** de um subespaço dado por uma equação",
+      "verso": "1. Isole uma variável\n2. Troque no vetor genérico\n3. Separe um vetor para cada variável livre\n\nOs vetores que sobram são a base."
+    },
+    {
+      "id": "2026-11-18-f2",
+      "aula": "2026-11-18",
+      "topico": "dimensão",
+      "frente": "Como achar a **dimensão** rápido?",
+      "verso": "$\\dim W$ = nº de variáveis − nº de equações. Ex.: $\\mathbb{R}^3$ com 1 equação → $3 - 1 = 2$."
+    },
+    {
+      "id": "2026-11-18-f3",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "Base de $W: 2x + y - z = 0$",
+      "verso": "$y = -2x + z$ → $x(1,-2,0) + z(0,1,1)$. Base $\\{(1,-2,0),(0,1,1)\\}$, dim 2."
+    },
+    {
+      "id": "2026-11-18-f4",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "A base de um subespaço é única?",
+      "verso": "**Não.** Isolando outra variável sai outra base, também correta. O que não muda é a **dimensão**."
+    },
+    {
+      "id": "2026-11-18-f5",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "Em $5x + y = 0$ (em $\\mathbb{R}^3$) o $z$ não aparece. E aí?",
+      "verso": "O $z$ é **livre**, não é zero. Base $\\{(1,-5,0),(0,0,1)\\}$, dim 2."
+    },
+    {
+      "id": "2026-11-18-f6",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "Como conferir se acertei a base?",
+      "verso": "Troque cada vetor da base na equação. Tem que dar **0**."
+    },
+    {
+      "id": "2026-11-18-f7",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "frente": "O que é uma **base**?",
+      "verso": "Um conjunto de vetores **LI** que **gera** o subespaço (todo vetor dele é combinação desses)."
+    },
+    {
+      "id": "2026-11-25-f1",
+      "aula": "2026-11-25",
+      "topico": "vetor entre pontos",
+      "frente": "Como calcular $\\vec{AB}$?",
+      "verso": "$\\vec{AB} = B - A$ (**chegada menos saída**)."
+    },
+    {
+      "id": "2026-11-25-f2",
+      "aula": "2026-11-25",
+      "topico": "módulo",
+      "frente": "Módulo de $\\vec u = (x,y,z)$",
+      "verso": "$|\\vec u| = \\sqrt{x^2 + y^2 + z^2}$"
+    },
+    {
+      "id": "2026-11-25-f3",
+      "aula": "2026-11-25",
+      "topico": "produto escalar",
+      "frente": "Produto escalar $\\vec u \\cdot \\vec v$: como faz e o que dá?",
+      "verso": "Multiplica coordenada com coordenada e soma: $u_1v_1 + u_2v_2 + u_3v_3$. Dá um **número**."
+    },
+    {
+      "id": "2026-11-25-f4",
+      "aula": "2026-11-25",
+      "topico": "produto escalar",
+      "frente": "$\\vec u \\cdot \\vec v = 0$ significa…",
+      "verso": "Os vetores são **perpendiculares** (ortogonais)."
+    },
+    {
+      "id": "2026-11-25-f5",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "frente": "Produto vetorial $\\vec u \\times \\vec v$: como monta?",
+      "verso": "Determinante com $\\vec i,\\ \\vec j,\\ \\vec k$ na 1ª linha, $\\vec u$ na 2ª e $\\vec v$ na 3ª. Dá um **vetor**."
+    },
+    {
+      "id": "2026-11-25-f6",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "frente": "O vetor $\\vec u \\times \\vec v$ é…",
+      "verso": "**Perpendicular** a $\\vec u$ e a $\\vec v$. E seu módulo é a **área do paralelogramo**."
+    },
+    {
+      "id": "2026-11-25-f7",
+      "aula": "2026-11-25",
+      "topico": "produto misto",
+      "frente": "Produto misto $(\\vec u, \\vec v, \\vec w)$: como faz?",
+      "verso": "Determinante 3×3 com os três vetores nas linhas. Dá um **número**."
+    },
+    {
+      "id": "2026-11-25-f8",
+      "aula": "2026-11-25",
+      "topico": "produto misto",
+      "frente": "O que o produto misto mede?",
+      "verso": "Seu valor absoluto é o **volume do paralelepípedo**. Se der 0, os vetores são **coplanares**."
+    },
+    {
+      "id": "2026-11-25-f9",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "frente": "Na regra de Sarrus, qual grupo troca de sinal?",
+      "verso": "As diagonais **para a esquerda** ↙. Faz (↘) $-$ (↙)."
+    },
+    {
+      "id": "2026-11-25-f10",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "frente": "Dois vetores: LI ou LD?",
+      "verso": "Se forem **proporcionais** (todas as razões iguais) → **LD**. Senão → **LI**."
+    },
+    {
+      "id": "2026-11-25-f11",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "frente": "Três vetores em $\\mathbb{R}^3$: LI ou LD?",
+      "verso": "Produto misto **= 0** → **LD**. **≠ 0** → **LI**."
+    },
+    {
+      "id": "2026-11-25-f12",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "frente": "4 vetores em $\\mathbb{R}^3$ são…",
+      "verso": "Sempre **LD** ($\\mathbb{R}^3$ tem dimensão 3)."
+    },
+    {
+      "id": "2026-11-25-f13",
+      "aula": "2026-11-25",
+      "topico": "módulo",
+      "frente": "Simplifique $\\sqrt{18}$",
+      "verso": "$\\sqrt{9\\cdot2} = 3\\sqrt2$"
+    }
+  ],
+  "questoes": [
+    {
+      "id": "2026-11-18-q1",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "(Lousa, item b) Encontre uma base e a dimensão de $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 3x - 2y + z = 0\\}$.",
+      "resposta": "$z = -3x + 2y$ → $(x,\\ y,\\ -3x+2y) = x(1,0,-3) + y(0,1,2)$.\n\nBase $\\{(1,0,-3),\\ (0,1,2)\\}$, **dim 2**.",
+      "explicacao": "Isole a variável mais fácil (coeficiente 1) e separe por variável livre. Outra base também vale se cada vetor zerar a equação."
+    },
+    {
+      "id": "2026-11-18-q2",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "(Lousa, item c) Encontre uma base e a dimensão de $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid x + 4y - 2z = 0\\}$.",
+      "resposta": "$x = -4y + 2z$ → $(-4y+2z,\\ y,\\ z) = y(-4,1,0) + z(2,0,1)$.\n\nBase $\\{(-4,1,0),\\ (2,0,1)\\}$, **dim 2**.",
+      "explicacao": "Isole a variável mais fácil (coeficiente 1) e separe por variável livre. Outra base também vale se cada vetor zerar a equação."
+    },
+    {
+      "id": "2026-11-18-q3",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "(Lousa, item d) Encontre uma base e a dimensão de $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 5x + y = 0\\}$.",
+      "resposta": "$y = -5x$ e o $z$ é livre → $(x,\\ -5x,\\ z) = x(1,-5,0) + z(0,0,1)$.\n\nBase $\\{(1,-5,0),\\ (0,0,1)\\}$, **dim 2**.",
+      "explicacao": "Isole a variável mais fácil (coeficiente 1) e separe por variável livre. Outra base também vale se cada vetor zerar a equação."
+    },
+    {
+      "id": "2026-11-18-q4",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "(Lousa, item g) Encontre uma base e a dimensão de $W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid x + y + z = 0\\}$.",
+      "resposta": "$z = -x - y$ → $(x,\\ y,\\ -x-y) = x(1,0,-1) + y(0,1,-1)$.\n\nBase $\\{(1,0,-1),\\ (0,1,-1)\\}$, **dim 2**.",
+      "explicacao": "Isole a variável mais fácil (coeficiente 1) e separe por variável livre. Outra base também vale se cada vetor zerar a equação."
+    },
+    {
+      "id": "2026-11-18-q5",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 3,
+      "enunciado": "(Lousa, item e) Encontre uma base e a dimensão de $W = \\{(x,y,z,t) \\in \\mathbb{R}^4 \\mid x - y + 2z - t = 0\\}$.",
+      "resposta": "$t = x - y + 2z$ → $x(1,0,0,1) + y(0,1,0,-1) + z(0,0,1,2)$.\n\nBase com 3 vetores, **dim 3**.",
+      "explicacao": "$4$ variáveis $- 1$ equação $= 3$."
+    },
+    {
+      "id": "2026-11-18-q6",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "aberta",
+      "dificuldade": 3,
+      "enunciado": "(Lousa, item f) Encontre uma base e a dimensão de $W = \\{(x,y,z,s,t) \\in \\mathbb{R}^5 \\mid x - 2y + z - s + 3t = 0\\}$.",
+      "resposta": "$s = x - 2y + z + 3t$ → $x(1,0,0,1,0) + y(0,1,0,-2,0) + z(0,0,1,1,0) + t(0,0,0,3,1)$.\n\nBase com 4 vetores, **dim 4**.",
+      "explicacao": "Isolar o $s$ é o mais fácil (coeficiente $-1$). $5 - 1 = 4$."
+    },
+    {
+      "id": "2026-11-18-q7",
+      "aula": "2026-11-18",
+      "topico": "dimensão",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Qual a dimensão de $W = \\{(x,y,z,t) \\in \\mathbb{R}^4 \\mid x + y + z + t = 0\\}$?",
+      "alternativas": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correta": 2,
+      "explicacao": "4 variáveis − 1 equação = **3**."
+    },
+    {
+      "id": "2026-11-18-q8",
+      "aula": "2026-11-18",
+      "topico": "subespaço",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Qual vetor pertence a $W = \\{(x,y,z) \\mid 2x + y - z = 0\\}$?",
+      "alternativas": [
+        "$(1,1,1)$",
+        "$(1,1,3)$",
+        "$(0,1,0)$",
+        "$(2,0,-4)$"
+      ],
+      "correta": 1,
+      "explicacao": "$2\\cdot1 + 1 - 3 = 0$ ✓. Os outros dão $2$, $1$ e $8$."
+    },
+    {
+      "id": "2026-11-18-q9",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Uma base de $W = \\{(x,y,z) \\mid x - y + 3z = 0\\}$ é:",
+      "alternativas": [
+        "$\\{(1,1,0),\\ (-3,0,1)\\}$",
+        "$\\{(1,-1,3)\\}$",
+        "$\\{(1,1,0),\\ (3,0,1)\\}$",
+        "$\\{(1,0,0),\\ (0,1,0),\\ (0,0,1)\\}$"
+      ],
+      "correta": 0,
+      "explicacao": "$x = y - 3z$ → $y(1,1,0) + z(-3,0,1)$. A alternativa C falha: $3 - 0 + 3 = 6 \\ne 0$. A B é o vetor normal do plano, não está em $W$."
+    },
+    {
+      "id": "2026-11-18-q10",
+      "aula": "2026-11-18",
+      "topico": "base",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "A base de um subespaço é única.",
+      "correta": false,
+      "explicacao": "Existem infinitas bases. O que é único é a **dimensão** (quantos vetores toda base tem)."
+    },
+    {
+      "id": "2026-11-18-q11",
+      "aula": "2026-11-18",
+      "topico": "dimensão",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "$W = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid x = 0 \\text{ e } y = 0\\}$ tem dimensão 1.",
+      "correta": true,
+      "explicacao": "3 variáveis − 2 equações = 1. Base $\\{(0,0,1)\\}$: é o eixo $z$."
+    },
+    {
+      "id": "2026-11-25-q1",
+      "aula": "2026-11-25",
+      "topico": "vetor entre pontos",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Dados $P = (1,2,0)$ e $Q = (4,0,1)$, o vetor $\\vec{PQ}$ é:",
+      "alternativas": [
+        "$(3,-2,1)$",
+        "$(-3,2,-1)$",
+        "$(5,2,1)$",
+        "$(4,0,0)$"
+      ],
+      "correta": 0,
+      "explicacao": "$Q - P = (4-1,\\ 0-2,\\ 1-0) = (3,-2,1)$. A B é $\\vec{QP}$ (conta ao contrário)."
+    },
+    {
+      "id": "2026-11-25-q2",
+      "aula": "2026-11-25",
+      "topico": "módulo",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "O módulo de $\\vec a = (2,-1,3)$ é:",
+      "alternativas": [
+        "$\\sqrt{14}$",
+        "$\\sqrt{6}$",
+        "$4$",
+        "$14$"
+      ],
+      "correta": 0,
+      "explicacao": "$\\sqrt{2^2 + (-1)^2 + 3^2} = \\sqrt{4 + 1 + 9} = \\sqrt{14}$. Cuidado: $(-1)^2 = +1$."
+    },
+    {
+      "id": "2026-11-25-q3",
+      "aula": "2026-11-25",
+      "topico": "operações com vetores",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Com $\\vec a = (2,-1,3)$ e $\\vec b = (1,0,-2)$, quanto é $3\\vec a - \\vec b$?",
+      "alternativas": [
+        "$(5,-3,11)$",
+        "$(5,-3,7)$",
+        "$(7,-3,7)$",
+        "$(6,-3,9)$"
+      ],
+      "correta": 0,
+      "explicacao": "$3\\vec a = (6,-3,9)$. Menos $\\vec b$: $(6-1,\\ -3-0,\\ 9-(-2)) = (5,-3,11)$."
+    },
+    {
+      "id": "2026-11-25-q4",
+      "aula": "2026-11-25",
+      "topico": "produto escalar",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "$\\vec a \\cdot \\vec b$ para $\\vec a = (2,-1,3)$ e $\\vec b = (1,0,-2)$:",
+      "alternativas": [
+        "$-4$",
+        "$8$",
+        "$(2,0,-6)$",
+        "$4$"
+      ],
+      "correta": 0,
+      "explicacao": "$2\\cdot1 + (-1)\\cdot0 + 3\\cdot(-2) = 2 + 0 - 6 = -4$. Produto escalar dá **número**, não vetor."
+    },
+    {
+      "id": "2026-11-25-q5",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "$\\vec a \\times \\vec b$ para $\\vec a = (2,-1,3)$ e $\\vec b = (1,0,-2)$:",
+      "alternativas": [
+        "$(2,7,1)$",
+        "$(2,-7,1)$",
+        "$(-2,-7,-1)$",
+        "$(2,0,-6)$"
+      ],
+      "correta": 0,
+      "explicacao": "$((-1)(-2) - 3\\cdot0,\\ \\ 3\\cdot1 - 2\\cdot(-2),\\ \\ 2\\cdot0 - (-1)\\cdot1) = (2,\\ 7,\\ 1)$. Prova: $(2,7,1)\\cdot(2,-1,3) = 4 - 7 + 3 = 0$ ✓. A C é $\\vec b \\times \\vec a$."
+    },
+    {
+      "id": "2026-11-25-q6",
+      "aula": "2026-11-25",
+      "topico": "produto misto",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Calcule $(\\vec a, \\vec b, \\vec{PQ})$ com $\\vec a = (2,-1,3)$, $\\vec b = (1,0,-2)$ e $\\vec{PQ} = (3,-2,1)$.",
+      "alternativas": [
+        "$-7$",
+        "$7$",
+        "$-9$",
+        "$0$"
+      ],
+      "correta": 0,
+      "explicacao": "Sarrus: ↘ $2\\cdot0\\cdot1 + (-1)(-2)\\cdot3 + 3\\cdot1\\cdot(-2) = 0 + 6 - 6 = 0$. ↙ $3\\cdot0\\cdot3 + 2\\cdot(-2)(-2) + (-1)\\cdot1\\cdot1 = 0 + 8 - 1 = 7$. Resultado $0 - 7 = -7$."
+    },
+    {
+      "id": "2026-11-25-q7",
+      "aula": "2026-11-25",
+      "topico": "produto escalar",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Para qual $m$ os vetores $(2,m,1)$ e $(1,3,-5)$ são perpendiculares?",
+      "alternativas": [
+        "$m = 1$",
+        "$m = -1$",
+        "$m = 3$",
+        "$m = 0$"
+      ],
+      "correta": 0,
+      "explicacao": "Perpendicular ⇔ produto escalar $= 0$: $2 + 3m - 5 = 0 \\Rightarrow 3m = 3 \\Rightarrow m = 1$."
+    },
+    {
+      "id": "2026-11-25-q8",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "$(1,2,3)$ e $(2,4,6)$ são:",
+      "alternativas": [
+        "LD, pois são proporcionais",
+        "LI, pois são diferentes",
+        "LI, pois nenhum é nulo",
+        "Não dá para saber sem determinante"
+      ],
+      "correta": 0,
+      "explicacao": "$\\frac12 = \\frac24 = \\frac36$: todas as razões iguais. O segundo é o dobro do primeiro → **LD**."
+    },
+    {
+      "id": "2026-11-25-q9",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Os vetores $(1,2,3)$, $(0,1,4)$ e $(1,3,7)$ são:",
+      "alternativas": [
+        "LD",
+        "LI",
+        "Ortogonais",
+        "Unitários"
+      ],
+      "correta": 0,
+      "explicacao": "Produto misto: ↘ $7 + 8 + 0 = 15$, ↙ $3 + 12 + 0 = 15$ → $15 - 15 = 0$ → **LD**. Repare: o 3º é a soma dos dois primeiros."
+    },
+    {
+      "id": "2026-11-25-q10",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Quatro vetores quaisquer de $\\mathbb{R}^3$ são sempre LD.",
+      "correta": true,
+      "explicacao": "$\\mathbb{R}^3$ tem dimensão 3: no máximo 3 vetores LI."
+    },
+    {
+      "id": "2026-11-25-q11",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "O produto vetorial $\\vec u \\times \\vec v$ é um número.",
+      "correta": false,
+      "explicacao": "É um **vetor**, perpendicular aos dois. Quem dá número é o produto **escalar** (e o misto)."
+    },
+    {
+      "id": "2026-11-25-q12",
+      "aula": "2026-11-25",
+      "topico": "produto misto",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "Se $(\\vec u, \\vec v, \\vec w) = 0$, os três vetores são coplanares.",
+      "correta": true,
+      "explicacao": "Volume zero = estão no mesmo plano = **LD**."
+    },
+    {
+      "id": "2026-11-25-q13",
+      "aula": "2026-11-25",
+      "topico": "produto vetorial",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Com $\\vec u = (1,1,-1)$ e $\\vec v = (2,2,1)$ (da aula), calcule a **área do paralelogramo** formado por eles.",
+      "resposta": "$\\vec u \\times \\vec v = (3,-3,0)$, então área $= \\sqrt{3^2 + (-3)^2 + 0^2} = \\sqrt{18} = 3\\sqrt2$.",
+      "explicacao": "A área é o módulo do produto vetorial."
+    },
+    {
+      "id": "2026-11-25-q14",
+      "aula": "2026-11-25",
+      "topico": "LI e LD",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Verifique se $(1,0,1)$, $(0,1,1)$ e $(1,1,0)$ são LI ou LD.",
+      "resposta": "Produto misto: ↘ $0 + 0 + 0 = 0$, ↙ $1 + 1 + 0 = 2$ → $0 - 2 = -2 \\ne 0$ → **LI**.",
+      "explicacao": "Três vetores em $\\mathbb{R}^3$: determinante diferente de zero → LI."
+    }
+  ],
+  "mapa": {
+    "titulo": "Álgebra Analítica",
+    "filhos": [
+      {
+        "titulo": "Vetores",
+        "aula": "2026-11-25",
+        "filhos": [
+          {
+            "titulo": "Vetor entre pontos: B − A"
+          },
+          {
+            "titulo": "Módulo"
+          },
+          {
+            "titulo": "Produtos",
+            "filhos": [
+              {
+                "titulo": "Escalar: número (0 = perpendicular)"
+              },
+              {
+                "titulo": "Vetorial: vetor (módulo = área)"
+              },
+              {
+                "titulo": "Misto: número (módulo = volume)"
+              }
+            ]
+          },
+          {
+            "titulo": "LI e LD"
+          }
+        ]
+      },
+      {
+        "titulo": "Subespaços",
+        "aula": "2026-11-18",
+        "filhos": [
+          {
+            "titulo": "Base: isolar e separar"
+          },
+          {
+            "titulo": "Dimensão: variáveis − equações"
+          }
+        ]
+      }
+    ]
+  }
 }

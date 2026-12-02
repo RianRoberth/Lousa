@@ -1,6 +1,6 @@
 {
   "turma": "Engenharia de Software · 2º semestre",
-  "atualizado_em": "2026-11-17",
+  "atualizado_em": "2026-12-02",
   "materias": [
     {
       "id": "logica",
@@ -35,6 +35,14 @@
       "titulo": "Revisão I: derivadas",
       "data": "2026-11-12",
       "descricao": "Lista de revisão da aula de 10/11."
+    },
+    {
+      "id": "prova-algebra-1",
+      "tipo": "prova",
+      "materia": "algebra",
+      "titulo": "Prova de Álgebra Analítica",
+      "data": "2026-12-02",
+      "descricao": "Vetores (módulo, produtos, LI/LD) e base e dimensão de subespaço."
     }
   ],
   "arquivos": [
@@ -67,6 +75,13 @@
     }
   ],
   "recomendacoes": [
+    {
+      "materia": "algebra",
+      "prioridade": "alta",
+      "titulo": "Prova hoje: vetores e base",
+      "texto": "Sarrus, produto misto e LI/LD. Faça a mini prova das duas aulas.",
+      "link": "#/materia/algebra/aula/2026-11-25"
+    },
     {
       "materia": "logica",
       "prioridade": "alta",
