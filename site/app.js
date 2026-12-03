@@ -710,7 +710,7 @@ async function paginaAVG() {
       <h1 class="titulo escrever">${esc(a.titulo)}${n === 0 ? ' é hoje!' : ''}</h1>
       <p class="avg-desc">${esc(a.descricao)}</p>
       <div class="acoes">
-        <button class="botao" type="button" id="avg-rev">${ic('prova')}Simulado da revisão (${revisao.length})</button>
+        <button class="botao" type="button" id="avg-rev">${ic('prova')}Simulado no modelo da revisão (${revisao.length})</button>
         <button class="botao" type="button" id="avg-mix">${ic('shuffle')}Simulado sorteado (20)</button>
         <a class="botao" href="#/materia/${m.id}/aula/${esc(a.aula)}">${ic('aula')}Gabarito da revisão</a>
       </div>
@@ -745,7 +745,7 @@ async function paginaAVG() {
     $('#avg-voltar').onclick = volta;
     fazerProva($('#avg-prova'), m, d, lista, chave, volta);
   };
-  $('#avg-rev').onclick = () => abrir('Simulado da revisão', revisao, 'avg:revisao');
+  $('#avg-rev').onclick = () => abrir('Simulado no modelo da revisão', revisao, 'avg:revisao');
   $('#avg-mix').onclick = () => abrir('Simulado sorteado', sortearSimulado(qs, a.temas), 'avg:sorteado');
   $$('[data-tema]').forEach(b => b.onclick = () => {
     const t = a.temas.find(x => x.id === b.dataset.tema);

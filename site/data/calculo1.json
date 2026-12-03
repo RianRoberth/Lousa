@@ -499,10 +499,16 @@
         "Ponto crítico: máximo ou mínimo",
         "Problemas com função afim"
       ],
-      "fotos": [],
+      "fotos": [
+        "fotos/calculo1/2026-11-19/lista-0.jpg",
+        "fotos/calculo1/2026-11-19/lista-1.jpg",
+        "fotos/calculo1/2026-11-19/lista-2.jpg",
+        "fotos/calculo1/2026-11-19/lista-3.jpg",
+        "fotos/calculo1/2026-11-19/lista-4.jpg"
+      ],
       "resumo": "- **Limite:** substitua. Deu $\\tfrac00$? **Fatore e corte.** O valor $f(a)$ não muda o limite.\n- **Derivadas:** $(a^x)' = a^x\\ln a$, $(e^x)' = e^x$, $(\\operatorname{sen}x)' = \\cos x$, $(\\cos x)' = -\\operatorname{sen}x$.\n- **Cadeia:** derivada de fora × derivada de dentro. $(\\ln u)' = \\frac{u'}{u}$.\n- **Implícita:** derive tudo; cada termo com $y$ ganha $y'$; isole o $y'$.\n- **Máx/mín:** $f' = 0$ acha o $x$; $f'' > 0$ mínimo, $f'' < 0$ máximo.\n- **Função afim:** $P(x) = \\text{fixo} + \\text{taxa}\\cdot x$.",
-      "transcricao": "*Lista impressa: Cálculo Diferencial e Integral I, Revisão parte 2 (19/11/2026).*\n\n**Questão 1**\n\nSeja $f(x) = \\ln\\left(\\sqrt{9x^2+4}\\right)$. Qual é $f'(x)$?\n\nA) $\\dfrac{18x}{\\sqrt{9x^2+4}}$\nB) $\\dfrac{9x}{9x^2+4}$\nC) $\\dfrac{18x}{9x^2+4}$\nD) $\\dfrac{9x}{\\sqrt{9x^2+4}}$\nE) $\\dfrac{x}{9x^2+4}$\n\n**Questão 2**\n\nUma técnica cobra R\\$ 35,00 pela visita e R\\$ 25,00 por hora de serviço. Se $x$ é o número de horas, qual função dá o preço total $P(x)$, em reais?\n\nA) $P(x) = 25x$\nB) $P(x) = 35x + 25$\nC) $P(x) = 35 + 25x$\nD) $P(x) = 60x$\nE) $P(x) = 35 - 25x$\n\n**Questão 3**\n\nDetermine o limite de $f(x) = 3x - 4$ quando $x \\to 5$.\n\nA) $9$\nB) $10$\nC) $12$\nD) $11$\nE) $15$\n\n**Questão 4**\n\nConsidere $f(x) = \\dfrac{x^2-9}{x-3}$, definida para $x \\ne 3$. Determine o limite de $f(x)$ quando $x \\to 3$.\n\nA) $6$\nB) $0$\nC) $3$\nD) $9$\nE) O limite não existe.\n\n**Questão 5**\n\nSeja $x^2y + y^3 = 10$. Use a derivação implícita para achar $y'$ em função de $x$ e $y$.\n\nA) $y' = \\dfrac{2xy}{x^2+3y^2}$\nB) $y' = \\dfrac{2}{x^2+3y^2}$\nC) $y' = \\dfrac{-2y}{x^2+3y^2}$\nD) $y' = \\dfrac{2x}{x^2+3y^2}$\nE) $y' = \\dfrac{-2xy}{x^2+3y^2}$\n\n**Questão 6**\n\nConsidere $f(x) = 3^x + 4e^x$. Qual é $f'(x)$?\n\nA) $3^x + 4e^x$\nB) $3^x\\ln(3) + 4e^x$\nC) $x\\,3^{x-1} + 4e^x$\nD) $\\ln(3) + 4e^x$\nE) $3^x\\ln(x) + 4e^x$\n\n**Questão 7**\n\nConsidere $f(x) = \\begin{cases} \\dfrac{x^2-9}{x-3}, & x \\ne 3 \\\\ 2, & x = 3 \\end{cases}$. Qual é o limite de $f(x)$ quando $x \\to 3$?\n\nA) $2$\nB) $3$\nC) $6$\nD) $0$\nE) O limite não existe.\n\n**Questão 8**\n\nSeja $f(x) = 4\\operatorname{sen}(x) + 3\\cos(x)$. Determine $f'(x)$.\n\nA) $4\\cos(x) + 3\\operatorname{sen}(x)$\nB) $4\\operatorname{sen}(x) - 3\\cos(x)$\nC) $4\\cos(x) - 3\\operatorname{sen}(x)$\nD) $-4\\cos(x) + 3\\operatorname{sen}(x)$\nE) $-4\\operatorname{sen}(x) - 3\\cos(x)$\n\n**Questão 9**\n\nPlano A: fixo de R\\$ 68,00. Plano B: R\\$ 20,00 mais R\\$ 3,00 por ligação. Para quantas ligações os dois planos têm o mesmo custo?\n\nA) $12$\nB) $14$\nC) $18$\nD) $16$\nE) $20$\n\n**Questão 10**\n\nConsidere $f(x) = \\dfrac{x^2-9}{x^2-x-6}$. Determine o limite de $f(x)$ quando $x \\to 3$.\n\nA) $\\dfrac65$\nB) $\\dfrac56$\nC) $1$\nD) $0$\nE) O limite não existe.\n\n**Questão 11**\n\nSeja $f(x) = \\operatorname{sen}(3x^2)$. Determine $f'(x)$ usando a regra da cadeia.\n\nA) $3x\\cos(3x^2)$\nB) $6x\\cos(3x^2)$\nC) $6x\\operatorname{sen}(3x^2)$\nD) $-6x\\cos(3x^2)$\nE) $\\cos(3x^2)$\n\n**Questão 12**\n\nConsidere $f(x) = x^2 - 8x + 19$. Determine o ponto crítico e classifique-o.\n\nA) $(4, 3)$ é ponto de mínimo local.\nB) $(4, 3)$ é ponto de máximo local.\nC) $(4, 3)$ é ponto de sela.\nD) $(3, 4)$ é ponto de mínimo local.\nE) $(3, 4)$ é ponto de máximo local.",
-      "aprofundamento": "### Gabarito\n| Questão | Resposta | Assunto |\n|---|---|---|\n| 1 | **B** | Regra da cadeia |\n| 2 | **C** | Problemas com função afim |\n| 3 | **D** | Limite por substituição |\n| 4 | **A** | Limite 0/0: fatorar e simplificar |\n| 5 | **E** | Derivação implícita |\n| 6 | **B** | Derivadas: potência, exponencial, sen e cos |\n| 7 | **C** | Limite 0/0: fatorar e simplificar |\n| 8 | **C** | Derivadas: potência, exponencial, sen e cos |\n| 9 | **D** | Problemas com função afim |\n| 10 | **A** | Limite 0/0: fatorar e simplificar |\n| 11 | **B** | Regra da cadeia |\n| 12 | **A** | Ponto crítico: máximo ou mínimo |\n\nCada questão tem a resolução passo a passo no botão **Por quê?** depois de corrigir a prova. O módulo **Prova AVG** (menu lateral) junta tudo com a cola de cada assunto.",
+      "transcricao": "*Lista impressa: Cálculo Diferencial e Integral I, Revisão parte 2 (19/11/2026). As fotos da folha estão acima; aqui fica o que cada questão pede. Para treinar, o módulo Prova AVG tem versões com outros números.*\n\n| Questão | O que pede |\n|---|---|\n| 1 | derivada de $\\ln$ de uma raiz (regra da cadeia) |\n| 2 | montar a função preço: fixo + valor por hora |\n| 3 | limite de um polinômio (substituição) |\n| 4 | limite $\\tfrac00$ com diferença de quadrados |\n| 5 | $y'$ por derivação implícita |\n| 6 | derivada de $a^x + k\\,e^x$ |\n| 7 | limite de função definida por partes |\n| 8 | derivada de seno e cosseno |\n| 9 | dois planos com o mesmo custo (igualar funções) |\n| 10 | limite $\\tfrac00$ fatorando em cima e embaixo |\n| 11 | derivada de $\\operatorname{sen}$ de um polinômio |\n| 12 | ponto crítico e se é máximo ou mínimo |",
+      "aprofundamento": "### Assunto de cada questão\n| Questão | Assunto |\n|---|---|\n| 1 | Regra da cadeia |\n| 2 | Problemas com função afim |\n| 3 | Limite por substituição |\n| 4 | Limite 0/0: fatorar e simplificar |\n| 5 | Derivação implícita |\n| 6 | Derivadas: potência, exponencial, sen e cos |\n| 7 | Limite 0/0: fatorar e simplificar |\n| 8 | Derivadas: potência, exponencial, sen e cos |\n| 9 | Problemas com função afim |\n| 10 | Limite 0/0: fatorar e simplificar |\n| 11 | Regra da cadeia |\n| 12 | Ponto crítico: máximo ou mínimo |\n\nNo módulo **Prova AVG** (menu lateral) cada uma tem uma versão parecida, com outros números, e a resolução no botão **Por quê?**. Lá também fica a cola de cada assunto.",
       "referencias": [
         {
           "titulo": "Banco de exercícios de derivadas (IME-Unicamp)",
@@ -1174,15 +1180,15 @@
       "id": "2026-11-19-f3",
       "aula": "2026-11-19",
       "topico": "Limite 0/0: fatorar e simplificar",
-      "frente": "Fatore $x^2 - 9$",
-      "verso": "$(x-3)(x+3)$: diferença de quadrados $a^2 - b^2 = (a-b)(a+b)$."
+      "frente": "Fatore $x^2 - 25$",
+      "verso": "$(x-5)(x+5)$: diferença de quadrados $a^2 - b^2 = (a-b)(a+b)$."
     },
     {
       "id": "2026-11-19-f4",
       "aula": "2026-11-19",
       "topico": "Limite 0/0: fatorar e simplificar",
-      "frente": "Fatore $x^2 - x - 6$",
-      "verso": "Dois números com soma $-1$ e produto $-6$: $-3$ e $2$ → $(x-3)(x+2)$."
+      "frente": "Fatore $x^2 - 3x - 10$",
+      "verso": "Dois números com soma $-3$ e produto $-10$: $-5$ e $2$ → $(x-5)(x+2)$."
     },
     {
       "id": "2026-11-19-f5",
@@ -1230,8 +1236,8 @@
       "id": "2026-11-19-f11",
       "aula": "2026-11-19",
       "topico": "Regra da cadeia",
-      "frente": "$(\\operatorname{sen}(3x^2))'$",
-      "verso": "$6x\\cos(3x^2)$"
+      "frente": "$(\\operatorname{sen}(2x^2))'$",
+      "verso": "$4x\\cos(2x^2)$"
     },
     {
       "id": "2026-11-19-f12",
@@ -2344,15 +2350,15 @@
       "avg": "regra-cadeia",
       "tipo": "multipla",
       "dificuldade": 3,
-      "enunciado": "**(Revisão, questão 1)** Seja $f(x) = \\ln\\left(\\sqrt{9x^2+4}\\right)$. Qual é $f'(x)$?",
-      "explicacao": "Truque: raiz é expoente $\\tfrac12$, e o $\\tfrac12$ do $\\ln$ \"desce\":\n$$f(x) = \\ln\\left(9x^2+4\\right)^{1/2} = \\tfrac12\\ln(9x^2+4)$$\n$$f'(x) = \\tfrac12\\cdot\\dfrac{18x}{9x^2+4} = \\dfrac{9x}{9x^2+4}$$\nRegra: $(\\ln u)' = \\dfrac{u'}{u}$. Quem marca $\\frac{18x}{9x^2+4}$ esqueceu o $\\tfrac12$.",
+      "enunciado": "**(Modelo da questão 1)** Seja $f(x) = \\ln\\left(\\sqrt{4x^2+1}\\right)$. Qual é $f'(x)$?",
+      "explicacao": "Raiz é expoente $\\tfrac12$, e ele \"desce\" do $\\ln$:\n$$f(x) = \\tfrac12\\ln(4x^2+1)$$\n$$f'(x) = \\tfrac12\\cdot\\dfrac{8x}{4x^2+1} = \\dfrac{4x}{4x^2+1}$$\nQuem marca $\\frac{8x}{4x^2+1}$ esqueceu o $\\tfrac12$.",
       "revisao": 1,
       "alternativas": [
-        "$\\dfrac{18x}{\\sqrt{9x^2+4}}$",
-        "$\\dfrac{9x}{9x^2+4}$",
-        "$\\dfrac{18x}{9x^2+4}$",
-        "$\\dfrac{9x}{\\sqrt{9x^2+4}}$",
-        "$\\dfrac{x}{9x^2+4}$"
+        "$\\dfrac{8x}{\\sqrt{4x^2+1}}$",
+        "$\\dfrac{4x}{4x^2+1}$",
+        "$\\dfrac{8x}{4x^2+1}$",
+        "$\\dfrac{4x}{\\sqrt{4x^2+1}}$",
+        "$\\dfrac{x}{4x^2+1}$"
       ],
       "correta": 1
     },
@@ -2363,15 +2369,15 @@
       "avg": "funcao-afim",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "**(Revisão, questão 2)** Uma técnica cobra R\\$ 35,00 pela visita e R\\$ 25,00 por hora de serviço. Se $x$ é o número de horas, qual função dá o preço total $P(x)$, em reais?",
-      "explicacao": "Valor **fixo** fica sozinho (35); valor **por hora** multiplica o $x$ (25$x$). $P(x) = 35 + 25x$. $35x + 25$ troca os papéis.",
+      "enunciado": "**(Modelo da questão 2)** Um encanador cobra R\\$ 40,00 pela visita e R\\$ 30,00 por hora de serviço. Se $x$ é o número de horas, qual função dá o preço total $P(x)$, em reais?",
+      "explicacao": "Valor **fixo** fica sozinho (40); valor **por hora** multiplica o $x$ ($30x$). $P(x) = 40 + 30x$. $40x + 30$ troca os papéis.",
       "revisao": 2,
       "alternativas": [
-        "$P(x) = 25x$",
-        "$P(x) = 35x + 25$",
-        "$P(x) = 35 + 25x$",
-        "$P(x) = 60x$",
-        "$P(x) = 35 - 25x$"
+        "$P(x) = 30x$",
+        "$P(x) = 40x + 30$",
+        "$P(x) = 40 + 30x$",
+        "$P(x) = 70x$",
+        "$P(x) = 40 - 30x$"
       ],
       "correta": 2
     },
@@ -2382,15 +2388,15 @@
       "avg": "limite-direto",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "**(Revisão, questão 3)** Determine o limite de $f(x) = 3x - 4$ quando $x \\to 5$.",
-      "explicacao": "Polinômio: é só substituir. $3\\cdot5 - 4 = 15 - 4 = 11$.",
+      "enunciado": "**(Modelo da questão 3)** Determine o limite de $f(x) = 4x - 7$ quando $x \\to 3$.",
+      "explicacao": "Polinômio: é só substituir. $4\\cdot3 - 7 = 12 - 7 = 5$.",
       "revisao": 3,
       "alternativas": [
-        "$9$",
-        "$10$",
+        "$4$",
+        "$6$",
         "$12$",
-        "$11$",
-        "$15$"
+        "$5$",
+        "$19$"
       ],
       "correta": 3
     },
@@ -2401,14 +2407,14 @@
       "avg": "limite-zero-zero",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "**(Revisão, questão 4)** Considere $f(x) = \\dfrac{x^2-9}{x-3}$, definida para $x \\ne 3$. Determine o limite de $f(x)$ quando $x \\to 3$.",
-      "explicacao": "Substituindo dá $\\tfrac00$: tem que fatorar. Diferença de quadrados:\n$$\\frac{x^2-9}{x-3} = \\frac{(x-3)(x+3)}{x-3} = x+3 \\;\\to\\; 3+3 = 6$$",
+      "enunciado": "**(Modelo da questão 4)** Considere $f(x) = \\dfrac{x^2-16}{x-4}$, definida para $x \\ne 4$. Determine o limite de $f(x)$ quando $x \\to 4$.",
+      "explicacao": "Substituindo dá $\\tfrac00$: fatore. Diferença de quadrados:\n$$\\frac{x^2-16}{x-4} = \\frac{(x-4)(x+4)}{x-4} = x+4 \\;\\to\\; 4+4 = 8$$",
       "revisao": 4,
       "alternativas": [
-        "$6$",
+        "$8$",
         "$0$",
-        "$3$",
-        "$9$",
+        "$4$",
+        "$16$",
         "O limite não existe."
       ],
       "correta": 0
@@ -2420,15 +2426,15 @@
       "avg": "implicita",
       "tipo": "multipla",
       "dificuldade": 3,
-      "enunciado": "**(Revisão, questão 5)** Seja $x^2y + y^3 = 10$. Use a derivação implícita para achar $y'$ em função de $x$ e $y$.",
-      "explicacao": "Derive os dois lados. $x^2y$ é produto; todo termo com $y$ ganha um $y'$:\n$$2xy + x^2y' + 3y^2y' = 0$$\n$$y'(x^2+3y^2) = -2xy \\;\\Rightarrow\\; y' = \\frac{-2xy}{x^2+3y^2}$$\nO sinal de menos vem de passar o $2xy$ para o outro lado.",
+      "enunciado": "**(Modelo da questão 5)** Seja $x^3y + y^2 = 6$. Use a derivação implícita para achar $y'$ em função de $x$ e $y$.",
+      "explicacao": "Derive os dois lados. $x^3y$ é produto; todo termo com $y$ ganha $y'$:\n$$3x^2y + x^3y' + 2y\\,y' = 0$$\n$$y'(x^3+2y) = -3x^2y \\;\\Rightarrow\\; y' = \\frac{-3x^2y}{x^3+2y}$$\nO menos vem de passar o $3x^2y$ para o outro lado.",
       "revisao": 5,
       "alternativas": [
-        "$y' = \\dfrac{2xy}{x^2+3y^2}$",
-        "$y' = \\dfrac{2}{x^2+3y^2}$",
-        "$y' = \\dfrac{-2y}{x^2+3y^2}$",
-        "$y' = \\dfrac{2x}{x^2+3y^2}$",
-        "$y' = \\dfrac{-2xy}{x^2+3y^2}$"
+        "$y' = \\dfrac{3x^2y}{x^3+2y}$",
+        "$y' = \\dfrac{3}{x^3+2y}$",
+        "$y' = \\dfrac{-3y}{x^3+2y}$",
+        "$y' = \\dfrac{3x^2}{x^3+2y}$",
+        "$y' = \\dfrac{-3x^2y}{x^3+2y}$"
       ],
       "correta": 4
     },
@@ -2439,15 +2445,15 @@
       "avg": "derivadas-basicas",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "**(Revisão, questão 6)** Considere $f(x) = 3^x + 4e^x$. Qual é $f'(x)$?",
-      "explicacao": "$(a^x)' = a^x\\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 3^x\\ln 3 + 4e^x$. $x\\,3^{x-1}$ é a regra do tombo, que só vale quando o $x$ está na **base**.",
+      "enunciado": "**(Modelo da questão 6)** Considere $f(x) = 5^x + 2e^x$. Qual é $f'(x)$?",
+      "explicacao": "$(a^x)' = a^x\\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 5^x\\ln 5 + 2e^x$. $x\\,5^{x-1}$ é a regra do tombo, que só vale quando o $x$ está na **base**.",
       "revisao": 6,
       "alternativas": [
-        "$3^x + 4e^x$",
-        "$3^x\\ln(3) + 4e^x$",
-        "$x\\,3^{x-1} + 4e^x$",
-        "$\\ln(3) + 4e^x$",
-        "$3^x\\ln(x) + 4e^x$"
+        "$5^x + 2e^x$",
+        "$5^x\\ln(5) + 2e^x$",
+        "$x\\,5^{x-1} + 2e^x$",
+        "$\\ln(5) + 2e^x$",
+        "$5^x\\ln(x) + 2e^x$"
       ],
       "correta": 1
     },
@@ -2458,13 +2464,13 @@
       "avg": "limite-zero-zero",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "**(Revisão, questão 7)** Considere $f(x) = \\begin{cases} \\dfrac{x^2-9}{x-3}, & x \\ne 3 \\\\ 2, & x = 3 \\end{cases}$. Qual é o limite de $f(x)$ quando $x \\to 3$?",
-      "explicacao": "O limite olha para **perto** de 3, não para o 3. Perto de 3 vale a primeira linha: $\\frac{(x-3)(x+3)}{x-3} = x+3 \\to 6$. O $f(3)=2$ é pegadinha.",
+      "enunciado": "**(Modelo da questão 7)** Considere $f(x) = \\begin{cases} \\dfrac{x^2-16}{x-4}, & x \\ne 4 \\\\ 3, & x = 4 \\end{cases}$. Qual é o limite de $f(x)$ quando $x \\to 4$?",
+      "explicacao": "O limite olha para **perto** de 4, não para o 4. Perto de 4 vale a fração: $\\frac{(x-4)(x+4)}{x-4} = x+4 \\to 8$. O $f(4)=3$ é pegadinha.",
       "revisao": 7,
       "alternativas": [
-        "$2$",
         "$3$",
-        "$6$",
+        "$4$",
+        "$8$",
         "$0$",
         "O limite não existe."
       ],
@@ -2477,15 +2483,15 @@
       "avg": "derivadas-basicas",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "**(Revisão, questão 8)** Seja $f(x) = 4\\operatorname{sen}(x) + 3\\cos(x)$. Determine $f'(x)$.",
-      "explicacao": "$(\\operatorname{sen} x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen} x$. Então $4\\cos x - 3\\operatorname{sen} x$. O menos aparece só no cosseno.",
+      "enunciado": "**(Modelo da questão 8)** Seja $f(x) = 2\\operatorname{sen}(x) + 5\\cos(x)$. Determine $f'(x)$.",
+      "explicacao": "$(\\operatorname{sen} x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen} x$. Então $2\\cos x - 5\\operatorname{sen} x$. O menos aparece só no cosseno.",
       "revisao": 8,
       "alternativas": [
-        "$4\\cos(x) + 3\\operatorname{sen}(x)$",
-        "$4\\operatorname{sen}(x) - 3\\cos(x)$",
-        "$4\\cos(x) - 3\\operatorname{sen}(x)$",
-        "$-4\\cos(x) + 3\\operatorname{sen}(x)$",
-        "$-4\\operatorname{sen}(x) - 3\\cos(x)$"
+        "$2\\cos(x) + 5\\operatorname{sen}(x)$",
+        "$2\\operatorname{sen}(x) - 5\\cos(x)$",
+        "$2\\cos(x) - 5\\operatorname{sen}(x)$",
+        "$-2\\cos(x) + 5\\operatorname{sen}(x)$",
+        "$-2\\operatorname{sen}(x) - 5\\cos(x)$"
       ],
       "correta": 2
     },
@@ -2496,14 +2502,14 @@
       "avg": "funcao-afim",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "**(Revisão, questão 9)** Plano A: fixo de R\\$ 68,00. Plano B: R\\$ 20,00 mais R\\$ 3,00 por ligação. Para quantas ligações os dois planos têm o mesmo custo?",
-      "explicacao": "Iguale: $68 = 20 + 3x \\Rightarrow 3x = 48 \\Rightarrow x = 16$. Confira: $20 + 3\\cdot16 = 68$ ✓.",
+      "enunciado": "**(Modelo da questão 9)** Plano A: fixo de R\\$ 86,00. Plano B: R\\$ 26,00 mais R\\$ 4,00 por ligação. Para quantas ligações os dois planos têm o mesmo custo?",
+      "explicacao": "Iguale: $86 = 26 + 4x \\Rightarrow 4x = 60 \\Rightarrow x = 15$. Confira: $26 + 4\\cdot15 = 86$ ✓.",
       "revisao": 9,
       "alternativas": [
         "$12$",
         "$14$",
         "$18$",
-        "$16$",
+        "$15$",
         "$20$"
       ],
       "correta": 3
@@ -2515,12 +2521,12 @@
       "avg": "limite-zero-zero",
       "tipo": "multipla",
       "dificuldade": 3,
-      "enunciado": "**(Revisão, questão 10)** Considere $f(x) = \\dfrac{x^2-9}{x^2-x-6}$. Determine o limite de $f(x)$ quando $x \\to 3$.",
-      "explicacao": "Dá $\\tfrac00$. Fatore em cima e embaixo ($x^2-x-6$: dois números que somam $-1$ e multiplicam $-6$: $-3$ e $2$):\n$$\\frac{(x-3)(x+3)}{(x-3)(x+2)} = \\frac{x+3}{x+2} \\;\\to\\; \\frac{6}{5}$$",
+      "enunciado": "**(Modelo da questão 10)** Considere $f(x) = \\dfrac{x^2-4}{x^2+x-6}$. Determine o limite de $f(x)$ quando $x \\to 2$.",
+      "explicacao": "Dá $\\tfrac00$. Fatore em cima e embaixo ($x^2+x-6$: soma $1$ e produto $-6$ → $3$ e $-2$):\n$$\\frac{(x-2)(x+2)}{(x-2)(x+3)} = \\frac{x+2}{x+3} \\;\\to\\; \\frac{4}{5}$$",
       "revisao": 10,
       "alternativas": [
-        "$\\dfrac65$",
-        "$\\dfrac56$",
+        "$\\dfrac45$",
+        "$\\dfrac54$",
         "$1$",
         "$0$",
         "O limite não existe."
@@ -2534,15 +2540,15 @@
       "avg": "regra-cadeia",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "**(Revisão, questão 11)** Seja $f(x) = \\operatorname{sen}(3x^2)$. Determine $f'(x)$ usando a regra da cadeia.",
-      "explicacao": "Derivada de fora (mantendo o de dentro) **vezes** derivada de dentro: $\\cos(3x^2)\\cdot 6x = 6x\\cos(3x^2)$. Só $\\cos(3x^2)$ esquece o $6x$.",
+      "enunciado": "**(Modelo da questão 11)** Seja $f(x) = \\operatorname{sen}(4x^3)$. Determine $f'(x)$ usando a regra da cadeia.",
+      "explicacao": "Derivada de fora (mantendo o de dentro) **vezes** derivada de dentro: $\\cos(4x^3)\\cdot 12x^2 = 12x^2\\cos(4x^3)$. Só $\\cos(4x^3)$ esquece o $12x^2$.",
       "revisao": 11,
       "alternativas": [
-        "$3x\\cos(3x^2)$",
-        "$6x\\cos(3x^2)$",
-        "$6x\\operatorname{sen}(3x^2)$",
-        "$-6x\\cos(3x^2)$",
-        "$\\cos(3x^2)$"
+        "$4x^2\\cos(4x^3)$",
+        "$12x^2\\cos(4x^3)$",
+        "$12x^2\\operatorname{sen}(4x^3)$",
+        "$-12x^2\\cos(4x^3)$",
+        "$\\cos(4x^3)$"
       ],
       "correta": 1
     },
@@ -2553,15 +2559,15 @@
       "avg": "pontos-criticos",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "**(Revisão, questão 12)** Considere $f(x) = x^2 - 8x + 19$. Determine o ponto crítico e classifique-o.",
-      "explicacao": "1. $f'(x) = 2x - 8 = 0 \\Rightarrow x = 4$\n2. $f(4) = 16 - 32 + 19 = 3$ → ponto $(4, 3)$\n3. $f''(x) = 2 > 0$ → concavidade para cima → **mínimo**.",
+      "enunciado": "**(Modelo da questão 12)** Considere $f(x) = x^2 - 10x + 27$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 2x - 10 = 0 \\Rightarrow x = 5$\n2. $f(5) = 25 - 50 + 27 = 2$ → ponto $(5, 2)$\n3. $f''(x) = 2 > 0$ → concavidade para cima → **mínimo**.",
       "revisao": 12,
       "alternativas": [
-        "$(4, 3)$ é ponto de mínimo local.",
-        "$(4, 3)$ é ponto de máximo local.",
-        "$(4, 3)$ é ponto de sela.",
-        "$(3, 4)$ é ponto de mínimo local.",
-        "$(3, 4)$ é ponto de máximo local."
+        "$(5, 2)$ é ponto de mínimo local.",
+        "$(5, 2)$ é ponto de máximo local.",
+        "$(5, 2)$ é ponto de sela.",
+        "$(2, 5)$ é ponto de mínimo local.",
+        "$(2, 5)$ é ponto de máximo local."
       ],
       "correta": 0
     },
@@ -2989,7 +2995,7 @@
       "tipo": "vf",
       "dificuldade": 2,
       "enunciado": "Se $f(3) = 2$, então obrigatoriamente $\\lim\\limits_{x\\to3} f(x) = 2$.",
-      "explicacao": "**Falso.** O limite olha para os valores **perto** de 3. Veja a questão 7 da revisão: $f(3) = 2$ mas o limite é $6$.",
+      "explicacao": "**Falso.** O limite olha para os valores **perto** de 3. Veja o modelo da questão 7: $f(4) = 3$ mas o limite é $8$.",
       "correta": false
     },
     {
@@ -3082,14 +3088,14 @@
       "avg": "derivadas-basicas",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "Derive $f(x) = 2 \\operatorname{sen}{\\left(x \\right)} + 5 \\cos{\\left(x \\right)}$.",
-      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $- 5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$.",
+      "enunciado": "Derive $f(x) = 7 \\operatorname{sen}{\\left(x \\right)} + 3 \\cos{\\left(x \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $- 3 \\operatorname{sen}{\\left(x \\right)} + 7 \\cos{\\left(x \\right)}$.",
       "alternativas": [
-        "$- 5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$",
-        "$5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$",
-        "$5 \\operatorname{sen}{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}$",
-        "$2 \\operatorname{sen}{\\left(x \\right)} - 5 \\cos{\\left(x \\right)}$",
-        "$- 5 \\operatorname{sen}{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}$"
+        "$- 3 \\operatorname{sen}{\\left(x \\right)} + 7 \\cos{\\left(x \\right)}$",
+        "$3 \\operatorname{sen}{\\left(x \\right)} + 7 \\cos{\\left(x \\right)}$",
+        "$3 \\operatorname{sen}{\\left(x \\right)} - 7 \\cos{\\left(x \\right)}$",
+        "$7 \\operatorname{sen}{\\left(x \\right)} - 3 \\cos{\\left(x \\right)}$",
+        "$- 3 \\operatorname{sen}{\\left(x \\right)} - 7 \\cos{\\left(x \\right)}$"
       ],
       "correta": 0
     },
@@ -3222,7 +3228,7 @@
       "avg": "derivadas-basicas",
       "tipo": "vf",
       "dificuldade": 1,
-      "enunciado": "$(3^x)' = 3^x \\ln 3$.",
+      "enunciado": "$(7^x)' = 7^x \\ln 7$.",
       "explicacao": "**Verdadeiro.** Exponencial com base $a$: $(a^x)' = a^x \\ln a$.",
       "correta": true
     },
@@ -3399,14 +3405,14 @@
       "avg": "regra-cadeia",
       "tipo": "multipla",
       "dificuldade": 3,
-      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(\\sqrt{4 x^{2} + 1} \\right)}$.",
-      "explicacao": "Use $\\ln\\sqrt u = \\tfrac12\\ln u$ e depois $(\\ln u)' = \\dfrac{u'}{u}$. Resultado: $f'(x) = \\frac{4 x}{4 x^{2} + 1}$.",
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(\\sqrt{25 x^{2} + 1} \\right)}$.",
+      "explicacao": "Use $\\ln\\sqrt u = \\tfrac12\\ln u$ e depois $(\\ln u)' = \\dfrac{u'}{u}$. Resultado: $f'(x) = \\frac{25 x}{25 x^{2} + 1}$.",
       "alternativas": [
-        "$\\frac{4 x}{4 x^{2} + 1}$",
-        "$\\frac{8 x}{4 x^{2} + 1}$",
-        "$\\frac{8 x}{\\sqrt{4 x^{2} + 1}}$",
-        "$\\frac{4 x}{\\sqrt{4 x^{2} + 1}}$",
-        "$\\frac{x}{4 x^{2} + 1}$"
+        "$\\frac{25 x}{25 x^{2} + 1}$",
+        "$\\frac{50 x}{25 x^{2} + 1}$",
+        "$\\frac{50 x}{\\sqrt{25 x^{2} + 1}}$",
+        "$\\frac{25 x}{\\sqrt{25 x^{2} + 1}}$",
+        "$\\frac{x}{25 x^{2} + 1}$"
       ],
       "correta": 0
     },
@@ -3471,8 +3477,8 @@
       "avg": "regra-cadeia",
       "tipo": "vf",
       "dificuldade": 1,
-      "enunciado": "A derivada de $\\operatorname{sen}(3x^2)$ é $\\cos(3x^2)$.",
-      "explicacao": "**Falso.** Falta multiplicar pela derivada de dentro: $6x\\cos(3x^2)$.",
+      "enunciado": "A derivada de $\\operatorname{sen}(2x^2)$ é $\\cos(2x^2)$.",
+      "explicacao": "**Falso.** Falta multiplicar pela derivada de dentro: $4x\\cos(2x^2)$.",
       "correta": false
     },
     {
@@ -3939,13 +3945,13 @@
       "avg": "funcao-afim",
       "tipo": "multipla",
       "dificuldade": 1,
-      "enunciado": "Com $P(x) = 35 + 25x$ (questão 2 da revisão), quanto custam 4 horas de serviço?",
-      "explicacao": "$P(4) = 35 + 25\\cdot4 = 35 + 100 = 135$ reais.",
+      "enunciado": "Com $P(x) = 40 + 30x$ (o encanador do modelo da questão 2), quanto custam 4 horas de serviço?",
+      "explicacao": "$P(4) = 40 + 30\\cdot4 = 40 + 120 = 160$ reais.",
       "alternativas": [
-        "R\\$ 135,00",
-        "R\\$ 100,00",
-        "R\\$ 240,00",
-        "R\\$ 165,00"
+        "R\\$ 160,00",
+        "R\\$ 120,00",
+        "R\\$ 280,00",
+        "R\\$ 190,00"
       ],
       "correta": 0
     },
@@ -3956,11 +3962,11 @@
       "avg": "funcao-afim",
       "tipo": "multipla",
       "dificuldade": 2,
-      "enunciado": "Com $P(x) = 35 + 25x$, quantas horas de serviço dão R\\$ 160,00?",
-      "explicacao": "$35 + 25x = 160 \\Rightarrow 25x = 125 \\Rightarrow x = 5$ horas.",
+      "enunciado": "Com $P(x) = 40 + 30x$, quantas horas de serviço dão R\\$ 190,00?",
+      "explicacao": "$40 + 30x = 190 \\Rightarrow 30x = 150 \\Rightarrow x = 5$ horas.",
       "alternativas": [
         "$5$",
-        "$6{,}4$",
+        "$6{,}3$",
         "$4$",
         "$7$"
       ],

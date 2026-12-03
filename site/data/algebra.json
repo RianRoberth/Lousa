@@ -2,6 +2,51 @@
   "materia": "algebra",
   "aulas": [
     {
+      "id": "2026-11-11",
+      "data": "2026-11-11",
+      "titulo": "Subespaço gerado por 3 vetores",
+      "topicos": [
+        "determinante",
+        "LI e LD",
+        "equação do subespaço",
+        "base",
+        "dimensão"
+      ],
+      "fotos": [
+        "fotos/fotos-da-aula/2026-11-11/1570201782066352241-0.jpg",
+        "fotos/fotos-da-aula/2026-11-11/1570201782066352241-1.jpg",
+        "fotos/fotos-da-aula/2026-11-11/1570201782066352241-2.jpg"
+      ],
+      "resumo": "- **Passo 1:** monte o determinante com os 3 vetores (Sarrus).\n- **det ≠ 0:** são **LI**, geram **todo o $\\mathbb{R}^3$**. Dimensão 3, não tem equação.\n- **det = 0:** são **LD**. Escolha **dois** vetores em que um **não** é múltiplo do outro.\n- **Equação:** determinante com $x\\;y\\;z$ na 1ª linha e os dois vetores embaixo, igualado a $0$.\n- O resultado é um **plano**: dimensão 2, e a base são os dois vetores escolhidos.",
+      "transcricao": "**Base de um subespaço**\n\n**Ex. 1** Encontre a equação do subespaço:\n\n**a)** Dados os vetores $v_1 = (1,3,1)$, $v_2 = (0,2,5)$ e $v_3 = (2,1,1)$\n\n$$\\begin{vmatrix} 1 & 3 & 1 \\\\ 0 & 2 & 5 \\\\ 2 & 1 & 1 \\end{vmatrix}\\begin{matrix} 1 & 3 \\\\ 0 & 2 \\\\ 2 & 1 \\end{matrix} = (2 + 30 + 0) - (4 + 5 + 0)$$\n\n$= 32 - 9 = \\boxed{23}$; portanto os três vetores são linearmente independentes (LI). Geram todo o espaço $\\mathbb{R}^3$.\n\n$S = \\{x, y, z \\in \\mathbb{R}^3\\}$: dimensão $= 3$\n\n**b)** Dados os vetores $v_1 = (-2,1,1)$, $v_2 = (1,-2,3)$ e $v_3 = (2,-4,6)$\n\n$$\\begin{vmatrix} -2 & 1 & 1 \\\\ 1 & -2 & 3 \\\\ 2 & -4 & 6 \\end{vmatrix}\\begin{matrix} -2 & 1 \\\\ 1 & -2 \\\\ 2 & -4 \\end{matrix} = (24 + 6 - 4) - (-4 + 24 + 6)$$\n\n$= 26 - 26 = \\boxed{0}$; portanto são linearmente dependentes (LD).\n\n- Escolha dois vetores, onde um não seja múltiplo do outro.\n\n$$\\begin{vmatrix} x & y & z \\\\ -2 & 1 & 1 \\\\ 1 & -2 & 3 \\end{vmatrix}\\begin{matrix} x & y \\\\ -2 & 1 \\\\ 1 & -2 \\end{matrix}$$\n\n$= (3x + y + 4z) - (z - 2x - 6y) =$\n\n$= 3x + y + 4z - z + 2x + 6y$\n\n$$\\boxed{S = \\{(x,y,z) \\in \\mathbb{R}^3 \\mid 5x + 7y + 3z = 0\\}}$$\n\nDimensão $= 2$\n\n**Atividade p/ AVC**\n\n**Ex.** Encontre a equação do subespaço e defina sua base:\n\na) $v_1 = (1,1,1)$, $v_2 = (0,2,-1)$ e $v_3 = (1,3,0)$\n\nb) $v_1 = (2,0,1)$, $v_2 = (1,-1,0)$ e $v_3 = (3,-1,1)$\n\nc) $v_1 = (1,2,3)$, $v_2 = (0,1,2)$ e $v_3 = (2,5,8)$\n\nd) $v_1 = (1,0,0)$, $v_2 = (0,1,0)$ e $v_3 = (0,0,1)$\n\ne) $v_1 = (2,2,-1)$, $v_2 = (1,0,3)$ e $v_3 = (0,0,1)$",
+      "aprofundamento": "### O roteiro\n1. **Determinante dos 3 vetores.**\n2. Deu **diferente de 0** → LI → o subespaço é o $\\mathbb{R}^3$ inteiro. Base: os próprios 3 vetores. **dim 3**.\n3. Deu **0** → LD → eles estão num mesmo plano. Pegue 2 vetores **não múltiplos** (no item b, $v_3 = 2v_2$, então use $v_1$ e $v_2$).\n4. Monte o determinante com $x\\;y\\;z$ em cima e os dois vetores embaixo. Iguale a 0: essa é a **equação**.\n5. A **base** são os dois vetores escolhidos. **dim 2**.\n\n> Por que funciona: um ponto $(x,y,z)$ está no plano dos dois vetores exatamente quando os três são LD, ou seja, quando esse determinante dá zero.\n\n### Atalho para a equação\nA equação $ax + by + cz = 0$ tem $(a,b,c) = v_1 \\times v_2$ (o produto vetorial). No item b: $(-2,1,1)\\times(1,-2,3) = (5,7,3)$ → $5x + 7y + 3z = 0$ ✓.\n\n### Gabarito da atividade\n| Item | det | Resultado | Base | dim |\n|---|---|---|---|---|\n| a | $0$ (LD: $v_3 = v_1 + v_2$) | $-3x + y + 2z = 0$ | $(1,1,1)$, $(0,2,-1)$ | 2 |\n| b | $0$ (LD: $v_3 = v_1 + v_2$) | $x + y - 2z = 0$ | $(2,0,1)$, $(1,-1,0)$ | 2 |\n| c | $0$ (LD: $v_3 = 2v_1 + v_2$) | $x - 2y + z = 0$ | $(1,2,3)$, $(0,1,2)$ | 2 |\n| d | $1$ (LI) | todo o $\\mathbb{R}^3$ | $(1,0,0)$, $(0,1,0)$, $(0,0,1)$ | 3 |\n| e | $-2$ (LI) | todo o $\\mathbb{R}^3$ | os três vetores | 3 |\n\nA equação pode aparecer multiplicada por $-1$ (no a, $3x - y - 2z = 0$): é a mesma coisa.\nPara conferir, troque cada vetor da base na equação: tem que dar 0. Ex. (a): $(0,2,-1) \\Rightarrow 0 + 2 - 2 = 0$ ✓.\n\n### Erros comuns\n- Escolher dois vetores **múltiplos** (ex.: $v_2$ e $v_3$ no item b). Aí o determinante com $x\\;y\\;z$ dá $0 = 0$ e não sai equação.\n- Esquecer que o grupo das diagonais para a esquerda entra com **sinal trocado**.",
+      "referencias": [
+        {
+          "titulo": "Álgebra linear (Khan Academy em português)",
+          "url": "https://pt.khanacademy.org/math/linear-algebra",
+          "tipo": "site",
+          "descricao": "Khan Academy"
+        }
+      ],
+      "videos": [
+        {
+          "id": "KzJ6gqH-k0o",
+          "titulo": "Base e dimensão de subespaços vetoriais",
+          "canal": "Flávia Konowalenko"
+        },
+        {
+          "id": "KuvtecXr5yI",
+          "titulo": "Como saber se um conjunto é LI ou LD",
+          "canal": "Grings"
+        },
+        {
+          "id": "cUimpH2-Ano",
+          "titulo": "Produto misto entre três vetores",
+          "canal": "Grings"
+        }
+      ]
+    },
+    {
       "id": "2026-11-18",
       "data": "2026-11-18",
       "data_aproximada": true,
@@ -248,6 +293,62 @@
       "topico": "módulo",
       "frente": "Simplifique $\\sqrt{18}$",
       "verso": "$\\sqrt{9\\cdot2} = 3\\sqrt2$"
+    },
+    {
+      "id": "2026-11-11-f1",
+      "aula": "2026-11-11",
+      "topico": "determinante",
+      "frente": "3 vetores: qual a primeira conta?",
+      "verso": "O **determinante** deles (Sarrus)."
+    },
+    {
+      "id": "2026-11-11-f2",
+      "aula": "2026-11-11",
+      "topico": "LI e LD",
+      "frente": "det $\\ne 0$ significa…",
+      "verso": "**LI**: geram todo o $\\mathbb{R}^3$, dimensão 3."
+    },
+    {
+      "id": "2026-11-11-f3",
+      "aula": "2026-11-11",
+      "topico": "LI e LD",
+      "frente": "det $= 0$ significa…",
+      "verso": "**LD**: estão num mesmo plano, dimensão 2."
+    },
+    {
+      "id": "2026-11-11-f4",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "frente": "Como achar a equação quando dá LD?",
+      "verso": "Determinante com $x\\;y\\;z$ na 1ª linha e **dois vetores não múltiplos** embaixo, igualado a 0."
+    },
+    {
+      "id": "2026-11-11-f5",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "frente": "Atalho para os coeficientes da equação",
+      "verso": "$(a,b,c) = v_1 \\times v_2$ → $ax + by + cz = 0$"
+    },
+    {
+      "id": "2026-11-11-f6",
+      "aula": "2026-11-11",
+      "topico": "base",
+      "frente": "Base do plano gerado (caso LD)",
+      "verso": "Os **dois vetores não múltiplos** que você escolheu."
+    },
+    {
+      "id": "2026-11-11-f7",
+      "aula": "2026-11-11",
+      "topico": "base",
+      "frente": "Por que não posso usar $v_2 = (1,-2,3)$ e $v_3 = (2,-4,6)$?",
+      "verso": "$v_3 = 2v_2$: são múltiplos, então geram só uma reta."
+    },
+    {
+      "id": "2026-11-11-f8",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "frente": "$5x + 7y + 3z = 0$ e $-5x - 7y - 3z = 0$ são o mesmo plano?",
+      "verso": "**Sim.** Multiplicar a equação toda por $-1$ não muda nada."
     }
   ],
   "questoes": [
@@ -572,6 +673,110 @@
       "enunciado": "Verifique se $(1,0,1)$, $(0,1,1)$ e $(1,1,0)$ são LI ou LD.",
       "resposta": "Produto misto: ↘ $0 + 0 + 0 = 0$, ↙ $1 + 1 + 0 = 2$ → $0 - 2 = -2 \\ne 0$ → **LI**.",
       "explicacao": "Três vetores em $\\mathbb{R}^3$: determinante diferente de zero → LI."
+    },
+    {
+      "id": "2026-11-11-q1",
+      "aula": "2026-11-11",
+      "topico": "determinante",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Os vetores $(1,0,2)$, $(0,1,1)$ e $(1,1,0)$ geram que subespaço?",
+      "explicacao": "Sarrus: ↘ $0 + 0 + 0 = 0$, ↙ $2 + 1 + 0 = 3$ → $\\det = 0 - 3 = -3 \\ne 0$. São LI e geram todo o $\\mathbb{R}^3$.",
+      "alternativas": [
+        "Todo o $\\mathbb{R}^3$ (dimensão 3)",
+        "Um plano (dimensão 2)",
+        "Uma reta (dimensão 1)",
+        "Só o vetor nulo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-11-q2",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Ache a equação do subespaço gerado por $(1,2,0)$, $(0,1,1)$ e $(1,3,1)$.",
+      "explicacao": "$\\det = 0$ (o 3º é a soma dos dois primeiros). Com $(1,2,0)$ e $(0,1,1)$: $(1,2,0)\\times(0,1,1) = (2,-1,1)$ → $2x - y + z = 0$.",
+      "alternativas": [
+        "$2x - y + z = 0$",
+        "$2x + y + z = 0$",
+        "$x + 2y = 0$",
+        "Gera todo o $\\mathbb{R}^3$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-11-q3",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Ache a equação do subespaço gerado por $(1,1,0)$, $(2,0,1)$ e $(4,2,1)$.",
+      "explicacao": "$\\det = 0$ (o 3º é $2v_1 + v_2$). $(1,1,0)\\times(2,0,1) = (1,-1,-2)$ → $x - y - 2z = 0$.",
+      "alternativas": [
+        "$x - y - 2z = 0$",
+        "$x + y - 2z = 0$",
+        "$x - y + 2z = 0$",
+        "Gera todo o $\\mathbb{R}^3$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-11-q4",
+      "aula": "2026-11-11",
+      "topico": "LI e LD",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Se o determinante dos 3 vetores dá diferente de zero, eles geram todo o $\\mathbb{R}^3$.",
+      "explicacao": "**Verdadeiro.** São LI, e 3 vetores LI em $\\mathbb{R}^3$ formam uma base.",
+      "correta": true
+    },
+    {
+      "id": "2026-11-11-q5",
+      "aula": "2026-11-11",
+      "topico": "base",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "$(1,2,3)$ e $(2,4,6)$ servem como base de um plano.",
+      "explicacao": "**Falso.** $(2,4,6) = 2\\cdot(1,2,3)$: são múltiplos e geram só uma reta.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-11-q6",
+      "aula": "2026-11-11",
+      "topico": "dimensão",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Três vetores de $\\mathbb{R}^3$ deram $\\det = 0$, e dois deles não são múltiplos. Qual a dimensão do subespaço gerado?",
+      "explicacao": "LD com dois não múltiplos → plano → **dimensão 2**.",
+      "alternativas": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-11-q7",
+      "aula": "2026-11-11",
+      "topico": "equação do subespaço",
+      "tipo": "aberta",
+      "dificuldade": 3,
+      "enunciado": "Verifique se $(3,0,1)$, $(1,2,0)$ e $(4,2,1)$ são LI ou LD, ache a equação do subespaço gerado e uma base.",
+      "explicacao": "Determinante primeiro; se der 0, use dois vetores não múltiplos.",
+      "resposta": "$\\det = (6 + 0 + 2) - (8 + 0 + 0) = 0$ → **LD** ($v_3 = v_1 + v_2$).\n\n$$\\begin{vmatrix} x & y & z \\\\ 3 & 0 & 1 \\\\ 1 & 2 & 0 \\end{vmatrix} = -2x + y + 6z$$\n\nEquação: $-2x + y + 6z = 0$ (ou $2x - y - 6z = 0$). Base $\\{(3,0,1),\\ (1,2,0)\\}$, **dim 2**."
+    },
+    {
+      "id": "2026-11-11-q8",
+      "aula": "2026-11-11",
+      "topico": "determinante",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "(Atividade, item a) Ache a equação do subespaço gerado por $(1,1,1)$, $(0,2,-1)$ e $(1,3,0)$ e uma base.",
+      "explicacao": "Confira com o gabarito da explicação da aula.",
+      "resposta": "$\\det = 0$ ($v_3 = v_1 + v_2$). Com $v_1$ e $v_2$: $-3x + y + 2z = 0$. Base $\\{(1,1,1),\\ (0,2,-1)\\}$, dim 2."
     }
   ],
   "mapa": {
@@ -610,6 +815,10 @@
         "titulo": "Subespaços",
         "aula": "2026-11-18",
         "filhos": [
+          {
+            "titulo": "Subespaço gerado: det e equação do plano",
+            "aula": "2026-11-11"
+          },
           {
             "titulo": "Base: isolar e separar"
           },

@@ -87,7 +87,7 @@
       "materia": "calculo1",
       "prioridade": "alta",
       "titulo": "Prova AVG hoje",
-      "texto": "97 questões por assunto, cola e simulado igual à revisão.",
+      "texto": "97 questões por assunto, cola e simulado no modelo da revisão.",
       "link": "#/avg"
     },
     {
@@ -145,7 +145,7 @@
         "titulo": "Limite por substituição",
         "icone": "arrow-right",
         "revisao": "Q3",
-        "cola": "Substitua o valor de $x$. Se não aparecer divisão por zero, o resultado é o limite.\n$$\\lim_{x\\to5}(3x-4) = 3\\cdot5 - 4 = 11$$",
+        "cola": "Substitua o valor de $x$. Se não aparecer divisão por zero, o resultado é o limite.\n$$\\lim_{x\\to2}(5x+1) = 5\\cdot2 + 1 = 11$$",
         "videos": []
       },
       {
@@ -153,7 +153,7 @@
         "titulo": "Limite 0/0: fatorar e simplificar",
         "icone": "divide",
         "revisao": "Q4, Q7, Q10",
-        "cola": "1. Substitua. Deu $\\tfrac00$? **Fatore.**\n2. Corte o fator que zera e substitua de novo.\n$$\\frac{x^2-9}{x^2-x-6} = \\frac{(x-3)(x+3)}{(x-3)(x+2)} = \\frac{x+3}{x+2} \\to \\frac65$$\n- $a^2 - b^2 = (a-b)(a+b)$\n- $x^2 + bx + c$: dois números com soma $b$ e produto $c$\n- **Por partes:** o valor **no** ponto não importa, só o de **perto**.",
+        "cola": "1. Substitua. Deu $\\tfrac00$? **Fatore.**\n2. Corte o fator que zera e substitua de novo.\n$$\\frac{x^2-25}{x^2-3x-10} = \\frac{(x-5)(x+5)}{(x-5)(x+2)} = \\frac{x+5}{x+2} \\to \\frac{10}{7}$$\n- $a^2 - b^2 = (a-b)(a+b)$\n- $x^2 + bx + c$: dois números com soma $b$ e produto $c$\n- **Por partes:** o valor **no** ponto não importa, só o de **perto**.",
         "videos": [
           {
             "id": "NhTJKXNeEC4",
@@ -191,7 +191,7 @@
         "titulo": "Regra da cadeia",
         "icone": "link-simple",
         "revisao": "Q1, Q11",
-        "cola": "**Fora × dentro.**\n| $f$ | $f'$ |\n|---|---|\n| $\\operatorname{sen}u$ | $\\cos u\\cdot u'$ |\n| $\\cos u$ | $-\\operatorname{sen}u\\cdot u'$ |\n| $e^u$ | $e^u\\cdot u'$ |\n| $\\ln u$ | $\\frac{u'}{u}$ |\n| $\\sqrt u$ | $\\frac{u'}{2\\sqrt u}$ |\n\n$\\ln\\sqrt{9x^2+4} = \\tfrac12\\ln(9x^2+4)$ → $f' = \\tfrac12\\cdot\\frac{18x}{9x^2+4} = \\frac{9x}{9x^2+4}$",
+        "cola": "**Fora × dentro.**\n| $f$ | $f'$ |\n|---|---|\n| $\\operatorname{sen}u$ | $\\cos u\\cdot u'$ |\n| $\\cos u$ | $-\\operatorname{sen}u\\cdot u'$ |\n| $e^u$ | $e^u\\cdot u'$ |\n| $\\ln u$ | $\\frac{u'}{u}$ |\n| $\\sqrt u$ | $\\frac{u'}{2\\sqrt u}$ |\n\n$\\ln\\sqrt{x^2+5} = \\tfrac12\\ln(x^2+5)$ → $f' = \\tfrac12\\cdot\\frac{2x}{x^2+5} = \\frac{x}{x^2+5}$",
         "videos": [
           {
             "id": "vdZnk6Febko",
@@ -210,7 +210,7 @@
         "titulo": "Derivação implícita",
         "icone": "flow-arrow",
         "revisao": "Q5",
-        "cola": "1. Derive os dois lados em relação a $x$.\n2. Todo termo com $y$ ganha $y'$: $(y^3)' = 3y^2y'$.\n3. $x^2y$ é **produto**: $2xy + x^2y'$.\n4. Junte os $y'$ de um lado e isole.\n$$2xy + x^2y' + 3y^2y' = 0 \\Rightarrow y' = \\frac{-2xy}{x^2+3y^2}$$",
+        "cola": "1. Derive os dois lados em relação a $x$.\n2. Todo termo com $y$ ganha $y'$: $(y^3)' = 3y^2y'$.\n3. $x^2y$ é **produto**: $2xy + x^2y'$.\n4. Junte os $y'$ de um lado e isole.\n$$x^2y + y^2 = 4:\\; 2xy + x^2y' + 2y\\,y' = 0 \\Rightarrow y' = \\frac{-2xy}{x^2+2y}$$",
         "videos": [
           {
             "id": "rG1bR9_TrRA",
@@ -229,7 +229,7 @@
         "titulo": "Ponto crítico: máximo ou mínimo",
         "icone": "chart-line-up",
         "revisao": "Q12",
-        "cola": "1. $f'(x) = 0$ → acha o $x$\n2. Troque em $f$ → acha o $y$\n3. $f''(x) > 0$ → **mínimo**; $f''(x) < 0$ → **máximo**\n$$f = x^2 - 8x + 19:\\; f' = 2x - 8 = 0 \\Rightarrow x = 4,\\; f(4) = 3,\\; f'' = 2 > 0$$\n$(4, 3)$ é mínimo. Cuidado com a ordem: $(x, y)$.",
+        "cola": "1. $f'(x) = 0$ → acha o $x$\n2. Troque em $f$ → acha o $y$\n3. $f''(x) > 0$ → **mínimo**; $f''(x) < 0$ → **máximo**\n$$f = x^2 - 4x + 9:\\; f' = 2x - 4 = 0 \\Rightarrow x = 2,\\; f(2) = 5,\\; f'' = 2 > 0$$\n$(2, 5)$ é mínimo. Cuidado com a ordem: $(x, y)$.",
         "videos": [
           {
             "id": "enE4NWYz6Vw",
@@ -248,7 +248,7 @@
         "titulo": "Problemas com função afim",
         "icone": "currency-circle-dollar",
         "revisao": "Q2, Q9",
-        "cola": "$$P(x) = \\text{fixo} + \\text{taxa}\\cdot x$$\n**Mesmo custo?** Iguale as duas funções e resolva.\n$$68 = 20 + 3x \\Rightarrow x = 16$$",
+        "cola": "$$P(x) = \\text{fixo} + \\text{taxa}\\cdot x$$\n**Mesmo custo?** Iguale as duas funções e resolva.\n$$50 = 14 + 4x \\Rightarrow x = 9$$",
         "videos": [
           {
             "id": "KbvcwmMnv7c",
