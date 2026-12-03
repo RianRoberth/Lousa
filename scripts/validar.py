@@ -162,6 +162,21 @@ def main() -> int:
         if d is not None:
             validar_materia(mid, d)
 
+    # Módulo de prova (ex.: Prova AVG): temas existem e as questões apontam para eles
+    avg = g.get("avg")
+    if avg:
+        data_ok("geral.json avg", avg.get("data"))
+        temas = {t.get("id") for t in avg.get("temas", [])}
+        mat = ler(DATA / f"{avg.get('materia')}.json") if avg.get("materia") else None
+        if mat is None:
+            erro("geral.json avg", f"matéria inválida {avg.get('materia')!r}")
+        else:
+            usados = {q["avg"] for q in mat.get("questoes", []) if q.get("avg")}
+            for t in usados - temas:
+                erro("geral.json avg", f"questões com tema inexistente {t!r}")
+            for t in temas - usados:
+                erro("geral.json avg", f"tema sem questões {t!r}")
+
     if erros:
         print(f"{len(erros)} problema(s):")
         print("\n".join(f"  - {e}" for e in erros))

@@ -1,6 +1,6 @@
 {
   "turma": "Engenharia de Software · 2º semestre",
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-03",
   "materias": [
     {
       "id": "logica",
@@ -43,6 +43,14 @@
       "titulo": "Prova de Álgebra Analítica",
       "data": "2026-12-02",
       "descricao": "Vetores (módulo, produtos, LI/LD) e base e dimensão de subespaço."
+    },
+    {
+      "id": "prova-avg-calculo",
+      "tipo": "prova",
+      "materia": "calculo1",
+      "titulo": "Prova AVG de Cálculo I",
+      "data": "2026-12-03",
+      "descricao": "Cai o conteúdo da Revisão parte 2 (19/11)."
     }
   ],
   "arquivos": [
@@ -76,9 +84,16 @@
   ],
   "recomendacoes": [
     {
-      "materia": "algebra",
+      "materia": "calculo1",
       "prioridade": "alta",
-      "titulo": "Prova hoje: vetores e base",
+      "titulo": "Prova AVG hoje",
+      "texto": "97 questões por assunto, cola e simulado igual à revisão.",
+      "link": "#/avg"
+    },
+    {
+      "materia": "algebra",
+      "prioridade": "media",
+      "titulo": "Álgebra: vetores e base de subespaço",
       "texto": "Sarrus, produto misto e LI/LD. Faça a mini prova das duas aulas.",
       "link": "#/materia/algebra/aula/2026-11-25"
     },
@@ -117,5 +132,169 @@
       "texto": "Review × Retrospective e limite de WIP caem muito.",
       "link": "#/materia/engsoft/aula/guia-ageis"
     }
-  ]
+  ],
+  "avg": {
+    "titulo": "Prova AVG",
+    "materia": "calculo1",
+    "data": "2026-12-03",
+    "aula": "2026-11-19",
+    "descricao": "O professor avisou: cai o que está na Revisão parte 2. Treine por assunto, leia a cola e faça o simulado.",
+    "temas": [
+      {
+        "id": "limite-direto",
+        "titulo": "Limite por substituição",
+        "icone": "arrow-right",
+        "revisao": "Q3",
+        "cola": "Substitua o valor de $x$. Se não aparecer divisão por zero, o resultado é o limite.\n$$\\lim_{x\\to5}(3x-4) = 3\\cdot5 - 4 = 11$$",
+        "videos": []
+      },
+      {
+        "id": "limite-zero-zero",
+        "titulo": "Limite 0/0: fatorar e simplificar",
+        "icone": "divide",
+        "revisao": "Q4, Q7, Q10",
+        "cola": "1. Substitua. Deu $\\tfrac00$? **Fatore.**\n2. Corte o fator que zera e substitua de novo.\n$$\\frac{x^2-9}{x^2-x-6} = \\frac{(x-3)(x+3)}{(x-3)(x+2)} = \\frac{x+3}{x+2} \\to \\frac65$$\n- $a^2 - b^2 = (a-b)(a+b)$\n- $x^2 + bx + c$: dois números com soma $b$ e produto $c$\n- **Por partes:** o valor **no** ponto não importa, só o de **perto**.",
+        "videos": [
+          {
+            "id": "NhTJKXNeEC4",
+            "titulo": "Indeterminação em limites: fatoração",
+            "canal": "Matemateca"
+          },
+          {
+            "id": "EVgc1dDmKxA",
+            "titulo": "Limites: indeterminação 0/0",
+            "canal": "Grings"
+          }
+        ]
+      },
+      {
+        "id": "derivadas-basicas",
+        "titulo": "Derivadas: potência, exponencial, sen e cos",
+        "icone": "function",
+        "revisao": "Q6, Q8",
+        "cola": "| $f$ | $f'$ |\n|---|---|\n| $x^n$ | $n\\,x^{n-1}$ |\n| $e^x$ | $e^x$ |\n| $a^x$ | $a^x\\ln a$ |\n| $\\ln x$ | $\\frac1x$ |\n| $\\operatorname{sen}x$ | $\\cos x$ |\n| $\\cos x$ | $-\\operatorname{sen}x$ |",
+        "videos": [
+          {
+            "id": "8piOdjEI4iw",
+            "titulo": "Derivar exponencial, trigonométrica e log",
+            "canal": "k-Desperta"
+          },
+          {
+            "id": "z_sbcpUVq_Q",
+            "titulo": "Derivadas de sen(x) e cos(x)",
+            "canal": "Khan Academy Brasil"
+          }
+        ]
+      },
+      {
+        "id": "regra-cadeia",
+        "titulo": "Regra da cadeia",
+        "icone": "link-simple",
+        "revisao": "Q1, Q11",
+        "cola": "**Fora × dentro.**\n| $f$ | $f'$ |\n|---|---|\n| $\\operatorname{sen}u$ | $\\cos u\\cdot u'$ |\n| $\\cos u$ | $-\\operatorname{sen}u\\cdot u'$ |\n| $e^u$ | $e^u\\cdot u'$ |\n| $\\ln u$ | $\\frac{u'}{u}$ |\n| $\\sqrt u$ | $\\frac{u'}{2\\sqrt u}$ |\n\n$\\ln\\sqrt{9x^2+4} = \\tfrac12\\ln(9x^2+4)$ → $f' = \\tfrac12\\cdot\\frac{18x}{9x^2+4} = \\frac{9x}{9x^2+4}$",
+        "videos": [
+          {
+            "id": "vdZnk6Febko",
+            "titulo": "Regra da cadeia",
+            "canal": "Professor Jonathan Zangeski"
+          },
+          {
+            "id": "E4vL2JW2hro",
+            "titulo": "Regra da cadeia com raiz",
+            "canal": "Prof Raimundo Augusto"
+          }
+        ]
+      },
+      {
+        "id": "implicita",
+        "titulo": "Derivação implícita",
+        "icone": "flow-arrow",
+        "revisao": "Q5",
+        "cola": "1. Derive os dois lados em relação a $x$.\n2. Todo termo com $y$ ganha $y'$: $(y^3)' = 3y^2y'$.\n3. $x^2y$ é **produto**: $2xy + x^2y'$.\n4. Junte os $y'$ de um lado e isole.\n$$2xy + x^2y' + 3y^2y' = 0 \\Rightarrow y' = \\frac{-2xy}{x^2+3y^2}$$",
+        "videos": [
+          {
+            "id": "rG1bR9_TrRA",
+            "titulo": "Derivada implícita",
+            "canal": "Matemática Fácil"
+          },
+          {
+            "id": "tU2E-UhCP0w",
+            "titulo": "Derivada de função implícita",
+            "canal": "Professor Aquino"
+          }
+        ]
+      },
+      {
+        "id": "pontos-criticos",
+        "titulo": "Ponto crítico: máximo ou mínimo",
+        "icone": "chart-line-up",
+        "revisao": "Q12",
+        "cola": "1. $f'(x) = 0$ → acha o $x$\n2. Troque em $f$ → acha o $y$\n3. $f''(x) > 0$ → **mínimo**; $f''(x) < 0$ → **máximo**\n$$f = x^2 - 8x + 19:\\; f' = 2x - 8 = 0 \\Rightarrow x = 4,\\; f(4) = 3,\\; f'' = 2 > 0$$\n$(4, 3)$ é mínimo. Cuidado com a ordem: $(x, y)$.",
+        "videos": [
+          {
+            "id": "enE4NWYz6Vw",
+            "titulo": "Pontos críticos, máximos e mínimos",
+            "canal": "Professor Jonathan Zangeski"
+          },
+          {
+            "id": "PK0g2sLAPvE",
+            "titulo": "Teste da derivada segunda",
+            "canal": "Bote Fé na Matemática"
+          }
+        ]
+      },
+      {
+        "id": "funcao-afim",
+        "titulo": "Problemas com função afim",
+        "icone": "currency-circle-dollar",
+        "revisao": "Q2, Q9",
+        "cola": "$$P(x) = \\text{fixo} + \\text{taxa}\\cdot x$$\n**Mesmo custo?** Iguale as duas funções e resolva.\n$$68 = 20 + 3x \\Rightarrow x = 16$$",
+        "videos": [
+          {
+            "id": "KbvcwmMnv7c",
+            "titulo": "Função do 1º grau (afim)",
+            "canal": "Gis com Giz"
+          }
+        ]
+      }
+    ],
+    "referencias": [
+      {
+        "titulo": "Banco de exercícios de derivadas",
+        "url": "https://cursos.ime.unicamp.br/disciplinas/calculo/derivada",
+        "tipo": "exercicios",
+        "descricao": "IME-Unicamp, separado por tema"
+      },
+      {
+        "titulo": "Lista de limites e derivadas",
+        "url": "https://pessoal.ect.ufrn.br/~rbatista/files/c1/lista_lim_deriv.pdf",
+        "tipo": "exercicios",
+        "descricao": "UFRN, PDF"
+      },
+      {
+        "titulo": "Lista de limites (0/0)",
+        "url": "https://sites.icmc.usp.br/andcarva/sma353/listas2023/lista_modulo02.pdf",
+        "tipo": "exercicios",
+        "descricao": "ICMC-USP, PDF"
+      },
+      {
+        "titulo": "Gabarito da lista de limites",
+        "url": "https://sites.icmc.usp.br/andcarva/sma353/listas2023/Modulo02_Gabarito.pdf",
+        "tipo": "exercicios",
+        "descricao": "ICMC-USP, PDF"
+      },
+      {
+        "titulo": "Lista de derivadas e regra da cadeia",
+        "url": "https://sites.icmc.usp.br/andcarva/sma353/listas2023/lista_modulo03.pdf",
+        "tipo": "exercicios",
+        "descricao": "ICMC-USP, PDF"
+      },
+      {
+        "titulo": "Lista de máximos e mínimos",
+        "url": "https://sites.icmc.usp.br/andcarva/sma353/listas2023/lista_modulo04.pdf",
+        "tipo": "exercicios",
+        "descricao": "ICMC-USP, PDF"
+      }
+    ]
+  }
 }

@@ -191,12 +191,18 @@ const tagExemplo = x => x?.exemplo ? ' <span class="exemplo" title="Conteúdo de
 /* ================= Molduras ================= */
 async function desenharMolduras(caminho) {
   const atual = (caminho.match(/^\/materia\/([\w-]+)/) || [])[1];
-  const secao = atual || caminho.startsWith('/materias') ? 'materias' : caminho.startsWith('/calendario') ? 'agenda' : caminho.startsWith('/arquivos') ? 'arquivos' : 'hoje';
+  const secao = caminho.startsWith('/avg') ? 'avg' : atual || caminho.startsWith('/materias') ? 'materias' : caminho.startsWith('/calendario') ? 'agenda' : caminho.startsWith('/arquivos') ? 'arquivos' : 'hoje';
   const dados = await todasMaterias();
   const p = Progresso.ler();
   const link = (href, nome, rotulo, ativo) => `<a href="${href}" class="${ativo ? 'ativo' : ''}" ${ativo ? 'aria-current="page"' : ''}>${ic(nome)}<span>${rotulo}</span></a>`;
 
+  const avg = G.avg ? (() => {
+    const n = diasAte(G.avg.data);
+    const selo = n === 0 ? 'hoje' : n === 1 ? 'amanhã' : n > 1 ? `${n} dias` : '';
+    return `<a href="#/avg" class="avg-link ${secao === 'avg' ? 'ativo' : ''}" ${cor(materiaPorId(G.avg.materia))} ${secao === 'avg' ? 'aria-current="page"' : ''}>${ic('target')}<span>${esc(G.avg.titulo)}</span>${selo ? `<span class="avg-selo">${selo}</span>` : ''}</a>`;
+  })() : '';
   $('#menu').innerHTML = `
+    ${avg}
     ${link('#/', 'hoje', 'Hoje', secao === 'hoje')}
     ${link('#/calendario', 'agenda', 'Agenda', secao === 'agenda')}
     ${link('#/arquivos', 'arquivos', 'Arquivos', secao === 'arquivos')}
@@ -209,6 +215,7 @@ async function desenharMolduras(caminho) {
     }).join('')}`;
 
   $('#barra-mobile').innerHTML = `
+    ${G.avg ? `<a href="#/avg" class="avg-link ${secao === 'avg' ? 'ativo' : ''}" ${cor(materiaPorId(G.avg.materia))}>${ic('target')}<span>AVG</span></a>` : ''}
     ${link('#/', 'hoje', 'Hoje', secao === 'hoje')}
     ${link('#/materias', 'materias', 'Matérias', secao === 'materias')}
     ${link('#/calendario', 'agenda', 'Agenda', secao === 'agenda')}
@@ -259,6 +266,7 @@ async function paginaInicio() {
 
   app.innerHTML = `
     <h1 class="oculto">Hoje</h1>
+    ${bannerAVG()}
     <div class="topo-inicio">
       ${quadroDestaque(destaque)}
       <section class="painel ritmo spot" aria-label="Sequência de estudo">
@@ -292,7 +300,7 @@ function quadroDestaque(a) {
     <p class="titulo escrever">${esc(a.titulo)}</p>
     <div class="contagem">${n === 0 ? '<b>hoje!</b>' : n === 1 ? '<b>amanhã</b>' : `faltam <b data-contar="${n}">${n}</b> dias`}
       <span class="detalhe">${ic('hora')}${fmtData(a.data, { weekday: 'short', day: 'numeric', month: 'short' })}${a.hora ? `, ${esc(a.hora)}` : ''}</span></div>
-    ${m ? `<div class="acoes"><a class="botao peq" href="#/materia/${m.id}/provas">${ic('prova')}Mini prova</a><a class="botao peq" href="#/materia/${m.id}/flashcards">${ic('cards')}Cards</a></div>` : ''}
+    ${m ? `<div class="acoes">${G.avg && G.avg.materia === a.materia && G.avg.data === a.data ? `<a class="botao peq" href="#/avg">${ic('target')}Prova AVG</a>` : ''}<a class="botao peq" href="#/materia/${m.id}/provas">${ic('prova')}Mini prova</a><a class="botao peq" href="#/materia/${m.id}/flashcards">${ic('cards')}Cards</a></div>` : ''}
     <div class="pinceis" aria-hidden="true">${pinceis}</div>
   </section>`;
 }
@@ -526,7 +534,8 @@ function normalizar(q) {
   return { ...q };
 }
 
-function fazerProva(el, m, d, questoes, filtroAula) {
+function fazerProva(el, m, d, questoes, filtroAula, voltar) {
+  const volta = voltar || (() => abaProvas(el, m, d, filtroAula));
   const qs = questoes.map(normalizar);
   el.innerHTML = `<form id="prova" class="prova">
     <div class="prova-status" id="p-status"><div class="progresso"><i style="width:0"></i></div><span>0/${qs.length}</span></div>
@@ -540,7 +549,7 @@ function fazerProva(el, m, d, questoes, filtroAula) {
     </fieldset>`).join('')}
     <div class="acoes" id="p-acoes"><button class="botao cheio" type="submit">Corrigir</button>
     <button class="botao" type="button" id="p-cancelar">Desistir</button></div></form>`;
-  $('#p-cancelar').onclick = () => abaProvas(el, m, d, filtroAula);
+  $('#p-cancelar').onclick = () => volta();
   window.scrollTo(0, 0);
 
   $('#prova').addEventListener('input', () => {
@@ -597,7 +606,7 @@ function fazerProva(el, m, d, questoes, filtroAula) {
     };
     desenhar();
     $('#prova').prepend(placar);
-    placar.addEventListener('click', ev => { if (ev.target.id === 'p-nova') abaProvas(el, m, d, filtroAula); });
+    placar.addEventListener('click', ev => { if (ev.target.id === 'p-nova') volta(); });
 
     abertas.forEach(i => {
       const bloco = $(`.questao[data-i="${i}"]`);
@@ -658,6 +667,91 @@ async function paginaAula(mid, aid) {
     </div>
   </article>`;
   $$('.galeria button').forEach(b => b.onclick = () => abrirFoto(b.dataset.src));
+}
+
+/* ================= Prova AVG ================= */
+function bannerAVG() {
+  const a = G.avg;
+  if (!a) return '';
+  const n = diasAte(a.data);
+  if (n < 0) return '';
+  const m = materiaPorId(a.materia);
+  return `<a class="avg-banner spot" href="#/avg" ${cor(m)}>
+    <span class="avg-quando">${n === 0 ? 'hoje' : n === 1 ? 'amanhã' : `em ${n} dias`}</span>
+    <span class="txt"><b>${esc(a.titulo)} de ${esc(m.nome)}</b><span class="sub">${esc(a.descricao)}</span></span>
+    <span class="botao cheio peq">${ic('target')}Treinar</span></a>`;
+}
+
+function sortearSimulado(qs, temas, total = 20) {
+  const escolhidas = [];
+  temas.forEach(t => escolhidas.push(...embaralhar(qs.filter(q => q.avg === t.id && q.tipo !== 'aberta')).slice(0, 2)));
+  const resto = embaralhar(qs.filter(q => !escolhidas.includes(q) && q.tipo !== 'aberta'));
+  return embaralhar([...escolhidas, ...resto.slice(0, Math.max(0, total - escolhidas.length))]);
+}
+
+async function paginaAVG() {
+  const a = G.avg;
+  if (!a) return naoEncontrado();
+  const m = materiaPorId(a.materia);
+  const d = await carregarMateria(a.materia);
+  const qs = d.questoes.filter(q => q.avg);
+  const revisao = qs.filter(q => q.revisao).sort((x, y) => x.revisao - y.revisao);
+  const p = Progresso.ler();
+  const nota = chave => {
+    const u = p.provas.filter(r => r.aula === chave).slice(-1)[0];
+    return u ? `<span class="tema-nota ${u.acertos / u.total >= .7 ? 'bom' : ''}" title="Último treino">${u.acertos}/${u.total}</span>` : '';
+  };
+  const n = diasAte(a.data);
+  const notasSim = [['avg:revisao', 'Revisão'], ['avg:sorteado', 'Sorteado']].filter(([k]) => nota(k)).map(([k, r]) => `<span>${r} ${nota(k)}</span>`).join('');
+
+  app.innerHTML = `<div class="avg" ${cor(m)}>
+    <section class="quadro avg-hero" aria-label="${esc(a.titulo)}">
+      <span class="rotulo">${esc(m.nome)}, ${fmtData(a.data, { weekday: 'long', day: 'numeric', month: 'long' })}</span>
+      <h1 class="titulo escrever">${esc(a.titulo)}${n === 0 ? ' é hoje!' : ''}</h1>
+      <p class="avg-desc">${esc(a.descricao)}</p>
+      <div class="acoes">
+        <button class="botao" type="button" id="avg-rev">${ic('prova')}Simulado da revisão (${revisao.length})</button>
+        <button class="botao" type="button" id="avg-mix">${ic('shuffle')}Simulado sorteado (20)</button>
+        <a class="botao" href="#/materia/${m.id}/aula/${esc(a.aula)}">${ic('aula')}Gabarito da revisão</a>
+      </div>
+      ${notasSim ? `<div class="avg-notas">${notasSim}</div>` : ''}
+      <div class="pinceis" aria-hidden="true"><i style="background:${esc(m.cor)}"></i><i style="background:var(--tinta-3)"></i></div>
+    </section>
+
+    <section class="secao">
+      <div class="secao-cab"><h2>Treinar por assunto</h2><span class="sub">${plural(qs.length, 'questão', 'questões')}</span></div>
+      <div class="avg-temas">${a.temas.map(t => {
+        const k = qs.filter(q => q.avg === t.id).length;
+        return `<article class="painel tema spot">
+          <div class="tema-cab"><span class="tarefa-ic">${ic(t.icone)}</span>
+            <div><h3>${esc(t.titulo)}</h3><span class="sub">Na revisão: ${esc(t.revisao)}</span></div>${nota('avg:' + t.id)}</div>
+          <details class="cola"><summary>${ic('note-pencil')}Cola</summary><div class="md">${md(t.cola)}</div>
+            ${(t.videos || []).length ? `<div class="tema-videos">${t.videos.map(v => `<a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${ic('video')}<span>${esc(v.titulo)} <span class="sub">${esc(v.canal)}</span></span></a>`).join('')}</div>` : ''}</details>
+          <button class="botao cheio largo" type="button" data-tema="${esc(t.id)}">Treinar ${k} questões</button>
+        </article>`;
+      }).join('')}</div>
+    </section>
+
+    ${(a.referencias || []).length ? `<section class="secao"><h2>Mais exercícios na internet</h2><div class="refs">${a.referencias.map(r =>
+      `<a class="ref spot" href="${esc(r.url)}" target="_blank" rel="noopener"><span class="ref-ic">${ic(ICONE_REF[r.tipo] || 'link')}</span>
+        <span><b>${esc(r.titulo)}</b>${r.descricao ? `<span class="sub">${esc(r.descricao)}</span>` : ''}</span>${ic('fora')}</a>`).join('')}</div></section>` : ''}
+  </div>`;
+
+  const abrir = (titulo, lista, chave) => {
+    app.innerHTML = `<div class="avg" ${cor(m)}>
+      <button class="voltar" type="button" id="avg-voltar">${ic('ant')}${esc(a.titulo)}</button>
+      <h1>${esc(titulo)}</h1><div id="avg-prova"></div></div>`;
+    const volta = () => { paginaAVG().then(() => Anim.aplicar()); window.scrollTo(0, 0); };
+    $('#avg-voltar').onclick = volta;
+    fazerProva($('#avg-prova'), m, d, lista, chave, volta);
+  };
+  $('#avg-rev').onclick = () => abrir('Simulado da revisão', revisao, 'avg:revisao');
+  $('#avg-mix').onclick = () => abrir('Simulado sorteado', sortearSimulado(qs, a.temas), 'avg:sorteado');
+  $$('[data-tema]').forEach(b => b.onclick = () => {
+    const t = a.temas.find(x => x.id === b.dataset.tema);
+    const lista = qs.filter(q => q.avg === t.id);
+    abrir(t.titulo, [...embaralhar(lista.filter(q => q.tipo !== 'aberta')), ...lista.filter(q => q.tipo === 'aberta')], 'avg:' + t.id);
+  });
 }
 
 /* ================= Agenda ================= */
@@ -745,6 +839,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#lightbox
 const ROTAS = [
   [/^\/?$/, () => paginaInicio()],
   [/^\/materias$/, () => paginaListaMaterias()],
+  [/^\/avg$/, () => paginaAVG()],
   [/^\/materia\/([\w-]+)\/aula\/([\w-]+)$/, m => paginaAula(m[1], m[2])],
   [/^\/materia\/([\w-]+)(?:\/(aulas|mapa|flashcards|provas))?$/, (m, q) => paginaMateria(m[1], m[2], q)],
   [/^\/calendario$/, (m, q) => paginaCalendario(q)],

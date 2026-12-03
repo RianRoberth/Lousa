@@ -485,6 +485,65 @@
           "canal": "Professor Aquino"
         }
       ]
+    },
+    {
+      "id": "2026-11-19",
+      "data": "2026-11-19",
+      "titulo": "Revisão parte 2: o que cai na Prova AVG",
+      "topicos": [
+        "Limite por substituição",
+        "Limite 0/0: fatorar e simplificar",
+        "Derivadas: potência, exponencial, sen e cos",
+        "Regra da cadeia",
+        "Derivação implícita",
+        "Ponto crítico: máximo ou mínimo",
+        "Problemas com função afim"
+      ],
+      "fotos": [],
+      "resumo": "- **Limite:** substitua. Deu $\\tfrac00$? **Fatore e corte.** O valor $f(a)$ não muda o limite.\n- **Derivadas:** $(a^x)' = a^x\\ln a$, $(e^x)' = e^x$, $(\\operatorname{sen}x)' = \\cos x$, $(\\cos x)' = -\\operatorname{sen}x$.\n- **Cadeia:** derivada de fora × derivada de dentro. $(\\ln u)' = \\frac{u'}{u}$.\n- **Implícita:** derive tudo; cada termo com $y$ ganha $y'$; isole o $y'$.\n- **Máx/mín:** $f' = 0$ acha o $x$; $f'' > 0$ mínimo, $f'' < 0$ máximo.\n- **Função afim:** $P(x) = \\text{fixo} + \\text{taxa}\\cdot x$.",
+      "transcricao": "*Lista impressa: Cálculo Diferencial e Integral I, Revisão parte 2 (19/11/2026).*\n\n**Questão 1**\n\nSeja $f(x) = \\ln\\left(\\sqrt{9x^2+4}\\right)$. Qual é $f'(x)$?\n\nA) $\\dfrac{18x}{\\sqrt{9x^2+4}}$\nB) $\\dfrac{9x}{9x^2+4}$\nC) $\\dfrac{18x}{9x^2+4}$\nD) $\\dfrac{9x}{\\sqrt{9x^2+4}}$\nE) $\\dfrac{x}{9x^2+4}$\n\n**Questão 2**\n\nUma técnica cobra R\\$ 35,00 pela visita e R\\$ 25,00 por hora de serviço. Se $x$ é o número de horas, qual função dá o preço total $P(x)$, em reais?\n\nA) $P(x) = 25x$\nB) $P(x) = 35x + 25$\nC) $P(x) = 35 + 25x$\nD) $P(x) = 60x$\nE) $P(x) = 35 - 25x$\n\n**Questão 3**\n\nDetermine o limite de $f(x) = 3x - 4$ quando $x \\to 5$.\n\nA) $9$\nB) $10$\nC) $12$\nD) $11$\nE) $15$\n\n**Questão 4**\n\nConsidere $f(x) = \\dfrac{x^2-9}{x-3}$, definida para $x \\ne 3$. Determine o limite de $f(x)$ quando $x \\to 3$.\n\nA) $6$\nB) $0$\nC) $3$\nD) $9$\nE) O limite não existe.\n\n**Questão 5**\n\nSeja $x^2y + y^3 = 10$. Use a derivação implícita para achar $y'$ em função de $x$ e $y$.\n\nA) $y' = \\dfrac{2xy}{x^2+3y^2}$\nB) $y' = \\dfrac{2}{x^2+3y^2}$\nC) $y' = \\dfrac{-2y}{x^2+3y^2}$\nD) $y' = \\dfrac{2x}{x^2+3y^2}$\nE) $y' = \\dfrac{-2xy}{x^2+3y^2}$\n\n**Questão 6**\n\nConsidere $f(x) = 3^x + 4e^x$. Qual é $f'(x)$?\n\nA) $3^x + 4e^x$\nB) $3^x\\ln(3) + 4e^x$\nC) $x\\,3^{x-1} + 4e^x$\nD) $\\ln(3) + 4e^x$\nE) $3^x\\ln(x) + 4e^x$\n\n**Questão 7**\n\nConsidere $f(x) = \\begin{cases} \\dfrac{x^2-9}{x-3}, & x \\ne 3 \\\\ 2, & x = 3 \\end{cases}$. Qual é o limite de $f(x)$ quando $x \\to 3$?\n\nA) $2$\nB) $3$\nC) $6$\nD) $0$\nE) O limite não existe.\n\n**Questão 8**\n\nSeja $f(x) = 4\\operatorname{sen}(x) + 3\\cos(x)$. Determine $f'(x)$.\n\nA) $4\\cos(x) + 3\\operatorname{sen}(x)$\nB) $4\\operatorname{sen}(x) - 3\\cos(x)$\nC) $4\\cos(x) - 3\\operatorname{sen}(x)$\nD) $-4\\cos(x) + 3\\operatorname{sen}(x)$\nE) $-4\\operatorname{sen}(x) - 3\\cos(x)$\n\n**Questão 9**\n\nPlano A: fixo de R\\$ 68,00. Plano B: R\\$ 20,00 mais R\\$ 3,00 por ligação. Para quantas ligações os dois planos têm o mesmo custo?\n\nA) $12$\nB) $14$\nC) $18$\nD) $16$\nE) $20$\n\n**Questão 10**\n\nConsidere $f(x) = \\dfrac{x^2-9}{x^2-x-6}$. Determine o limite de $f(x)$ quando $x \\to 3$.\n\nA) $\\dfrac65$\nB) $\\dfrac56$\nC) $1$\nD) $0$\nE) O limite não existe.\n\n**Questão 11**\n\nSeja $f(x) = \\operatorname{sen}(3x^2)$. Determine $f'(x)$ usando a regra da cadeia.\n\nA) $3x\\cos(3x^2)$\nB) $6x\\cos(3x^2)$\nC) $6x\\operatorname{sen}(3x^2)$\nD) $-6x\\cos(3x^2)$\nE) $\\cos(3x^2)$\n\n**Questão 12**\n\nConsidere $f(x) = x^2 - 8x + 19$. Determine o ponto crítico e classifique-o.\n\nA) $(4, 3)$ é ponto de mínimo local.\nB) $(4, 3)$ é ponto de máximo local.\nC) $(4, 3)$ é ponto de sela.\nD) $(3, 4)$ é ponto de mínimo local.\nE) $(3, 4)$ é ponto de máximo local.",
+      "aprofundamento": "### Gabarito\n| Questão | Resposta | Assunto |\n|---|---|---|\n| 1 | **B** | Regra da cadeia |\n| 2 | **C** | Problemas com função afim |\n| 3 | **D** | Limite por substituição |\n| 4 | **A** | Limite 0/0: fatorar e simplificar |\n| 5 | **E** | Derivação implícita |\n| 6 | **B** | Derivadas: potência, exponencial, sen e cos |\n| 7 | **C** | Limite 0/0: fatorar e simplificar |\n| 8 | **C** | Derivadas: potência, exponencial, sen e cos |\n| 9 | **D** | Problemas com função afim |\n| 10 | **A** | Limite 0/0: fatorar e simplificar |\n| 11 | **B** | Regra da cadeia |\n| 12 | **A** | Ponto crítico: máximo ou mínimo |\n\nCada questão tem a resolução passo a passo no botão **Por quê?** depois de corrigir a prova. O módulo **Prova AVG** (menu lateral) junta tudo com a cola de cada assunto.",
+      "referencias": [
+        {
+          "titulo": "Banco de exercícios de derivadas (IME-Unicamp)",
+          "url": "https://cursos.ime.unicamp.br/disciplinas/calculo/derivada",
+          "tipo": "exercicios",
+          "descricao": "Regra da cadeia e derivação implícita, por tema"
+        },
+        {
+          "titulo": "Lista de limites e derivadas (UFRN)",
+          "url": "https://pessoal.ect.ufrn.br/~rbatista/files/c1/lista_lim_deriv.pdf",
+          "tipo": "exercicios",
+          "descricao": "PDF aberto"
+        }
+      ],
+      "videos": [
+        {
+          "id": "NhTJKXNeEC4",
+          "titulo": "Indeterminação em limites: fatoração",
+          "canal": "Matemateca"
+        },
+        {
+          "id": "8piOdjEI4iw",
+          "titulo": "Derivar exponencial, trigonométrica e logarítmica",
+          "canal": "k-Desperta"
+        },
+        {
+          "id": "vdZnk6Febko",
+          "titulo": "Regra da cadeia",
+          "canal": "Professor Jonathan Zangeski"
+        },
+        {
+          "id": "rG1bR9_TrRA",
+          "titulo": "Derivada implícita",
+          "canal": "Matemática Fácil"
+        },
+        {
+          "id": "enE4NWYz6Vw",
+          "titulo": "Pontos críticos, máximos e mínimos",
+          "canal": "Professor Jonathan Zangeski"
+        }
+      ]
     }
   ],
   "flashcards": [
@@ -1096,6 +1155,111 @@
       "topico": "derivação implícita",
       "frente": "Último passo da derivação implícita",
       "verso": "Juntar os termos com $y'$ e **isolar** $y'$."
+    },
+    {
+      "id": "2026-11-19-f1",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "frente": "Como começar qualquer limite?",
+      "verso": "**Substitua** o valor. Se der um número, acabou."
+    },
+    {
+      "id": "2026-11-19-f2",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "frente": "Substituí e deu $\\tfrac00$. E agora?",
+      "verso": "**Fatore** em cima e embaixo, corte o fator que zera e substitua de novo."
+    },
+    {
+      "id": "2026-11-19-f3",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "frente": "Fatore $x^2 - 9$",
+      "verso": "$(x-3)(x+3)$: diferença de quadrados $a^2 - b^2 = (a-b)(a+b)$."
+    },
+    {
+      "id": "2026-11-19-f4",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "frente": "Fatore $x^2 - x - 6$",
+      "verso": "Dois números com soma $-1$ e produto $-6$: $-3$ e $2$ → $(x-3)(x+2)$."
+    },
+    {
+      "id": "2026-11-19-f5",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "frente": "Função por partes com $f(3) = 2$: o limite em 3 é 2?",
+      "verso": "**Não necessariamente.** O limite olha para **perto** de 3, não para o 3."
+    },
+    {
+      "id": "2026-11-19-f6",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "frente": "$(a^x)'$ e $(e^x)'$",
+      "verso": "$(a^x)' = a^x\\ln a$ e $(e^x)' = e^x$"
+    },
+    {
+      "id": "2026-11-19-f7",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "frente": "$(\\operatorname{sen}x)'$ e $(\\cos x)'$",
+      "verso": "$\\cos x$ e $-\\operatorname{sen}x$ (só o cosseno ganha o menos)"
+    },
+    {
+      "id": "2026-11-19-f8",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "frente": "Regra da cadeia em uma frase",
+      "verso": "Derivada de **fora** (mantendo o de dentro) **vezes** a derivada de **dentro**."
+    },
+    {
+      "id": "2026-11-19-f9",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "frente": "$(\\ln u)'$",
+      "verso": "$\\dfrac{u'}{u}$"
+    },
+    {
+      "id": "2026-11-19-f10",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "frente": "$\\ln\\sqrt{u}$ vira…",
+      "verso": "$\\tfrac12\\ln u$ (raiz é expoente $\\tfrac12$, que desce)"
+    },
+    {
+      "id": "2026-11-19-f11",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "frente": "$(\\operatorname{sen}(3x^2))'$",
+      "verso": "$6x\\cos(3x^2)$"
+    },
+    {
+      "id": "2026-11-19-f12",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "frente": "Derivada de $y^3$ (em relação a $x$)",
+      "verso": "$3y^2\\,y'$"
+    },
+    {
+      "id": "2026-11-19-f13",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "frente": "Derivada de $x^2y$",
+      "verso": "Regra do produto: $2xy + x^2y'$"
+    },
+    {
+      "id": "2026-11-19-f14",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "frente": "Receita do ponto crítico",
+      "verso": "1. $f'(x) = 0$ → acha $x$  \\n2. $f(x)$ → acha $y$  \\n3. $f'' > 0$ mínimo; $f'' < 0$ máximo"
+    },
+    {
+      "id": "2026-11-19-f15",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "frente": "Preço com valor fixo + valor por hora",
+      "verso": "$P(x) = \\text{fixo} + \\text{por hora}\\cdot x$"
     }
   ],
   "questoes": [
@@ -2172,6 +2336,1646 @@
       "enunciado": "A derivada de $(x^5 - 4x^3 - 7)^8$ é $8(x^5 - 4x^3 - 7)^7$.",
       "explicacao": "Falta multiplicar por $5x^4 - 12x^2$.",
       "correta": false
+    },
+    {
+      "id": "2026-11-19-q1",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "**(Revisão, questão 1)** Seja $f(x) = \\ln\\left(\\sqrt{9x^2+4}\\right)$. Qual é $f'(x)$?",
+      "explicacao": "Truque: raiz é expoente $\\tfrac12$, e o $\\tfrac12$ do $\\ln$ \"desce\":\n$$f(x) = \\ln\\left(9x^2+4\\right)^{1/2} = \\tfrac12\\ln(9x^2+4)$$\n$$f'(x) = \\tfrac12\\cdot\\dfrac{18x}{9x^2+4} = \\dfrac{9x}{9x^2+4}$$\nRegra: $(\\ln u)' = \\dfrac{u'}{u}$. Quem marca $\\frac{18x}{9x^2+4}$ esqueceu o $\\tfrac12$.",
+      "revisao": 1,
+      "alternativas": [
+        "$\\dfrac{18x}{\\sqrt{9x^2+4}}$",
+        "$\\dfrac{9x}{9x^2+4}$",
+        "$\\dfrac{18x}{9x^2+4}$",
+        "$\\dfrac{9x}{\\sqrt{9x^2+4}}$",
+        "$\\dfrac{x}{9x^2+4}$"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-11-19-q2",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "**(Revisão, questão 2)** Uma técnica cobra R\\$ 35,00 pela visita e R\\$ 25,00 por hora de serviço. Se $x$ é o número de horas, qual função dá o preço total $P(x)$, em reais?",
+      "explicacao": "Valor **fixo** fica sozinho (35); valor **por hora** multiplica o $x$ (25$x$). $P(x) = 35 + 25x$. $35x + 25$ troca os papéis.",
+      "revisao": 2,
+      "alternativas": [
+        "$P(x) = 25x$",
+        "$P(x) = 35x + 25$",
+        "$P(x) = 35 + 25x$",
+        "$P(x) = 60x$",
+        "$P(x) = 35 - 25x$"
+      ],
+      "correta": 2
+    },
+    {
+      "id": "2026-11-19-q3",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "**(Revisão, questão 3)** Determine o limite de $f(x) = 3x - 4$ quando $x \\to 5$.",
+      "explicacao": "Polinômio: é só substituir. $3\\cdot5 - 4 = 15 - 4 = 11$.",
+      "revisao": 3,
+      "alternativas": [
+        "$9$",
+        "$10$",
+        "$12$",
+        "$11$",
+        "$15$"
+      ],
+      "correta": 3
+    },
+    {
+      "id": "2026-11-19-q4",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "**(Revisão, questão 4)** Considere $f(x) = \\dfrac{x^2-9}{x-3}$, definida para $x \\ne 3$. Determine o limite de $f(x)$ quando $x \\to 3$.",
+      "explicacao": "Substituindo dá $\\tfrac00$: tem que fatorar. Diferença de quadrados:\n$$\\frac{x^2-9}{x-3} = \\frac{(x-3)(x+3)}{x-3} = x+3 \\;\\to\\; 3+3 = 6$$",
+      "revisao": 4,
+      "alternativas": [
+        "$6$",
+        "$0$",
+        "$3$",
+        "$9$",
+        "O limite não existe."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q5",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "**(Revisão, questão 5)** Seja $x^2y + y^3 = 10$. Use a derivação implícita para achar $y'$ em função de $x$ e $y$.",
+      "explicacao": "Derive os dois lados. $x^2y$ é produto; todo termo com $y$ ganha um $y'$:\n$$2xy + x^2y' + 3y^2y' = 0$$\n$$y'(x^2+3y^2) = -2xy \\;\\Rightarrow\\; y' = \\frac{-2xy}{x^2+3y^2}$$\nO sinal de menos vem de passar o $2xy$ para o outro lado.",
+      "revisao": 5,
+      "alternativas": [
+        "$y' = \\dfrac{2xy}{x^2+3y^2}$",
+        "$y' = \\dfrac{2}{x^2+3y^2}$",
+        "$y' = \\dfrac{-2y}{x^2+3y^2}$",
+        "$y' = \\dfrac{2x}{x^2+3y^2}$",
+        "$y' = \\dfrac{-2xy}{x^2+3y^2}$"
+      ],
+      "correta": 4
+    },
+    {
+      "id": "2026-11-19-q6",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "**(Revisão, questão 6)** Considere $f(x) = 3^x + 4e^x$. Qual é $f'(x)$?",
+      "explicacao": "$(a^x)' = a^x\\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 3^x\\ln 3 + 4e^x$. $x\\,3^{x-1}$ é a regra do tombo, que só vale quando o $x$ está na **base**.",
+      "revisao": 6,
+      "alternativas": [
+        "$3^x + 4e^x$",
+        "$3^x\\ln(3) + 4e^x$",
+        "$x\\,3^{x-1} + 4e^x$",
+        "$\\ln(3) + 4e^x$",
+        "$3^x\\ln(x) + 4e^x$"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-11-19-q7",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "**(Revisão, questão 7)** Considere $f(x) = \\begin{cases} \\dfrac{x^2-9}{x-3}, & x \\ne 3 \\\\ 2, & x = 3 \\end{cases}$. Qual é o limite de $f(x)$ quando $x \\to 3$?",
+      "explicacao": "O limite olha para **perto** de 3, não para o 3. Perto de 3 vale a primeira linha: $\\frac{(x-3)(x+3)}{x-3} = x+3 \\to 6$. O $f(3)=2$ é pegadinha.",
+      "revisao": 7,
+      "alternativas": [
+        "$2$",
+        "$3$",
+        "$6$",
+        "$0$",
+        "O limite não existe."
+      ],
+      "correta": 2
+    },
+    {
+      "id": "2026-11-19-q8",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "**(Revisão, questão 8)** Seja $f(x) = 4\\operatorname{sen}(x) + 3\\cos(x)$. Determine $f'(x)$.",
+      "explicacao": "$(\\operatorname{sen} x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen} x$. Então $4\\cos x - 3\\operatorname{sen} x$. O menos aparece só no cosseno.",
+      "revisao": 8,
+      "alternativas": [
+        "$4\\cos(x) + 3\\operatorname{sen}(x)$",
+        "$4\\operatorname{sen}(x) - 3\\cos(x)$",
+        "$4\\cos(x) - 3\\operatorname{sen}(x)$",
+        "$-4\\cos(x) + 3\\operatorname{sen}(x)$",
+        "$-4\\operatorname{sen}(x) - 3\\cos(x)$"
+      ],
+      "correta": 2
+    },
+    {
+      "id": "2026-11-19-q9",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "**(Revisão, questão 9)** Plano A: fixo de R\\$ 68,00. Plano B: R\\$ 20,00 mais R\\$ 3,00 por ligação. Para quantas ligações os dois planos têm o mesmo custo?",
+      "explicacao": "Iguale: $68 = 20 + 3x \\Rightarrow 3x = 48 \\Rightarrow x = 16$. Confira: $20 + 3\\cdot16 = 68$ ✓.",
+      "revisao": 9,
+      "alternativas": [
+        "$12$",
+        "$14$",
+        "$18$",
+        "$16$",
+        "$20$"
+      ],
+      "correta": 3
+    },
+    {
+      "id": "2026-11-19-q10",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "**(Revisão, questão 10)** Considere $f(x) = \\dfrac{x^2-9}{x^2-x-6}$. Determine o limite de $f(x)$ quando $x \\to 3$.",
+      "explicacao": "Dá $\\tfrac00$. Fatore em cima e embaixo ($x^2-x-6$: dois números que somam $-1$ e multiplicam $-6$: $-3$ e $2$):\n$$\\frac{(x-3)(x+3)}{(x-3)(x+2)} = \\frac{x+3}{x+2} \\;\\to\\; \\frac{6}{5}$$",
+      "revisao": 10,
+      "alternativas": [
+        "$\\dfrac65$",
+        "$\\dfrac56$",
+        "$1$",
+        "$0$",
+        "O limite não existe."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q11",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "**(Revisão, questão 11)** Seja $f(x) = \\operatorname{sen}(3x^2)$. Determine $f'(x)$ usando a regra da cadeia.",
+      "explicacao": "Derivada de fora (mantendo o de dentro) **vezes** derivada de dentro: $\\cos(3x^2)\\cdot 6x = 6x\\cos(3x^2)$. Só $\\cos(3x^2)$ esquece o $6x$.",
+      "revisao": 11,
+      "alternativas": [
+        "$3x\\cos(3x^2)$",
+        "$6x\\cos(3x^2)$",
+        "$6x\\operatorname{sen}(3x^2)$",
+        "$-6x\\cos(3x^2)$",
+        "$\\cos(3x^2)$"
+      ],
+      "correta": 1
+    },
+    {
+      "id": "2026-11-19-q12",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "**(Revisão, questão 12)** Considere $f(x) = x^2 - 8x + 19$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 2x - 8 = 0 \\Rightarrow x = 4$\n2. $f(4) = 16 - 32 + 19 = 3$ → ponto $(4, 3)$\n3. $f''(x) = 2 > 0$ → concavidade para cima → **mínimo**.",
+      "revisao": 12,
+      "alternativas": [
+        "$(4, 3)$ é ponto de mínimo local.",
+        "$(4, 3)$ é ponto de máximo local.",
+        "$(4, 3)$ é ponto de sela.",
+        "$(3, 4)$ é ponto de mínimo local.",
+        "$(3, 4)$ é ponto de máximo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q13",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 3} \\left(2 x + 7\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 3$: o resultado é $13$.",
+      "alternativas": [
+        "$13$",
+        "$14$",
+        "$12$",
+        "$1$",
+        "$15$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q14",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to -2} \\left(5 x - 1\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = -2$: o resultado é $-11$.",
+      "alternativas": [
+        "$-11$",
+        "$-10$",
+        "$-12$",
+        "$9$",
+        "$-9$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q15",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\left(x^{2} + 3 x - 1\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 2$: o resultado é $9$.",
+      "alternativas": [
+        "$9$",
+        "$10$",
+        "$8$",
+        "$-3$",
+        "$11$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q16",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 3} \\left(4 - x^{2}\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 3$: o resultado é $-5$.",
+      "alternativas": [
+        "$-5$",
+        "$-4$",
+        "$-6$",
+        "$-3$",
+        "$0$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q17",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\left(x^{3} - 2 x\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 2$: o resultado é $4$.",
+      "alternativas": [
+        "$4$",
+        "$5$",
+        "$3$",
+        "$-4$",
+        "$6$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q18",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to -1} \\left(2 x^{2} - x + 5\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = -1$: o resultado é $8$.",
+      "alternativas": [
+        "$8$",
+        "$9$",
+        "$7$",
+        "$6$",
+        "$10$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q19",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 4} \\left(\\sqrt{x + 5}\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 4$: o resultado é $3$.",
+      "alternativas": [
+        "$3$",
+        "$4$",
+        "$2$",
+        "$1$",
+        "$5$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q20",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 4} \\left(\\frac{x + 1}{x - 2}\\right)$.",
+      "explicacao": "Não dá $\\tfrac00$, então é só **substituir** $x = 4$: o resultado é $\\frac{5}{2}$.",
+      "alternativas": [
+        "$\\frac{5}{2}$",
+        "$\\frac{7}{2}$",
+        "$\\frac{3}{2}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{9}{2}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q21",
+      "aula": "2026-11-19",
+      "topico": "Limite por substituição",
+      "avg": "limite-direto",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Para calcular $\\lim\\limits_{x\\to2}(x^2+1)$ basta substituir $x = 2$, e o resultado é $5$.",
+      "explicacao": "Polinômio não tem divisão por zero: substitui direto. $2^2 + 1 = 5$.",
+      "correta": true
+    },
+    {
+      "id": "2026-11-19-q22",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\frac{x^{2} - 4}{x - 2}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-2)(x+2)}{x-2} = x+2 \\;\\to\\; 4$$",
+      "alternativas": [
+        "$4$",
+        "O limite não existe.",
+        "$0$",
+        "$-4$",
+        "$5$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q23",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 5} \\frac{x^{2} - 25}{x - 5}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-5)(x+5)}{x-5} = x+5 \\;\\to\\; 10$$",
+      "alternativas": [
+        "$10$",
+        "O limite não existe.",
+        "$0$",
+        "$-10$",
+        "$11$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q24",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to -1} \\frac{x^{2} - 1}{x + 1}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-1)(x+1)}{x+1} = x-1 \\;\\to\\; -2$$",
+      "alternativas": [
+        "$-2$",
+        "O limite não existe.",
+        "$0$",
+        "$2$",
+        "$-1$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q25",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\frac{x^{2} - 5 x + 6}{x - 2}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-2)(x-3)}{x-2} = x-3 \\;\\to\\; -1$$",
+      "alternativas": [
+        "$-1$",
+        "O limite não existe.",
+        "$0$",
+        "$1$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q26",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\frac{x^{2} + x - 6}{x - 2}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-2)(x+3)}{x-2} = x+3 \\;\\to\\; 5$$",
+      "alternativas": [
+        "$5$",
+        "O limite não existe.",
+        "$0$",
+        "$-5$",
+        "$6$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q27",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\frac{x^{2} - 4}{x^{2} - x - 2}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-2)(x+2)}{(x-2)(x+1)} = \\frac{x+2}{x+1} \\;\\to\\; \\frac{4}{3}$$",
+      "alternativas": [
+        "$\\frac{4}{3}$",
+        "O limite não existe.",
+        "$0$",
+        "$- \\frac{4}{3}$",
+        "$\\frac{7}{3}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q28",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 1} \\frac{x^{2} - 1}{x^{2} + 2 x - 3}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-1)(x+1)}{(x-1)(x+3)} = \\frac{x+1}{x+3} \\;\\to\\; \\frac{1}{2}$$",
+      "alternativas": [
+        "$\\frac{1}{2}$",
+        "O limite não existe.",
+        "$0$",
+        "$- \\frac{1}{2}$",
+        "$\\frac{3}{2}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q29",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 4} \\frac{x^{2} - 16}{x^{2} - x - 12}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-4)(x+4)}{(x-4)(x+3)} = \\frac{x+4}{x+3} \\;\\to\\; \\frac{8}{7}$$",
+      "alternativas": [
+        "$\\frac{8}{7}$",
+        "O limite não existe.",
+        "$0$",
+        "$- \\frac{8}{7}$",
+        "$\\frac{15}{7}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q30",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 2} \\frac{x^{3} - 8}{x - 2}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-2)(x^2+2x+4)}{x-2} = x^2+2x+4 \\;\\to\\; 12$$",
+      "alternativas": [
+        "$12$",
+        "O limite não existe.",
+        "$0$",
+        "$-12$",
+        "$13$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q31",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Calcule $\\lim\\limits_{x \\to 3} \\frac{x^{2} - 6 x + 9}{x - 3}$.",
+      "explicacao": "Substituindo dá $\\tfrac00$, então **fatore e corte**:\n$$\\frac{(x-3)^2}{x-3} = x-3 \\;\\to\\; 0$$",
+      "alternativas": [
+        "$0$",
+        "O limite não existe.",
+        "$1$",
+        "$2$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q32",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Seja $f(x) = \\begin{cases} \\frac{x^{2} - 4}{x - 2}, & x \\ne 2 \\\\ 7, & x = 2 \\end{cases}$. Quanto vale $\\lim\\limits_{x\\to2} f(x)$?",
+      "explicacao": "O limite não usa o valor **em** $2$ (o $7$ é pegadinha). Perto de $2$ vale a fração, que simplifica e dá $4$.",
+      "alternativas": [
+        "$4$",
+        "$7$",
+        "O limite não existe.",
+        "$0$",
+        "$11$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q33",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Seja $f(x) = \\begin{cases} \\frac{x^{2} - 25}{x - 5}, & x \\ne 5 \\\\ 1, & x = 5 \\end{cases}$. Quanto vale $\\lim\\limits_{x\\to5} f(x)$?",
+      "explicacao": "O limite não usa o valor **em** $5$ (o $1$ é pegadinha). Perto de $5$ vale a fração, que simplifica e dá $10$.",
+      "alternativas": [
+        "$10$",
+        "$1$",
+        "O limite não existe.",
+        "$0$",
+        "$11$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q34",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Seja $f(x) = \\begin{cases} \\frac{x^{2} - 1}{x - 1}, & x \\ne 1 \\\\ 5, & x = 1 \\end{cases}$. Quanto vale $\\lim\\limits_{x\\to1} f(x)$?",
+      "explicacao": "O limite não usa o valor **em** $1$ (o $5$ é pegadinha). Perto de $1$ vale a fração, que simplifica e dá $2$.",
+      "alternativas": [
+        "$2$",
+        "$5$",
+        "O limite não existe.",
+        "$0$",
+        "$7$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q35",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Calcule $\\lim\\limits_{x\\to4}\\dfrac{\\sqrt{x}-2}{x-4}$.",
+      "explicacao": "Dá $\\tfrac00$. Veja $x - 4$ como diferença de quadrados: $x - 4 = (\\sqrt x - 2)(\\sqrt x + 2)$.\n$$\\frac{\\sqrt x - 2}{(\\sqrt x - 2)(\\sqrt x + 2)} = \\frac{1}{\\sqrt x + 2} \\to \\frac{1}{4}$$",
+      "alternativas": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{2}$",
+        "$0$",
+        "$4$",
+        "O limite não existe."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q36",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Se ao substituir o valor aparece $\\tfrac00$, o limite não existe.",
+      "explicacao": "**Falso.** $\\tfrac00$ só avisa que precisa simplificar (fatorar). Na maioria das vezes o limite existe.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q37",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "Se $f(3) = 2$, então obrigatoriamente $\\lim\\limits_{x\\to3} f(x) = 2$.",
+      "explicacao": "**Falso.** O limite olha para os valores **perto** de 3. Veja a questão 7 da revisão: $f(3) = 2$ mas o limite é $6$.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q38",
+      "aula": "2026-11-19",
+      "topico": "Limite 0/0: fatorar e simplificar",
+      "avg": "limite-zero-zero",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Calcule passo a passo $\\lim\\limits_{x\\to-3}\\dfrac{x^2-9}{x^2+5x+6}$.",
+      "explicacao": "Fatore os dois e corte o fator que zera.",
+      "resposta": "Substituindo: $\\tfrac{9-9}{9-15+6} = \\tfrac00$. Fatorando:\n$$\\frac{(x-3)(x+3)}{(x+3)(x+2)} = \\frac{x-3}{x+2} \\to \\frac{-6}{-1} = 6$$"
+    },
+    {
+      "id": "2026-11-19-q39",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Qual é a derivada de $f(x) = 2^x + 5e^x$?",
+      "explicacao": "$(a^x)' = a^x \\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 2^x\\ln 2 + 5e^x$.",
+      "alternativas": [
+        "$2^{x} \\ln{\\left(2 \\right)} + 5 e^{x}$",
+        "$2^{x} + 5 e^{x}$",
+        "$2^{x - 1} x + 5 e^{x}$",
+        "$5 e^{x} + \\ln{\\left(2 \\right)}$",
+        "$2^{x} \\ln{\\left(x \\right)} + 5 e^{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q40",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Qual é a derivada de $f(x) = 5^x + e^x$?",
+      "explicacao": "$(a^x)' = a^x \\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 5^x\\ln 5 + e^x$.",
+      "alternativas": [
+        "$5^{x} \\ln{\\left(5 \\right)} + e^{x}$",
+        "$5^{x} + e^{x}$",
+        "$5^{x - 1} x + e^{x}$",
+        "$e^{x} + \\ln{\\left(5 \\right)}$",
+        "$5^{x} \\ln{\\left(x \\right)} + e^{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q41",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Qual é a derivada de $f(x) = 10^x + 3e^x$?",
+      "explicacao": "$(a^x)' = a^x \\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 10^x\\ln 10 + 3e^x$.",
+      "alternativas": [
+        "$10^{x} \\ln{\\left(10 \\right)} + 3 e^{x}$",
+        "$10^{x} + 3 e^{x}$",
+        "$10^{x - 1} x + 3 e^{x}$",
+        "$3 e^{x} + \\ln{\\left(10 \\right)}$",
+        "$10^{x} \\ln{\\left(x \\right)} + 3 e^{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q42",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Qual é a derivada de $f(x) = 7^x + 2e^x$?",
+      "explicacao": "$(a^x)' = a^x \\ln a$ e $(e^x)' = e^x$. Então $f'(x) = 7^x\\ln 7 + 2e^x$.",
+      "alternativas": [
+        "$7^{x} \\ln{\\left(7 \\right)} + 2 e^{x}$",
+        "$7^{x} + 2 e^{x}$",
+        "$7^{x - 1} x + 2 e^{x}$",
+        "$2 e^{x} + \\ln{\\left(7 \\right)}$",
+        "$7^{x} \\ln{\\left(x \\right)} + 2 e^{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q43",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = 2 \\operatorname{sen}{\\left(x \\right)} + 5 \\cos{\\left(x \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $- 5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$.",
+      "alternativas": [
+        "$- 5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$",
+        "$5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$",
+        "$5 \\operatorname{sen}{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}$",
+        "$2 \\operatorname{sen}{\\left(x \\right)} - 5 \\cos{\\left(x \\right)}$",
+        "$- 5 \\operatorname{sen}{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q44",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = - 3 \\operatorname{sen}{\\left(x \\right)} + 4 \\cos{\\left(x \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $- 4 \\operatorname{sen}{\\left(x \\right)} - 3 \\cos{\\left(x \\right)}$.",
+      "alternativas": [
+        "$- 4 \\operatorname{sen}{\\left(x \\right)} - 3 \\cos{\\left(x \\right)}$",
+        "$4 \\operatorname{sen}{\\left(x \\right)} - 3 \\cos{\\left(x \\right)}$",
+        "$4 \\operatorname{sen}{\\left(x \\right)} + 3 \\cos{\\left(x \\right)}$",
+        "$- 3 \\operatorname{sen}{\\left(x \\right)} - 4 \\cos{\\left(x \\right)}$",
+        "$- 4 \\operatorname{sen}{\\left(x \\right)} + 3 \\cos{\\left(x \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q45",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = 6 \\operatorname{sen}{\\left(x \\right)} - \\cos{\\left(x \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $\\operatorname{sen}{\\left(x \\right)} + 6 \\cos{\\left(x \\right)}$.",
+      "alternativas": [
+        "$\\operatorname{sen}{\\left(x \\right)} + 6 \\cos{\\left(x \\right)}$",
+        "$- \\operatorname{sen}{\\left(x \\right)} + 6 \\cos{\\left(x \\right)}$",
+        "$- \\operatorname{sen}{\\left(x \\right)} - 6 \\cos{\\left(x \\right)}$",
+        "$6 \\operatorname{sen}{\\left(x \\right)} + \\cos{\\left(x \\right)}$",
+        "$\\operatorname{sen}{\\left(x \\right)} - 6 \\cos{\\left(x \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q46",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = 5 \\operatorname{sen}{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}x)' = \\cos x$ e $(\\cos x)' = -\\operatorname{sen}x$. Só o cosseno troca o sinal. Resultado: $- 2 \\operatorname{sen}{\\left(x \\right)} + 5 \\cos{\\left(x \\right)}$.",
+      "alternativas": [
+        "$- 2 \\operatorname{sen}{\\left(x \\right)} + 5 \\cos{\\left(x \\right)}$",
+        "$2 \\operatorname{sen}{\\left(x \\right)} + 5 \\cos{\\left(x \\right)}$",
+        "$2 \\operatorname{sen}{\\left(x \\right)} - 5 \\cos{\\left(x \\right)}$",
+        "$5 \\operatorname{sen}{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}$",
+        "$- 2 \\operatorname{sen}{\\left(x \\right)} - 5 \\cos{\\left(x \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q47",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = 4 x^{3} - 2 x + 7$.",
+      "explicacao": "Regra do tombo $(x^n)' = n\\,x^{n-1}$; constante some; $(\\ln x)' = \\frac1x$; $(\\sqrt x)' = \\frac{1}{2\\sqrt x}$. Resultado: $12 x^{2} - 2$.",
+      "alternativas": [
+        "$12 x^{2} - 2$",
+        "$12 x^{2} + 5$",
+        "$12 x^{3} - 2$",
+        "$4 x^{2} - 2$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q48",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = x^{5} - 3 x^{2} + x$.",
+      "explicacao": "Regra do tombo $(x^n)' = n\\,x^{n-1}$; constante some; $(\\ln x)' = \\frac1x$; $(\\sqrt x)' = \\frac{1}{2\\sqrt x}$. Resultado: $5 x^{4} - 6 x + 1$.",
+      "alternativas": [
+        "$5 x^{4} - 6 x + 1$",
+        "$5 x^{4} - 6 x$",
+        "$5 x^{4} - 3 x + 1$",
+        "$x^{4} - 6 x + 1$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q49",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = \\sqrt{x} + \\ln{\\left(x \\right)}$.",
+      "explicacao": "Regra do tombo $(x^n)' = n\\,x^{n-1}$; constante some; $(\\ln x)' = \\frac1x$; $(\\sqrt x)' = \\frac{1}{2\\sqrt x}$. Resultado: $\\frac{1}{x} + \\frac{1}{2 \\sqrt{x}}$.",
+      "alternativas": [
+        "$\\frac{1}{x} + \\frac{1}{2 \\sqrt{x}}$",
+        "$2 \\sqrt{x} + \\frac{1}{x}$",
+        "$\\ln{\\left(x \\right)} + \\frac{1}{2 \\sqrt{x}}$",
+        "$\\frac{\\sqrt{x}}{2} + \\frac{1}{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q50",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Derive $f(x) = 7 e^{x} - 2 \\operatorname{sen}{\\left(x \\right)}$.",
+      "explicacao": "Regra do tombo $(x^n)' = n\\,x^{n-1}$; constante some; $(\\ln x)' = \\frac1x$; $(\\sqrt x)' = \\frac{1}{2\\sqrt x}$. Resultado: $7 e^{x} - 2 \\cos{\\left(x \\right)}$.",
+      "alternativas": [
+        "$7 e^{x} - 2 \\cos{\\left(x \\right)}$",
+        "$7 e^{x} + 2 \\cos{\\left(x \\right)}$",
+        "$7 x e^{x - 1} - 2 \\cos{\\left(x \\right)}$",
+        "$7 e^{x} - 2 \\operatorname{sen}{\\left(x \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q51",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "$(3^x)' = 3^x \\ln 3$.",
+      "explicacao": "**Verdadeiro.** Exponencial com base $a$: $(a^x)' = a^x \\ln a$.",
+      "correta": true
+    },
+    {
+      "id": "2026-11-19-q52",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "$(e^x)' = x\\,e^{x-1}$.",
+      "explicacao": "**Falso.** $(e^x)' = e^x$. A regra do tombo vale só quando o $x$ está na base.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q53",
+      "aula": "2026-11-19",
+      "topico": "Derivadas: potência, exponencial, sen e cos",
+      "avg": "derivadas-basicas",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "$(\\cos x)' = \\operatorname{sen} x$.",
+      "explicacao": "**Falso.** $(\\cos x)' = -\\operatorname{sen} x$.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q54",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\operatorname{sen}{\\left(5 x^{2} \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}u)' = \\cos u\\cdot u'$: derivada de fora vezes a de dentro. Resultado: $f'(x) = 10 x \\cos{\\left(5 x^{2} \\right)}$.",
+      "alternativas": [
+        "$10 x \\cos{\\left(5 x^{2} \\right)}$",
+        "$\\cos{\\left(5 x^{2} \\right)}$",
+        "$5 x \\cos{\\left(5 x^{2} \\right)}$",
+        "$- 10 x \\cos{\\left(5 x^{2} \\right)}$",
+        "$10 x \\operatorname{sen}{\\left(5 x^{2} \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q55",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\operatorname{sen}{\\left(x^{3} \\right)}$.",
+      "explicacao": "$(\\operatorname{sen}u)' = \\cos u\\cdot u'$: derivada de fora vezes a de dentro. Resultado: $f'(x) = 3 x^{2} \\cos{\\left(x^{3} \\right)}$.",
+      "alternativas": [
+        "$3 x^{2} \\cos{\\left(x^{3} \\right)}$",
+        "$\\cos{\\left(x^{3} \\right)}$",
+        "$3 x \\cos{\\left(x^{3} \\right)}$",
+        "$3 x^{2} \\operatorname{sen}{\\left(x^{3} \\right)}$",
+        "$- 3 x^{2} \\cos{\\left(x^{3} \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q56",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\cos{\\left(4 x^{2} \\right)}$.",
+      "explicacao": "$(\\cos u)' = -\\operatorname{sen}u\\cdot u'$: não esqueça o **menos** nem o $u'$. Resultado: $f'(x) = - 8 x \\operatorname{sen}{\\left(4 x^{2} \\right)}$.",
+      "alternativas": [
+        "$- 8 x \\operatorname{sen}{\\left(4 x^{2} \\right)}$",
+        "$8 x \\operatorname{sen}{\\left(4 x^{2} \\right)}$",
+        "$- \\operatorname{sen}{\\left(4 x^{2} \\right)}$",
+        "$- 4 x \\operatorname{sen}{\\left(4 x^{2} \\right)}$",
+        "$8 x \\cos{\\left(4 x^{2} \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q57",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\cos{\\left(2 x^{3} \\right)}$.",
+      "explicacao": "$(\\cos u)' = -\\operatorname{sen}u\\cdot u'$: não esqueça o **menos** nem o $u'$. Resultado: $f'(x) = - 6 x^{2} \\operatorname{sen}{\\left(2 x^{3} \\right)}$.",
+      "alternativas": [
+        "$- 6 x^{2} \\operatorname{sen}{\\left(2 x^{3} \\right)}$",
+        "$6 x^{2} \\operatorname{sen}{\\left(2 x^{3} \\right)}$",
+        "$- \\operatorname{sen}{\\left(2 x^{3} \\right)}$",
+        "$- 6 x \\operatorname{sen}{\\left(2 x^{3} \\right)}$",
+        "$- 2 x^{3} \\operatorname{sen}{\\left(2 x^{3} \\right)}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q58",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = e^{3 x^{2}}$.",
+      "explicacao": "$(e^u)' = e^u\\cdot u'$: repete o $e^u$ e multiplica pela derivada do expoente. Resultado: $f'(x) = 6 x e^{3 x^{2}}$.",
+      "alternativas": [
+        "$6 x e^{3 x^{2}}$",
+        "$e^{3 x^{2}}$",
+        "$3 x e^{3 x^{2}}$",
+        "$3 x^{2} e^{3 x^{2} - 1}$",
+        "$6 e^{3 x^{2}}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q59",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = e^{x^{2} + 1}$.",
+      "explicacao": "$(e^u)' = e^u\\cdot u'$: repete o $e^u$ e multiplica pela derivada do expoente. Resultado: $f'(x) = 2 x e^{x^{2} + 1}$.",
+      "alternativas": [
+        "$2 x e^{x^{2} + 1}$",
+        "$e^{x^{2} + 1}$",
+        "$\\left(x^{2} + 1\\right) e^{x^{2}}$",
+        "$x e^{x^{2} + 1}$",
+        "$2 e^{x^{2} + 1}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q60",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(x^{2} + 1 \\right)}$.",
+      "explicacao": "$(\\ln u)' = \\dfrac{u'}{u}$: derivada de dentro **sobre** o de dentro. Resultado: $f'(x) = \\frac{2 x}{x^{2} + 1}$.",
+      "alternativas": [
+        "$\\frac{2 x}{x^{2} + 1}$",
+        "$\\frac{1}{x^{2} + 1}$",
+        "$2 x \\ln{\\left(x^{2} + 1 \\right)}$",
+        "$\\frac{x}{x^{2} + 1}$",
+        "$\\frac{2}{x^{2} + 1}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q61",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(5 x^{3} + 2 \\right)}$.",
+      "explicacao": "$(\\ln u)' = \\dfrac{u'}{u}$: derivada de dentro **sobre** o de dentro. Resultado: $f'(x) = \\frac{15 x^{2}}{5 x^{3} + 2}$.",
+      "alternativas": [
+        "$\\frac{15 x^{2}}{5 x^{3} + 2}$",
+        "$\\frac{1}{5 x^{3} + 2}$",
+        "$15 x^{2} \\ln{\\left(5 x^{3} + 2 \\right)}$",
+        "$\\frac{5 x^{2}}{5 x^{3} + 2}$",
+        "$\\frac{15 x}{5 x^{3} + 2}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q62",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(\\sqrt{4 x^{2} + 1} \\right)}$.",
+      "explicacao": "Use $\\ln\\sqrt u = \\tfrac12\\ln u$ e depois $(\\ln u)' = \\dfrac{u'}{u}$. Resultado: $f'(x) = \\frac{4 x}{4 x^{2} + 1}$.",
+      "alternativas": [
+        "$\\frac{4 x}{4 x^{2} + 1}$",
+        "$\\frac{8 x}{4 x^{2} + 1}$",
+        "$\\frac{8 x}{\\sqrt{4 x^{2} + 1}}$",
+        "$\\frac{4 x}{\\sqrt{4 x^{2} + 1}}$",
+        "$\\frac{x}{4 x^{2} + 1}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q63",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\ln{\\left(\\sqrt{x^{2} + 9} \\right)}$.",
+      "explicacao": "Use $\\ln\\sqrt u = \\tfrac12\\ln u$ e depois $(\\ln u)' = \\dfrac{u'}{u}$. Resultado: $f'(x) = \\frac{x}{x^{2} + 9}$.",
+      "alternativas": [
+        "$\\frac{x}{x^{2} + 9}$",
+        "$\\frac{2 x}{x^{2} + 9}$",
+        "$\\frac{2 x}{\\sqrt{x^{2} + 9}}$",
+        "$\\frac{x}{\\sqrt{x^{2} + 9}}$",
+        "$\\frac{1}{2 x^{2} + 18}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q64",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\sqrt{x^{2} + 9}$.",
+      "explicacao": "$(\\sqrt u)' = \\dfrac{u'}{2\\sqrt u}$. Resultado: $f'(x) = \\frac{x}{\\sqrt{x^{2} + 9}}$.",
+      "alternativas": [
+        "$\\frac{x}{\\sqrt{x^{2} + 9}}$",
+        "$\\frac{1}{2 \\sqrt{x^{2} + 9}}$",
+        "$\\frac{2 x}{\\sqrt{x^{2} + 9}}$",
+        "$x \\sqrt{x^{2} + 9}$",
+        "$2 x \\sqrt{x^{2} + 9}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q65",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Usando a regra da cadeia, derive $f(x) = \\left(3 x^{2} + 1\\right)^{4}$.",
+      "explicacao": "$(u^n)' = n\\,u^{n-1}\\cdot u'$: tombo **e depois** vezes a derivada de dentro. Resultado: $f'(x) = 24 x \\left(3 x^{2} + 1\\right)^{3}$.",
+      "alternativas": [
+        "$24 x \\left(3 x^{2} + 1\\right)^{3}$",
+        "$4 \\left(3 x^{2} + 1\\right)^{3}$",
+        "$6 x \\left(3 x^{2} + 1\\right)^{3}$",
+        "$24 x \\left(3 x^{2} + 1\\right)^{4}$",
+        "$864 x^{3}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q66",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "A derivada de $\\operatorname{sen}(3x^2)$ é $\\cos(3x^2)$.",
+      "explicacao": "**Falso.** Falta multiplicar pela derivada de dentro: $6x\\cos(3x^2)$.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q67",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "aberta",
+      "dificuldade": 3,
+      "enunciado": "Derive passo a passo $f(x) = \\ln\\left(\\sqrt{16x^2+1}\\right)$.",
+      "explicacao": "Mesmo caminho da questão 1 da revisão.",
+      "resposta": "$f(x) = \\tfrac12\\ln(16x^2+1)$\n$$f'(x) = \\tfrac12\\cdot\\frac{32x}{16x^2+1} = \\frac{16x}{16x^2+1}$$"
+    },
+    {
+      "id": "2026-11-19-q68",
+      "aula": "2026-11-19",
+      "topico": "Regra da cadeia",
+      "avg": "regra-cadeia",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Derive $f(x) = \\cos(x^2 + 3x)$.",
+      "explicacao": "Fora: cosseno (vira $-$sen). Dentro: $x^2+3x$ (vira $2x+3$).",
+      "resposta": "$f'(x) = -\\operatorname{sen}(x^2+3x)\\cdot(2x+3) = -(2x+3)\\operatorname{sen}(x^2+3x)$"
+    },
+    {
+      "id": "2026-11-19-q69",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Por derivação implícita, ache $y'$ em $x^2 + y^2 = 25$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$2x + 2y\\,y' = 0$$\nIsole o $y'$: $y' = - \\frac{x}{y}$.",
+      "alternativas": [
+        "$y' = - \\frac{x}{y}$",
+        "$y' = \\frac{x}{y}$",
+        "$y' = - \\frac{y}{x}$",
+        "$y' = - 2 x$",
+        "$y' = \\frac{y}{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q70",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Por derivação implícita, ache $y'$ em $xy + y^2 = 7$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$y + x\\,y' + 2y\\,y' = 0$$\nIsole o $y'$: $y' = - \\frac{y}{x + 2 y}$.",
+      "alternativas": [
+        "$y' = - \\frac{y}{x + 2 y}$",
+        "$y' = \\frac{y}{x + 2 y}$",
+        "$y' = - \\frac{1}{2}$",
+        "$y' = - \\frac{1}{x + 2 y}$",
+        "$y' = - \\frac{y}{x}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q71",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Por derivação implícita, ache $y'$ em $x^3 + y^3 = 9$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$3x^2 + 3y^2\\,y' = 0$$\nIsole o $y'$: $y' = - \\frac{x^{2}}{y^{2}}$.",
+      "alternativas": [
+        "$y' = - \\frac{x^{2}}{y^{2}}$",
+        "$y' = \\frac{x^{2}}{y^{2}}$",
+        "$y' = - \\frac{y^{2}}{x^{2}}$",
+        "$y' = - \\frac{x}{y}$",
+        "$y' = - 3 x^{2}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q72",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Por derivação implícita, ache $y'$ em $x^2 + xy + y^2 = 3$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$2x + y + x\\,y' + 2y\\,y' = 0$$\nIsole o $y'$: $y' = \\frac{- 2 x - y}{x + 2 y}$.",
+      "alternativas": [
+        "$y' = \\frac{- 2 x - y}{x + 2 y}$",
+        "$y' = \\frac{2 x + y}{x + 2 y}$",
+        "$y' = - \\frac{2 x}{x + 2 y}$",
+        "$y' = \\frac{- 2 x - y}{2 y}$",
+        "$y' = \\frac{- x - 2 y}{2 x + y}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q73",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Por derivação implícita, ache $y'$ em $xy^2 + x^3 = 4$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$y^2 + 2xy\\,y' + 3x^2 = 0$$\nIsole o $y'$: $y' = - \\frac{3 x}{2 y} - \\frac{y}{2 x}$.",
+      "alternativas": [
+        "$y' = - \\frac{3 x}{2 y} - \\frac{y}{2 x}$",
+        "$y' = \\frac{3 x^{2} + y^{2}}{2 x y}$",
+        "$y' = - \\frac{3 x}{2 y}$",
+        "$y' = \\frac{- 3 x^{2} - y^{2}}{2 y}$",
+        "$y' = - \\frac{2 x y}{3 x^{2} + y^{2}}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q74",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Por derivação implícita, ache $y'$ em $y^3 + 3x^2y = 5$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$3y^2\\,y' + 6xy + 3x^2\\,y' = 0$$\nIsole o $y'$: $y' = - \\frac{2 x y}{x^{2} + y^{2}}$.",
+      "alternativas": [
+        "$y' = - \\frac{2 x y}{x^{2} + y^{2}}$",
+        "$y' = \\frac{2 x y}{x^{2} + y^{2}}$",
+        "$y' = - \\frac{2 x}{y}$",
+        "$y' = - \\frac{2 x}{x^{2} + y^{2}}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q75",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Por derivação implícita, ache $y'$ em $x^2y + 2y^3 = 8$.",
+      "explicacao": "Derive os dois lados (todo termo com $y$ ganha $y'$; $xy$ é produto):\n$$2xy + x^2\\,y' + 6y^2\\,y' = 0$$\nIsole o $y'$: $y' = - \\frac{2 x y}{x^{2} + 6 y^{2}}$.",
+      "alternativas": [
+        "$y' = - \\frac{2 x y}{x^{2} + 6 y^{2}}$",
+        "$y' = \\frac{2 x y}{x^{2} + 6 y^{2}}$",
+        "$y' = - \\frac{2 x y}{x^{2} + 2 y^{2}}$",
+        "$y' = - \\frac{2 x}{x^{2} + 6 y^{2}}$",
+        "$y' = - \\frac{2 y}{x^{2} + 6 y^{2}}$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q76",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Na circunferência $x^2 + y^2 = 25$, qual é a inclinação da reta tangente no ponto $(3, 4)$?",
+      "explicacao": "$y' = -\\dfrac{x}{y}$. No ponto $(3,4)$: $y' = -\\dfrac34$.",
+      "alternativas": [
+        "$- \\frac{3}{4}$",
+        "$\\frac{3}{4}$",
+        "$- \\frac{4}{3}$",
+        "$\\frac{4}{3}$",
+        "$0$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q77",
+      "aula": "2026-11-19",
+      "topico": "Derivação implícita",
+      "avg": "implicita",
+      "tipo": "vf",
+      "dificuldade": 2,
+      "enunciado": "Na derivação implícita, a derivada de $y^3$ em relação a $x$ é $3y^2$.",
+      "explicacao": "**Falso.** É $3y^2\\,y'$: o $y$ depende de $x$, então entra a regra da cadeia.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q78",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = x^{2} - 6 x + 11$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 2 x - 6 = 0 \\Rightarrow x = 3$\n2. $f(3) = 2$\n3. $f''(x) = 2$ > 0 → **mínimo**.",
+      "alternativas": [
+        "$(3, 2)$ é ponto de mínimo local.",
+        "$(3, 2)$ é ponto de máximo local.",
+        "$(3, 2)$ é ponto de sela.",
+        "$(2, 3)$ é ponto de mínimo local.",
+        "$(-3, 2)$ é ponto de mínimo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q79",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = - x^{2} + 4 x + 1$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 4 - 2 x = 0 \\Rightarrow x = 2$\n2. $f(2) = 5$\n3. $f''(x) = -2$ < 0 → **máximo**.",
+      "alternativas": [
+        "$(2, 5)$ é ponto de máximo local.",
+        "$(2, 5)$ é ponto de mínimo local.",
+        "$(2, 5)$ é ponto de sela.",
+        "$(5, 2)$ é ponto de máximo local.",
+        "$(-2, 5)$ é ponto de máximo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q80",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = 2 x^{2} - 8 x + 3$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 4 x - 8 = 0 \\Rightarrow x = 2$\n2. $f(2) = -5$\n3. $f''(x) = 4$ > 0 → **mínimo**.",
+      "alternativas": [
+        "$(2, -5)$ é ponto de mínimo local.",
+        "$(2, -5)$ é ponto de máximo local.",
+        "$(2, -5)$ é ponto de sela.",
+        "$(-5, 2)$ é ponto de mínimo local.",
+        "$(-2, -5)$ é ponto de mínimo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q81",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = - 3 x^{2} - 6 x + 2$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = - 6 x - 6 = 0 \\Rightarrow x = -1$\n2. $f(-1) = 5$\n3. $f''(x) = -6$ < 0 → **máximo**.",
+      "alternativas": [
+        "$(-1, 5)$ é ponto de máximo local.",
+        "$(-1, 5)$ é ponto de mínimo local.",
+        "$(-1, 5)$ é ponto de sela.",
+        "$(5, -1)$ é ponto de máximo local.",
+        "$(1, 5)$ é ponto de máximo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q82",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = x^{2} + 10 x + 30$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 2 x + 10 = 0 \\Rightarrow x = -5$\n2. $f(-5) = 5$\n3. $f''(x) = 2$ > 0 → **mínimo**.",
+      "alternativas": [
+        "$(-5, 5)$ é ponto de mínimo local.",
+        "$(-5, 5)$ é ponto de máximo local.",
+        "$(-5, 5)$ é ponto de sela.",
+        "$(5, -5)$ é ponto de mínimo local.",
+        "$(5, 5)$ é ponto de mínimo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q83",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Considere $f(x) = - x^{2} + 2 x + 8$. Determine o ponto crítico e classifique-o.",
+      "explicacao": "1. $f'(x) = 2 - 2 x = 0 \\Rightarrow x = 1$\n2. $f(1) = 9$\n3. $f''(x) = -2$ < 0 → **máximo**.",
+      "alternativas": [
+        "$(1, 9)$ é ponto de máximo local.",
+        "$(1, 9)$ é ponto de mínimo local.",
+        "$(1, 9)$ é ponto de sela.",
+        "$(9, 1)$ é ponto de máximo local.",
+        "$(-1, 9)$ é ponto de máximo local."
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q84",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "multipla",
+      "dificuldade": 3,
+      "enunciado": "Para $f(x) = x^3 - 12x + 1$, qual é o ponto de **mínimo local**?",
+      "explicacao": "$f'(x) = 3x^2 - 12 = 0 \\Rightarrow x = \\pm2$. $f''(x) = 6x$.\n- $x = 2$: $f''(2) = 12 > 0$ → mínimo, $f(2) = 8 - 24 + 1 = -15$.\n- $x = -2$: $f''(-2) = -12 < 0$ → máximo, $f(-2) = 17$.",
+      "alternativas": [
+        "$(2, -15)$",
+        "$(-2, 17)$",
+        "$(2, 17)$",
+        "$(0, 1)$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q85",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Ache e classifique os pontos críticos de $f(x) = x^3 - 3x$.",
+      "explicacao": "Derive, iguale a zero e use a segunda derivada.",
+      "resposta": "$f'(x) = 3x^2 - 3 = 0 \\Rightarrow x = \\pm1$. $f''(x) = 6x$.\n- $x = -1$: $f'' = -6 < 0$ → **máximo local** em $(-1, 2)$\n- $x = 1$: $f'' = 6 > 0$ → **mínimo local** em $(1, -2)$"
+    },
+    {
+      "id": "2026-11-19-q86",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Se $f'(c) = 0$ e $f''(c) > 0$, então $c$ é ponto de mínimo local.",
+      "explicacao": "**Verdadeiro.** $f'' > 0$ é concavidade para cima (sorriso) → mínimo. $f'' < 0$ → máximo.",
+      "correta": true
+    },
+    {
+      "id": "2026-11-19-q87",
+      "aula": "2026-11-19",
+      "topico": "Ponto crítico: máximo ou mínimo",
+      "avg": "pontos-criticos",
+      "tipo": "vf",
+      "dificuldade": 1,
+      "enunciado": "Numa parábola $f(x) = ax^2 + bx + c$ com $a < 0$, o ponto crítico é um mínimo.",
+      "explicacao": "**Falso.** $a < 0$ abre para baixo, então o vértice é **máximo**. Pela derivada: $f''(x) = 2a < 0$.",
+      "correta": false
+    },
+    {
+      "id": "2026-11-19-q88",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Um eletricista cobra R\\$ 50,00 pela visita e R\\$ 40,00 por hora. Qual função dá o preço $P(x)$ por $x$ horas?",
+      "explicacao": "Fixo sozinho, valor por hora multiplicando o $x$: $P(x) = 50 + 40x$.",
+      "alternativas": [
+        "$P(x) = 50 + 40x$",
+        "$P(x) = 50x + 40$",
+        "$P(x) = 90x$",
+        "$P(x) = 40x$",
+        "$P(x) = 50 - 40x$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q89",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Um táxi cobra R\\$ 6,00 de bandeirada e R\\$ 2,50 por km. Quanto custa uma corrida de 10 km?",
+      "explicacao": "$P(x) = 6 + 2{,}5x$. Para $x = 10$: $6 + 25 = 31$ reais.",
+      "alternativas": [
+        "R\\$ 31,00",
+        "R\\$ 25,00",
+        "R\\$ 85,00",
+        "R\\$ 36,00",
+        "R\\$ 16,00"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q90",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Plano A: fixo de R\\$ 90,00. Plano B: R\\$ 30,00 mais R\\$ 4,00 por uso. Para quantos usos os dois custam o mesmo?",
+      "explicacao": "Iguale: $90 = 30 + 4x \\Rightarrow 4x = 60 \\Rightarrow x = 15$.",
+      "alternativas": [
+        "$15$",
+        "$17$",
+        "$13$",
+        "$19$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q91",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Plano A: fixo de R\\$ 120,00. Plano B: R\\$ 40,00 mais R\\$ 10,00 por uso. Para quantos usos os dois custam o mesmo?",
+      "explicacao": "Iguale: $120 = 40 + 10x \\Rightarrow 10x = 80 \\Rightarrow x = 8$.",
+      "alternativas": [
+        "$8$",
+        "$10$",
+        "$6$",
+        "$12$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q92",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Plano A: fixo de R\\$ 75,00. Plano B: R\\$ 15,00 mais R\\$ 5,00 por uso. Para quantos usos os dois custam o mesmo?",
+      "explicacao": "Iguale: $75 = 15 + 5x \\Rightarrow 5x = 60 \\Rightarrow x = 12$.",
+      "alternativas": [
+        "$12$",
+        "$14$",
+        "$10$",
+        "$15$",
+        "$16$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q93",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Plano A: fixo de R\\$ 100,00. Plano B: R\\$ 28,00 mais R\\$ 6,00 por uso. Para quantos usos os dois custam o mesmo?",
+      "explicacao": "Iguale: $100 = 28 + 6x \\Rightarrow 6x = 72 \\Rightarrow x = 12$.",
+      "alternativas": [
+        "$12$",
+        "$14$",
+        "$10$",
+        "$16$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q94",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Plano A: R\\$ 50,00 mais R\\$ 2,00 por ligação. Plano B: R\\$ 20,00 mais R\\$ 5,00 por ligação. Para quantas ligações custam o mesmo?",
+      "explicacao": "$50 + 2x = 20 + 5x \\Rightarrow 30 = 3x \\Rightarrow x = 10$.",
+      "alternativas": [
+        "$10$",
+        "$6$",
+        "$15$",
+        "$7$",
+        "$25$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q95",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 1,
+      "enunciado": "Com $P(x) = 35 + 25x$ (questão 2 da revisão), quanto custam 4 horas de serviço?",
+      "explicacao": "$P(4) = 35 + 25\\cdot4 = 35 + 100 = 135$ reais.",
+      "alternativas": [
+        "R\\$ 135,00",
+        "R\\$ 100,00",
+        "R\\$ 240,00",
+        "R\\$ 165,00"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q96",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "multipla",
+      "dificuldade": 2,
+      "enunciado": "Com $P(x) = 35 + 25x$, quantas horas de serviço dão R\\$ 160,00?",
+      "explicacao": "$35 + 25x = 160 \\Rightarrow 25x = 125 \\Rightarrow x = 5$ horas.",
+      "alternativas": [
+        "$5$",
+        "$6{,}4$",
+        "$4$",
+        "$7$"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "2026-11-19-q97",
+      "aula": "2026-11-19",
+      "topico": "Problemas com função afim",
+      "avg": "funcao-afim",
+      "tipo": "aberta",
+      "dificuldade": 2,
+      "enunciado": "Uma academia cobra R\\$ 80,00 de matrícula e R\\$ 60,00 por mês. Escreva $P(x)$ para $x$ meses e calcule quanto se paga em 6 meses.",
+      "explicacao": "Fixo + taxa vezes $x$.",
+      "resposta": "$P(x) = 80 + 60x$. $P(6) = 80 + 360 = 440$ reais."
     }
   ],
   "mapa": {
@@ -2310,6 +4114,33 @@
           },
           {
             "titulo": "Derivação implícita"
+          }
+        ]
+      },
+      {
+        "titulo": "Revisão parte 2 (Prova AVG)",
+        "aula": "2026-11-19",
+        "filhos": [
+          {
+            "titulo": "Limite por substituição"
+          },
+          {
+            "titulo": "Limite 0/0: fatorar e simplificar"
+          },
+          {
+            "titulo": "Derivadas: potência, exponencial, sen e cos"
+          },
+          {
+            "titulo": "Regra da cadeia"
+          },
+          {
+            "titulo": "Derivação implícita"
+          },
+          {
+            "titulo": "Ponto crítico: máximo ou mínimo"
+          },
+          {
+            "titulo": "Problemas com função afim"
           }
         ]
       }
